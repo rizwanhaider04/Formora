@@ -15,7 +15,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!input || !submit || !result) return;
 
     // Keep existing backend configuration and API endpoints.
-    const API = (window.API_BASE_URL || "http://localhost:5000/api").replace(/\/$/, "");
+    const API = (window.API_BASE_URL || "https://formora-backend-f231b.containers.snapdeploy.app/api").replace(/\/$/, "");
 
     let survey = null;
     let saving = false;

@@ -761,7 +761,7 @@ if (!container || !mascotContainer) {
     // ======================================
 
     const WISE_API = (
-        window.API_BASE_URL || "http://localhost:5000/api"
+        window.API_BASE_URL || "https://formora-backend-f231b.containers.snapdeploy.app/api"
     ).replace(/\/$/, "");
 
     const WISE_TOKEN = () =>

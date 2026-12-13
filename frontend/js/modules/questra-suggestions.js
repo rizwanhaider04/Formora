@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
     let actionInProgress = false;
 
     const API_BASE_URL =
-        window.API_BASE_URL || "http://localhost:5000/api";
+        window.API_BASE_URL || "https://formora-backend-f231b.containers.snapdeploy.app/api";
 
     const API_URL = `${API_BASE_URL}/questra/suggest`;
 
