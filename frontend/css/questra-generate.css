@@ -1,0 +1,1830 @@
+/* =========================================================
+   FORMORA — QUESTRA GENERATE
+   MASTER REFERENCE ROBOT DESIGN
+   Existing Generate Page Design Preserved
+========================================================= */
+
+.questra-page {
+    --green: #087f5b;
+    --green-dark: #075b45;
+    --green-light: #e1f5e9;
+    --blue: #315eea;
+    --blue-dark: #2448bc;
+    --text: #173d32;
+    --muted: #71877e;
+
+    position: relative;
+    isolation: isolate;
+    min-height: 100vh;
+    padding: 30px 5% 60px;
+    overflow-x: hidden;
+    color: var(--text);
+
+    background:
+        radial-gradient(ellipse at 0% 0%,
+            rgba(8,127,91,.24), transparent 38%),
+        radial-gradient(ellipse at 100% 5%,
+            rgba(49,94,234,.22), transparent 38%),
+        radial-gradient(ellipse at 85% 90%,
+            rgba(8,127,91,.13), transparent 35%),
+        linear-gradient(135deg,
+            #e9f5ef 0%,
+            #edf3ff 48%,
+            #f4faf7 100%);
+}
+
+.questra-page *,
+.questra-page *::before,
+.questra-page *::after {
+    box-sizing: border-box;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.questra-page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    width: 100%;
+    max-width: 1450px;
+    margin: 0 auto 42px;
+}
+
+.questra-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 11px 17px;
+    border: 1px solid rgba(255,255,255,.8);
+    border-radius: 12px;
+
+    color: var(--green-dark);
+    background: rgba(255,255,255,.78);
+
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+
+    box-shadow: 0 5px 18px rgba(24,65,49,.07);
+    backdrop-filter: blur(12px);
+    transition: .25s ease;
+}
+
+.questra-back-link:hover {
+    color: white;
+    background: linear-gradient(115deg,var(--green),var(--blue));
+    transform: translateX(-3px);
+}
+
+.questra-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.questra-brand-icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+
+    width: 49px;
+    height: 49px;
+    border-radius: 15px;
+
+    color: white;
+    font-size: 23px;
+
+    background: linear-gradient(135deg,#087f5b,#315eea);
+    box-shadow: 0 8px 23px rgba(8,127,91,.27);
+}
+
+.questra-brand h2 {
+    margin: 0;
+    color: #124735;
+    font-size: 19px;
+    font-weight: 850;
+    letter-spacing: 1.6px;
+}
+
+.questra-brand p {
+    margin: 3px 0 0;
+    color: #71877e;
+    font-size: 11px;
+}
+
+/* =========================================================
+   MAIN LAYOUT
+========================================================= */
+
+.questra-feature-layout {
+    display: grid;
+    grid-template-columns: minmax(0,1.5fr) minmax(320px,.85fr);
+    align-items: stretch;
+    gap: 38px;
+
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+}
+
+.questra-feature-content {
+    min-width: 0;
+}
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.questra-feature-heading {
+    position: relative;
+    margin-bottom: 25px;
+    padding: 28px 30px;
+
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 21px;
+
+    color: white;
+
+    background:
+        radial-gradient(circle at 90% 10%,
+            rgba(255,255,255,.18),transparent 30%),
+        linear-gradient(115deg,#087f5b 0%,#087d83 43%,#315eea 100%);
+
+    box-shadow: 0 14px 35px rgba(20,100,90,.20);
+}
+
+.questra-feature-heading .questra-eyebrow {
+    color: rgba(255,255,255,.9);
+}
+
+.questra-feature-heading h1 {
+    margin: 13px 0 12px;
+    color: white;
+
+    font-size: clamp(32px,3.8vw,46px);
+    font-weight: 850;
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+}
+
+.questra-feature-heading p {
+    max-width: 630px;
+    margin: 0;
+
+    color: rgba(255,255,255,.9);
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+.questra-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--green);
+    font-size: 11px;
+    font-weight: 850;
+    letter-spacing: 1.4px;
+}
+
+/* =========================================================
+   INPUT AND RESULT CARDS
+========================================================= */
+
+.questra-work-card,
+.questra-result-card {
+    border: 1px solid rgba(255,255,255,.85);
+    border-radius: 21px;
+
+    background: rgba(255,255,255,.82);
+
+    box-shadow:
+        0 12px 35px rgba(24,65,49,.075),
+        inset 0 1px 0 rgba(255,255,255,.95);
+
+    backdrop-filter: blur(16px);
+}
+
+.questra-work-card {
+    padding: 27px;
+}
+
+.questra-work-card > label {
+    display: block;
+    margin-bottom: 13px;
+
+    color: #204b39;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+#questra-topic {
+    display: block;
+    width: 100%;
+    min-height: 165px;
+
+    padding: 17px;
+
+    resize: vertical;
+    outline: none;
+
+    border: 1px solid #cfe4d8;
+    border-radius: 14px;
+
+    color: #244c3b;
+    background: rgba(247,252,249,.97);
+
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.8;
+
+    transition: .25s ease;
+}
+
+#questra-topic:focus {
+    border-color: var(--green);
+    background: white;
+    box-shadow: 0 0 0 4px rgba(8,127,91,.10);
+}
+
+#questra-topic::placeholder {
+    color: #96aaa0;
+}
+
+/* =========================================================
+   INPUT FOOTER
+========================================================= */
+
+.questra-input-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    margin-top: 12px;
+
+    color: #788f83;
+    font-size: 11px;
+}
+
+.questra-icon-button {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+
+    width: 42px;
+    height: 42px;
+
+    border: 1px solid #cfe6d9;
+    border-radius: 13px;
+
+    color: white;
+    background: linear-gradient(135deg,#087f5b,#159d79);
+
+    font-size: 17px;
+    cursor: pointer;
+
+    box-shadow: 0 5px 13px rgba(8,127,91,.17);
+    transition: .25s ease;
+}
+
+.questra-icon-button:hover {
+    background: linear-gradient(135deg,#087f5b,#315eea);
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   ACTION BUTTONS
+========================================================= */
+
+.questra-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 11px;
+    margin-top: 23px;
+}
+
+.questra-primary-button,
+.questra-secondary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    min-height: 47px;
+    padding: 0 20px;
+
+    border-radius: 12px;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 750;
+
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.questra-primary-button {
+    border: none;
+    color: white;
+
+    background: linear-gradient(110deg,#087f5b,#159c77 45%,#315eea);
+
+    box-shadow: 0 7px 19px rgba(8,127,91,.25);
+}
+
+.questra-primary-button:hover {
+    color: white;
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+    box-shadow: 0 11px 24px rgba(8,127,91,.3);
+}
+
+.questra-primary-button:disabled {
+    opacity: .6;
+    cursor: wait;
+    transform: none;
+}
+
+.questra-secondary-button {
+    border: 1px solid #cce3d7;
+    color: #087650;
+    background: linear-gradient(135deg,#effaf3,#edf3ff);
+}
+
+.questra-secondary-button:hover {
+    color: white;
+    border-color: transparent;
+    background: linear-gradient(110deg,#087f5b,#315eea);
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   RESULT CARD
+========================================================= */
+
+.questra-result-card {
+    min-height: 250px;
+    margin-top: 25px;
+    padding: 26px;
+}
+
+.questra-result-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    padding-bottom: 17px;
+    border-bottom: 1px solid #dcebe2;
+}
+
+.questra-result-header h3 {
+    margin: 8px 0 0;
+    color: #1d4a38;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+#questra-result-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    max-width: 180px;
+    padding: 8px 12px;
+
+    border: 1px solid #cce9d8;
+    border-radius: 30px;
+
+    color: #087f5b;
+    background: linear-gradient(110deg,#e4f8eb,#e8efff);
+
+    font-size: 10px;
+    font-weight: 750;
+    text-align: center;
+}
+
+.questra-result {
+    padding-top: 20px;
+
+    color: #526b60;
+    font-size: 13px;
+    line-height: 1.85;
+
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.questra-empty-state {
+    display: grid;
+    place-items: center;
+
+    padding: 30px 10px;
+
+    color: #819b8d;
+    text-align: center;
+}
+
+.questra-empty-state i {
+    display: grid;
+    place-items: center;
+
+    width: 62px;
+    height: 62px;
+    margin-bottom: 14px;
+
+    border-radius: 18px;
+
+    color: white;
+    background: linear-gradient(135deg,#087f5b,#315eea);
+
+    box-shadow: 0 8px 20px rgba(8,127,91,.19);
+    font-size: 26px;
+}
+
+.questra-empty-state p {
+    max-width: 290px;
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* =========================================================
+   ROBOT AREA — MASTER REFERENCE PANEL
+========================================================= */
+
+.questra-robot-area {
+    position: sticky;
+    top: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: stretch;
+
+    width: 100%;
+    min-width: 0;
+
+    height: clamp(420px, calc(100svh - 130px), 760px);
+    min-height: 0;
+    max-height: calc(100svh - 40px);
+
+    padding: 25px 15px 27px;
+    overflow: hidden;
+
+    border: 1px solid rgba(255,255,255,.65);
+    border-radius: 26px;
+
+    background:
+        radial-gradient(circle at 15% 15%,
+            rgba(16,185,129,.30), transparent 45%),
+        radial-gradient(circle at 90% 75%,
+            rgba(37,99,235,.30), transparent 45%),
+        linear-gradient(140deg,#d1fae5,#c7d9ff);
+
+    box-shadow: 0 18px 45px rgba(6,78,59,.15);
+}
+
+/* =========================================================
+   ROBOT MODEL CONTAINER
+========================================================= */
+
+#questra-container,
+.questra-container {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+    max-width: 480px;
+    min-width: 0;
+    height: 100%;
+    min-height: 0;
+
+    flex: 1 1 auto;
+
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+
+    cursor: grab;
+}
+
+#questra-container:active {
+    cursor: grabbing;
+}
+
+/* =========================================================
+   SPEECH BUBBLE
+========================================================= */
+
+.questra-speech {
+    position: relative;
+    z-index: 2;
+
+    flex: 0 0 auto;
+
+    width: 100%;
+    max-width: 300px;
+
+    margin: 0 auto 5px;
+    padding: 14px 19px;
+
+    border: 1px solid rgba(255,255,255,.95);
+    border-radius: 16px 16px 16px 4px;
+
+    color: #315747;
+
+    background: linear-gradient(110deg,#ffffff,#f0fbf5);
+
+    box-shadow: 0 8px 25px rgba(29,80,48,.10);
+
+    font-size: 12px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* =========================================================
+   3D CANVAS
+========================================================= */
+
+#questra-canvas,
+.questra-canvas {
+    display: block !important;
+
+    position: relative;
+
+    width: 100% !important;
+    max-width: 480px !important;
+
+    height: auto !important;
+    min-height: 220px !important;
+
+    flex: 1 1 auto !important;
+
+    overflow: hidden;
+    cursor: grab;
+}
+
+#questra-canvas:active {
+    cursor: grabbing;
+}
+
+#questra-canvas canvas {
+    display: block !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    max-width: 100%;
+}
+
+/* =========================================================
+   ROBOT CAPTION
+========================================================= */
+
+.questra-robot-caption {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    flex: 0 0 auto;
+    margin-top: 5px;
+
+    color: var(--green-dark);
+    font-size: 15px;
+    font-weight: 850;
+}
+
+.questra-robot-caption small {
+    flex-basis: 100%;
+
+    color: #718b80;
+    font-size: 11px;
+    font-weight: 450;
+    text-align: center;
+}
+
+.questra-status {
+    width: 9px;
+    height: 9px;
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #20b879;
+    box-shadow: 0 0 11px rgba(32,184,121,.65);
+}
+
+/* =========================================================
+   VOICE SETTINGS
+========================================================= */
+
+.questra-voice-settings {
+    flex: 0 0 auto;
+
+    width: 100%;
+    max-width: 310px;
+
+    margin-top: 12px;
+    padding: 12px 15px 5px;
+
+    border: 1px solid rgba(8,127,91,.12);
+    border-radius: 12px;
+
+    color: #557268;
+    background: rgba(255,255,255,.75);
+
+    font-size: 12px;
+    text-align: center;
+}
+
+.questra-voice-settings label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    cursor: pointer;
+}
+
+.questra-voice-settings input {
+    width: 15px;
+    height: 15px;
+    margin: 0;
+
+    accent-color: var(--green);
+    cursor: pointer;
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) and (min-width: 761px) {
+    .questra-feature-layout {
+        grid-template-columns:
+            minmax(0,1.25fr)
+            minmax(290px,.85fr);
+
+        gap: 22px;
+    }
+
+    .questra-robot-area {
+        padding: 22px 10px;
+    }
+}
+
+/* =========================================================
+   MOBILE AND SMALL TABLETS
+========================================================= */
+
+@media (max-width: 760px) {
+    .questra-page {
+        padding: 20px 18px 40px;
+    }
+
+    .questra-feature-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .questra-robot-area {
+        position: relative;
+        top: auto;
+
+        height: auto;
+        min-height: 0;
+        max-height: none;
+
+        padding: 20px 12px;
+        overflow: visible;
+    }
+
+    #questra-container,
+    .questra-container {
+        max-width: 400px;
+        height: auto;
+        min-height: 0;
+        flex: 0 0 auto;
+    }
+
+    #questra-canvas,
+    .questra-canvas {
+        width: 100% !important;
+        max-width: 400px !important;
+
+        height: 400px !important;
+        min-height: 400px !important;
+
+        flex: 0 0 400px !important;
+    }
+
+    .questra-voice-settings {
+        margin-top: 12px;
+    }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 576px) {
+    .questra-page {
+        padding: 19px 15px 35px;
+    }
+
+    .questra-page-header {
+        align-items: flex-start;
+        flex-direction: column-reverse;
+        gap: 16px;
+        margin-bottom: 30px;
+    }
+
+    .questra-brand-icon {
+        width: 43px;
+        height: 43px;
+    }
+
+    .questra-back-link {
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+
+    .questra-feature-layout {
+        gap: 25px;
+    }
+
+    .questra-feature-heading {
+        padding: 23px 20px;
+        border-radius: 17px;
+    }
+
+    .questra-feature-heading h1 {
+        font-size: 33px;
+        letter-spacing: -1px;
+    }
+
+    .questra-feature-heading p {
+        font-size: 12px;
+    }
+
+    .questra-work-card,
+    .questra-result-card {
+        padding: 19px;
+        border-radius: 17px;
+    }
+
+    #questra-topic {
+        min-height: 150px;
+        padding: 14px;
+    }
+
+    .questra-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .questra-actions button {
+        width: 100%;
+    }
+
+    .questra-result-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .questra-robot-area {
+        padding: 20px 12px;
+    }
+
+    #questra-container,
+    .questra-container {
+        max-width: 340px;
+    }
+
+    #questra-canvas,
+    .questra-canvas {
+        max-width: 340px !important;
+
+        height: 340px !important;
+        min-height: 340px !important;
+
+        flex: 0 0 340px !important;
+    }
+
+    .questra-speech {
+        max-width: 260px;
+        font-size: 11px;
+    }
+
+    .questra-voice-settings {
+        font-size: 11px;
+    }
+}
+
+/* =========================================================
+   VERY SMALL SCREENS
+========================================================= */
+
+@media (max-width: 360px) {
+    .questra-page {
+        padding-left: 9px;
+        padding-right: 9px;
+    }
+
+    .questra-feature-heading h1 {
+        font-size: 27px;
+    }
+
+    #questra-container,
+    .questra-container {
+        max-width: 290px;
+    }
+
+    #questra-canvas,
+    .questra-canvas {
+        max-width: 290px !important;
+
+        height: 300px !important;
+        min-height: 300px !important;
+
+        flex: 0 0 300px !important;
+    }
+
+    .questra-work-card,
+    .questra-result-card {
+        padding: 16px;
+    }
+}
+
+/* =========================================
+   QUESTRA — GENERATED SURVEY OUTPUT CARDS
+========================================= */
+
+/* Survey title and description */
+
+#questra-result.questra-result {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    white-space: normal;
+}
+
+.questra-generated-survey-header {
+    padding: 22px;
+    border: 1px solid rgba(255,255,255,.7);
+    border-radius: 17px;
+    background: linear-gradient(120deg,#e4f8eb,#e8efff);
+    box-shadow: 0 7px 20px rgba(24,65,49,.06);
+}
+
+.questra-generated-eyebrow {
+    color: #087f5b;
+    font-size: 10px;
+    font-weight: 850;
+    letter-spacing: 1.3px;
+}
+
+.questra-generated-title {
+    margin: 10px 0;
+    color: #173d32;
+    font-size: 23px;
+    font-weight: 850;
+    line-height: 1.4;
+}
+
+.questra-generated-description {
+    margin: 0;
+    color: #60776b;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Questions section */
+
+.questra-generated-section-title {
+    margin: 8px 0 0;
+    color: #087f5b;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+/* Individual question card */
+
+.questra-generated-question-card {
+    padding: 20px;
+    border: 1px solid #dcebe2;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 7px 20px rgba(24,65,49,.055);
+    transition: .2s ease;
+}
+
+.questra-generated-question-card:hover {
+    border-color: #acd8c3;
+    box-shadow: 0 10px 25px rgba(24,65,49,.09);
+    transform: translateY(-2px);
+}
+
+/* Question card header */
+
+.questra-generated-question-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.questra-generated-question-number {
+    padding: 7px 12px;
+    border-radius: 30px;
+    color: #087f5b;
+    background: #e4f5ed;
+    font-size: 10px;
+    font-weight: 850;
+    letter-spacing: .5px;
+}
+
+.questra-generated-question-type {
+    padding: 7px 12px;
+    border: 1px solid #dce7ff;
+    border-radius: 30px;
+    color: #315eea;
+    background: #f0f3ff;
+    font-size: 10px;
+    font-weight: 750;
+}
+
+/* Question text */
+
+.questra-generated-question-text {
+    margin: 0;
+    color: #244c3b;
+    font-size: 14px;
+    font-weight: 650;
+    line-height: 1.8;
+}
+
+/* Options */
+
+.questra-generated-options {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 15px;
+}
+
+.questra-generated-option {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 10px 13px;
+    border: 1px solid #e2eee7;
+    border-radius: 10px;
+    background: #f8fcfa;
+}
+
+.questra-generated-option-letter {
+    display: grid;
+    place-items: center;
+    width: 27px;
+    height: 27px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    color: white;
+    background: linear-gradient(135deg,#087f5b,#315eea);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.questra-generated-option-text {
+    color: #49685a;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* Fallback */
+
+.questra-generated-fallback {
+    padding: 18px;
+    border: 1px solid #dcebe2;
+    border-radius: 14px;
+    background: #fff;
+    color: #526b60;
+    font-size: 13px;
+    line-height: 1.85;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+    .questra-generated-survey-header {
+        padding: 17px;
+    }
+
+    .questra-generated-title {
+        font-size: 19px;
+    }
+
+    .questra-generated-question-card {
+        padding: 16px;
+    }
+
+    .questra-generated-question-text {
+        font-size: 13px;
+    }
+}
+
+/* =========================================================
+   QUESTRA — GENERATED SURVEY
+   PREMIUM EMERALD + ROYAL BLUE OUTPUT DESIGN
+   FINAL VISUAL OVERRIDE
+========================================================= */
+
+/* Main output layout */
+
+.questra-page #questra-result.questra-result {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 18px !important;
+    padding-top: 22px !important;
+    white-space: normal !important;
+    color: #173d32 !important;
+}
+
+/* Survey title section */
+
+.questra-page #questra-result .questra-generated-survey-header {
+    display: block !important;
+    padding: 25px !important;
+    border: 1px solid #d5e9dd !important;
+    border-left: 5px solid #087f5b !important;
+    border-radius: 18px !important;
+    background:
+        radial-gradient(circle at 100% 0%, rgba(49,94,234,.13), transparent 45%),
+        linear-gradient(120deg, #e5f7ed, #edf2ff) !important;
+    box-shadow: 0 10px 26px rgba(8,79,59,.09) !important;
+}
+
+/* Small label */
+
+.questra-page #questra-result .questra-generated-eyebrow {
+    display: inline-block !important;
+    margin-bottom: 9px !important;
+    padding: 7px 12px !important;
+    border-radius: 30px !important;
+    color: #087f5b !important;
+    background: #ffffff !important;
+    font-size: 10px !important;
+    font-weight: 850 !important;
+    letter-spacing: 1.2px !important;
+}
+
+/* Survey title */
+
+.questra-page #questra-result .questra-generated-title {
+    margin: 5px 0 12px !important;
+    color: #075b45 !important;
+    font-size: 25px !important;
+    font-weight: 850 !important;
+    line-height: 1.4 !important;
+}
+
+/* Description */
+
+.questra-page #questra-result .questra-generated-description {
+    margin: 0 !important;
+    color: #526b60 !important;
+    font-size: 13px !important;
+    line-height: 1.9 !important;
+}
+
+/* Section heading */
+
+.questra-page #questra-result .questra-generated-section-title {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    margin: 7px 0 0 !important;
+    padding: 13px 17px !important;
+    border-radius: 12px !important;
+    color: #ffffff !important;
+    background: linear-gradient(110deg, #087f5b, #087d83, #315eea) !important;
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    box-shadow: 0 7px 18px rgba(8,127,91,.16) !important;
+}
+
+/* Every question gets its own card */
+
+.questra-page #questra-result article.questra-generated-question-card {
+    display: block !important;
+    width: 100% !important;
+    padding: 21px !important;
+    margin: 0 !important;
+    border: 1px solid #dcebe2 !important;
+    border-radius: 17px !important;
+    background:
+        linear-gradient(145deg, #ffffff 65%, #f4f9ff 100%) !important;
+    box-shadow: 0 8px 23px rgba(24,65,49,.075) !important;
+    transition: transform .25s ease, box-shadow .25s ease !important;
+}
+
+.questra-page #questra-result article.questra-generated-question-card:hover {
+    transform: translateY(-3px) !important;
+    border-color: #a9d8c0 !important;
+    box-shadow: 0 13px 28px rgba(8,127,91,.13) !important;
+}
+
+/* Question card header */
+
+.questra-page #questra-result .questra-generated-question-header {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: wrap !important;
+    gap: 10px !important;
+    margin-bottom: 16px !important;
+}
+
+/* Question number */
+
+.questra-page #questra-result .questra-generated-question-number {
+    display: inline-flex !important;
+    align-items: center !important;
+    padding: 8px 13px !important;
+    border-radius: 30px !important;
+    color: #087f5b !important;
+    background: #e3f5eb !important;
+    border: 1px solid #c8e9d6 !important;
+    font-size: 10px !important;
+    font-weight: 850 !important;
+    letter-spacing: .7px !important;
+}
+
+/* Question type */
+
+.questra-page #questra-result .questra-generated-question-type {
+    display: inline-flex !important;
+    align-items: center !important;
+    padding: 8px 13px !important;
+    border: 1px solid #d8e1ff !important;
+    border-radius: 30px !important;
+    color: #315eea !important;
+    background: #edf1ff !important;
+    font-size: 10px !important;
+    font-weight: 800 !important;
+}
+
+/* Actual question */
+
+.questra-page #questra-result .questra-generated-question-text {
+    display: block !important;
+    margin: 0 !important;
+    padding: 13px 15px !important;
+    border-left: 3px solid #087f5b !important;
+    border-radius: 0 10px 10px 0 !important;
+    color: #173d32 !important;
+    background: #f3faf6 !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    line-height: 1.8 !important;
+}
+
+/* Options container */
+
+.questra-page #questra-result .questra-generated-options {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 9px !important;
+    margin-top: 16px !important;
+}
+
+/* Individual option */
+
+.questra-page #questra-result .questra-generated-option {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    width: 100% !important;
+    padding: 11px 14px !important;
+    border: 1px solid #e0ebe5 !important;
+    border-radius: 11px !important;
+    background: #ffffff !important;
+    transition: .2s ease !important;
+}
+
+.questra-page #questra-result .questra-generated-option:hover {
+    border-color: #9fd2b7 !important;
+    background: #eff9f3 !important;
+    transform: translateX(3px) !important;
+}
+
+/* Option letter */
+
+.questra-page #questra-result .questra-generated-option-letter {
+    display: grid !important;
+    place-items: center !important;
+    flex: 0 0 29px !important;
+    width: 29px !important;
+    height: 29px !important;
+    border-radius: 9px !important;
+    color: #ffffff !important;
+    background: linear-gradient(135deg, #087f5b, #315eea) !important;
+    font-size: 11px !important;
+    font-weight: 850 !important;
+}
+
+/* Option text */
+
+.questra-page #questra-result .questra-generated-option-text {
+    color: #49685a !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    line-height: 1.6 !important;
+}
+
+/* Fallback output */
+
+.questra-page #questra-result .questra-generated-fallback {
+    display: block !important;
+    padding: 20px !important;
+    border: 1px solid #dcebe2 !important;
+    border-radius: 15px !important;
+    color: #244c3b !important;
+    background: linear-gradient(135deg,#ffffff,#f0f8ff) !important;
+    box-shadow: 0 8px 22px rgba(24,65,49,.07) !important;
+    white-space: pre-wrap !important;
+    line-height: 1.9 !important;
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+    .questra-page #questra-result .questra-generated-survey-header {
+        padding: 18px !important;
+    }
+
+    .questra-page #questra-result .questra-generated-title {
+        font-size: 20px !important;
+    }
+
+    .questra-page #questra-result article.questra-generated-question-card {
+        padding: 15px !important;
+    }
+
+    .questra-page #questra-result .questra-generated-question-text {
+        font-size: 13px !important;
+    }
+}
+
+/* =========================================================
+   QUESTRA — PREMIUM GENERATED SURVEY OUTPUT
+   EMERALD + ROYAL BLUE CARD DESIGN
+========================================================= */
+
+.questra-page #questra-result.questra-result {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 17px !important;
+    padding: 22px 2px 5px !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+}
+
+/* Main generated content */
+
+.questra-page #questra-result > * {
+    max-width: 100%;
+}
+
+/* Markdown headings — question / section titles */
+
+.questra-page #questra-result .questra-ai-h2,
+.questra-page #questra-result h2 {
+    margin: 8px 0 5px !important;
+    padding: 17px 20px !important;
+    border: 1px solid #cce9da !important;
+    border-left: 5px solid #087f5b !important;
+    border-radius: 14px !important;
+    color: #075b45 !important;
+    background: linear-gradient(120deg, #e5f7ed, #edf2ff) !important;
+    font-size: 19px !important;
+    font-weight: 850 !important;
+    line-height: 1.5 !important;
+    box-shadow: 0 6px 18px rgba(8,79,59,.07) !important;
+}
+
+.questra-page #questra-result .questra-ai-h3,
+.questra-page #questra-result h3 {
+    margin: 12px 0 5px !important;
+    padding: 15px 18px !important;
+    border: 1px solid #d7e7f6 !important;
+    border-left: 4px solid #315eea !important;
+    border-radius: 13px !important;
+    color: #164c43 !important;
+    background: linear-gradient(115deg,#effaf4,#eef2ff) !important;
+    font-size: 16px !important;
+    font-weight: 800 !important;
+    line-height: 1.65 !important;
+    box-shadow: 0 5px 15px rgba(49,94,234,.07) !important;
+}
+
+.questra-page #questra-result .questra-ai-h4,
+.questra-page #questra-result h4 {
+    margin: 12px 0 8px !important;
+    color: #315eea !important;
+    font-size: 14px !important;
+    font-weight: 800 !important;
+}
+
+/* Paragraphs */
+
+.questra-page #questra-result .questra-ai-paragraph,
+.questra-page #questra-result p {
+    margin: 5px 0 12px !important;
+    padding: 12px 15px !important;
+    border: 1px solid #e1eee7 !important;
+    border-radius: 11px !important;
+    color: #49685a !important;
+    background: #f8fcfa !important;
+    font-size: 13px !important;
+    line-height: 1.85 !important;
+}
+
+/* Lists */
+
+.questra-page #questra-result .questra-ai-list,
+.questra-page #questra-result ul,
+.questra-page #questra-result ol {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 9px !important;
+    margin: 10px 0 17px !important;
+    padding: 13px !important;
+    border: 1px solid #dcebe2 !important;
+    border-radius: 15px !important;
+    background: linear-gradient(145deg,#f5fbf7,#f3f6ff) !important;
+    list-style-position: inside !important;
+}
+
+/* Individual answer options */
+
+.questra-page #questra-result .questra-ai-list-item,
+.questra-page #questra-result li {
+    position: relative !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 11px !important;
+    margin: 0 !important;
+    padding: 12px 14px !important;
+    border: 1px solid #e0ebe5 !important;
+    border-radius: 11px !important;
+    color: #365b4b !important;
+    background: #ffffff !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    line-height: 1.7 !important;
+    transition: .2s ease !important;
+    box-shadow: 0 3px 9px rgba(24,65,49,.035) !important;
+}
+
+.questra-page #questra-result li:hover {
+    border-color: #9fd2b7 !important;
+    background: #eff9f3 !important;
+    transform: translateX(3px);
+}
+
+/* Bold text */
+
+.questra-page #questra-result strong,
+.questra-page #questra-result b {
+    color: #075b45 !important;
+    font-weight: 850 !important;
+}
+
+/* Italic text */
+
+.questra-page #questra-result em,
+.questra-page #questra-result i {
+    color: #315eea !important;
+}
+
+/* Inline code */
+
+.questra-page #questra-result code {
+    padding: 3px 7px !important;
+    border-radius: 6px !important;
+    color: #087f5b !important;
+    background: #e5f5ec !important;
+    font-size: 12px !important;
+}
+
+/* Horizontal separators */
+
+.questra-page #questra-result hr {
+    width: 100% !important;
+    margin: 9px 0 !important;
+    border: 0 !important;
+    border-top: 1px solid #dcebe2 !important;
+}
+
+/* Existing generated survey title */
+
+.questra-page #questra-result .questra-generated-survey-header {
+    padding: 24px !important;
+    border: 1px solid #cfe8d9 !important;
+    border-left: 5px solid #087f5b !important;
+    border-radius: 17px !important;
+    background:
+        radial-gradient(circle at 100% 0%,rgba(49,94,234,.13),transparent 45%),
+        linear-gradient(120deg,#e5f7ed,#edf2ff) !important;
+    box-shadow: 0 9px 24px rgba(8,79,59,.08) !important;
+}
+
+.questra-page #questra-result .questra-generated-title {
+    color: #075b45 !important;
+    font-size: 24px !important;
+    font-weight: 850 !important;
+    line-height: 1.45 !important;
+}
+
+.questra-page #questra-result .questra-generated-description {
+    color: #526b60 !important;
+    font-size: 13px !important;
+    line-height: 1.9 !important;
+}
+
+/* Existing individual question cards */
+
+.questra-page #questra-result article.questra-generated-question-card {
+    padding: 21px !important;
+    border: 1px solid #d5e9dd !important;
+    border-radius: 17px !important;
+    background: linear-gradient(145deg,#ffffff 65%,#f1f6ff 100%) !important;
+    box-shadow: 0 8px 23px rgba(24,65,49,.075) !important;
+}
+
+.questra-page #questra-result .questra-generated-question-text {
+    padding: 14px 16px !important;
+    border-left: 4px solid #087f5b !important;
+    border-radius: 0 11px 11px 0 !important;
+    color: #173d32 !important;
+    background: #f0f9f4 !important;
+    font-size: 14px !important;
+    font-weight: 750 !important;
+    line-height: 1.8 !important;
+}
+
+.questra-page #questra-result .questra-generated-option {
+    padding: 12px 14px !important;
+    border: 1px solid #dcebe2 !important;
+    border-radius: 11px !important;
+    background: #f8fcfa !important;
+}
+
+.questra-page #questra-result .questra-generated-option:hover {
+    border-color: #9fd2b7 !important;
+    background: #eff9f3 !important;
+}
+
+/* Mobile output */
+
+@media (max-width: 576px) {
+    .questra-page #questra-result.questra-result {
+        gap: 13px !important;
+        padding-top: 17px !important;
+    }
+
+    .questra-page #questra-result .questra-ai-h2,
+    .questra-page #questra-result h2 {
+        padding: 14px !important;
+        font-size: 17px !important;
+    }
+
+    .questra-page #questra-result .questra-ai-h3,
+    .questra-page #questra-result h3 {
+        padding: 13px !important;
+        font-size: 14px !important;
+    }
+
+    .questra-page #questra-result .questra-ai-paragraph,
+    .questra-page #questra-result p {
+        padding: 11px !important;
+        font-size: 12px !important;
+    }
+
+    .questra-page #questra-result .questra-ai-list,
+    .questra-page #questra-result ul,
+    .questra-page #questra-result ol {
+        padding: 9px !important;
+    }
+
+    .questra-page #questra-result li {
+        padding: 10px !important;
+        font-size: 11px !important;
+    }
+
+    .questra-page #questra-result .questra-generated-survey-header {
+        padding: 17px !important;
+    }
+
+    .questra-page #questra-result .questra-generated-title {
+        font-size: 20px !important;
+    }
+
+    .questra-page #questra-result article.questra-generated-question-card {
+        padding: 15px !important;
+    }
+}
+
+/* QUESTRA GENERATED SURVEY ACTIONS */
+
+.questra-generated-question-card {
+    background: #ffffff;
+    border: 1px solid #dcebe5;
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 18px;
+}
+
+.questra-generated-question-card .form-control,
+.questra-generated-question-card .form-select {
+    border: 1px solid #cfe3dc;
+    border-radius: 9px;
+    padding: 10px 12px;
+}
+
+.questra-generated-question-card button {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.questra-generated-question-card .btn-outline-danger {
+    color: #dc3545;
+    border-color: #dc3545;
+}
+
+.questra-generated-question-card .btn-outline-primary {
+    color: #087f5b;
+    border-color: #087f5b;
+}
+
+.questra-generated-question-card .btn-outline-primary:hover {
+    background: #087f5b;
+    color: #fff;
+}
+
+.questra-generated-question-card .questra-question-editor {
+    margin-top: 12px;
+}
+
+#questra-result > .d-flex button {
+    padding: 11px 20px;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+#questra-result > .d-flex .btn-primary {
+    background: linear-gradient(110deg, #087f5b, #2563eb);
+    border: none;
+}
+
+#questra-result > .d-flex .btn-outline-primary {
+    color: #087f5b;
+    border-color: #087f5b;
+}
+
+/* =========================================
+   QUESTRA GENERATED SURVEY — CARD DESIGN
+   Matching Suggestions Page
+========================================= */
+
+#questra-result {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.questra-generated-survey-header {
+    background: linear-gradient(120deg, #087f5b, #2563eb);
+    padding: 25px;
+    border-radius: 18px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    box-shadow: 0 8px 25px rgba(8, 127, 91, .13);
+}
+
+.questra-generated-eyebrow {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #fff;
+}
+
+.questra-edit-title,
+.questra-edit-description {
+    background: rgba(255,255,255,.96) !important;
+    border: 1px solid rgba(255,255,255,.5) !important;
+    border-radius: 11px !important;
+    color: #173c32 !important;
+    padding: 12px 15px !important;
+}
+
+.questra-edit-title {
+    font-size: 20px !important;
+    font-weight: 700 !important;
+}
+
+.questra-generated-section-title {
+    color: #087f5b;
+    font-size: 19px;
+    font-weight: 800;
+    margin: 12px 0 2px;
+}
+
+.questra-generated-question-card {
+    position: relative;
+    background: linear-gradient(145deg, #ffffff, #f5fbf8);
+    border: 1px solid #dcefe6;
+    border-left: 5px solid #087f5b;
+    border-radius: 17px;
+    padding: 22px;
+    box-shadow: 0 5px 18px rgba(23, 60, 50, .055);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.questra-generated-question-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(8, 127, 91, .11);
+}
+
+.questra-generated-question-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 17px;
+    flex-wrap: wrap;
+}
+
+.questra-generated-question-number {
+    background: #e4f5ed;
+    color: #087f5b;
+    padding: 8px 13px;
+    border-radius: 9px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.questra-generated-question-header select {
+    max-width: 190px;
+    border: 1px solid #d7e9e1;
+    border-radius: 9px;
+    color: #2563eb;
+    font-weight: 600;
+    background-color: #fff;
+}
+
+.questra-question-editor {
+    min-height: 75px;
+    border: 1px solid #dce9e3 !important;
+    border-radius: 11px !important;
+    padding: 13px !important;
+    color: #173c32 !important;
+    font-size: 15px;
+    line-height: 1.7;
+    resize: vertical;
+}
+
+.questra-question-editor:focus,
+.questra-edit-title:focus,
+.questra-edit-description:focus {
+    border-color: #087f5b !important;
+    box-shadow: 0 0 0 3px rgba(8,127,91,.10) !important;
+}
+
+.questra-generated-options {
+    margin-top: 19px;
+    padding: 16px;
+    background: #f0f8f4;
+    border: 1px solid #dcefe6;
+    border-radius: 12px;
+}
+
+.questra-generated-options > strong {
+    display: block;
+    color: #087f5b;
+    font-size: 13px;
+    margin-bottom: 13px;
+}
+
+.questra-generated-options .form-control {
+    border-radius: 9px;
+    border-color: #d9e9e1;
+    min-width: 0;
+}
+
+.questra-generated-options .btn-outline-danger {
+    min-width: 38px;
+    font-size: 19px;
+    border-radius: 9px;
+}
+
+.questra-generated-options .btn-outline-primary {
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+.questra-generated-question-card .form-check {
+    padding: 10px 12px 10px 35px;
+    background: #f7faf9;
+    border-radius: 9px;
+    color: #526b60;
+    font-size: 13px;
+}
+
+.questra-generated-question-card .form-check-input:checked {
+    background-color: #087f5b;
+    border-color: #087f5b;
+}
+
+.questra-generated-question-card .d-flex.justify-content-end {
+    border-top: 1px solid #e6f0eb;
+    padding-top: 14px;
+}
+
+.questra-generated-question-card .btn-outline-danger {
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+#questra-result > .btn-outline-primary,
+#questra-result > button {
+    align-self: flex-start;
+    border-radius: 10px;
+    font-weight: 700;
+    padding: 10px 17px;
+}
+
+#questra-result > .d-flex.flex-wrap {
+    padding: 17px;
+    background: #f0f8f4;
+    border: 1px solid #dcefe6;
+    border-radius: 13px;
+}
+
+#questra-result > .d-flex.flex-wrap button {
+    border-radius: 10px;
+    font-weight: 700;
+    padding: 11px 18px;
+}
+
+@media (max-width: 600px) {
+    .questra-generated-question-card {
+        padding: 15px;
+    }
+
+    .questra-generated-survey-header {
+        padding: 17px;
+    }
+
+    .questra-generated-question-header {
+        align-items: flex-start;
+    }
+
+    .questra-generated-question-header select {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .questra-generated-options {
+        padding: 11px;
+    }
+}

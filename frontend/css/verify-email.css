@@ -1,0 +1,724 @@
+/* =====================================================
+   FORMORA — EMAIL VERIFICATION
+   EMERALD GREEN + ROYAL BLUE DESIGN
+===================================================== */
+
+body.auth-page.verify-page {
+    min-height: 100vh;
+    padding: 45px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        radial-gradient(circle at 5% 10%, rgba(22, 132, 91, .20), transparent 32%),
+        radial-gradient(circle at 95% 85%, rgba(29, 78, 216, .17), transparent 35%),
+        linear-gradient(135deg, #eff8f2 0%, #edf3fc 55%, #f7faff 100%);
+    font-family: 'Inter', sans-serif;
+}
+
+.verification-layout {
+    width: 100%;
+    max-width: 1450px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 470px;
+    align-items: center;
+    gap: 7%;
+}
+
+/* =====================================================
+   LEFT PRODUCT SHOWCASE
+===================================================== */
+
+.product-showcase {
+    width: 100%;
+    max-width: 650px;
+    padding: 20px 0;
+}
+
+.showcase-brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 43px;
+}
+
+.showcase-logo {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #087f5b, #1d4ed8);
+    color: #ffffff;
+    border-radius: 14px;
+    font-size: 22px;
+    box-shadow: 0 8px 20px rgba(22, 132, 91, .22);
+}
+
+.showcase-brand > span:nth-child(2) {
+    color: #123e2c;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.showcase-tag {
+    margin-left: 9px;
+    padding: 7px 11px;
+    background: linear-gradient(110deg, #e1f3e9, #e5edff);
+    color: #087f5b;
+    border: 1px solid rgba(22, 132, 91, .12);
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .8px;
+}
+
+/* HERO */
+
+.showcase-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #087f5b;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 17px;
+}
+
+.showcase-eyebrow span {
+    width: 8px;
+    height: 8px;
+    background: #16845b;
+    border-radius: 50%;
+    box-shadow: 0 0 0 5px rgba(22, 132, 91, .10);
+}
+
+.showcase-content h1 {
+    max-width: 580px;
+    margin-bottom: 17px;
+    color: #123e2c;
+    font-size: clamp(37px, 4.2vw, 55px);
+    font-weight: 800;
+    line-height: 1.13;
+    letter-spacing: -2.2px;
+}
+
+.showcase-content h1 span {
+    background: linear-gradient(100deg, #087f5b 5%, #16845b 42%, #1d4ed8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.showcase-description {
+    max-width: 490px;
+    margin-bottom: 27px;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+/* =====================================================
+   FEATURE CARDS
+===================================================== */
+
+.showcase-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 11px;
+    margin-bottom: 23px;
+}
+
+.feature-item {
+    min-height: 120px;
+    padding: 15px 12px;
+    background: linear-gradient(145deg, rgba(255,255,255,.96), rgba(235,246,255,.88));
+    border: 1px solid #dce9e9;
+    border-radius: 15px;
+    transition: .25s ease;
+    box-shadow: 0 5px 18px rgba(30, 64, 90, .035);
+}
+
+.feature-item:nth-child(2) {
+    background: linear-gradient(145deg, #f0faf5, #e8f1ff);
+}
+
+.feature-item:nth-child(3) {
+    background: linear-gradient(145deg, #eef5ff, #f4f1ff);
+}
+
+.feature-item:hover {
+    transform: translateY(-4px);
+    border-color: #a9d5c2;
+    box-shadow: 0 12px 25px rgba(22, 132, 91, .10);
+}
+
+.feature-icon {
+    width: 36px;
+    height: 36px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #dff4e8, #dfeaff);
+    color: #087f5b;
+    border-radius: 11px;
+    font-size: 17px;
+}
+
+.feature-item:nth-child(2) .feature-icon {
+    background: #e1ebff;
+    color: #1d4ed8;
+}
+
+.feature-item:nth-child(3) .feature-icon {
+    background: #eee8ff;
+    color: #7854c9;
+}
+
+.feature-item h5 {
+    margin-bottom: 5px;
+    color: #183b2c;
+    font-size: 11px;
+    font-weight: 750;
+}
+
+.feature-item p {
+    margin: 0;
+    color: #718096;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+/* =====================================================
+   DASHBOARD PREVIEW
+===================================================== */
+
+.showcase-preview {
+    padding: 19px 21px;
+    background: linear-gradient(145deg, #ffffff, #f0f7ff);
+    border: 1px solid #dce8e9;
+    border-radius: 17px;
+    box-shadow: 0 12px 35px rgba(24, 65, 80, .08);
+}
+
+.preview-header,
+.preview-stats,
+.chart-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.preview-label {
+    color: #087f5b;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.preview-header h6 {
+    margin: 5px 0 0;
+    color: #183b2c;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.preview-status {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 10px;
+    background: linear-gradient(110deg, #e1f5e9, #e5edff);
+    color: #087f5b;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.preview-status span {
+    width: 6px;
+    height: 6px;
+    background: #16a36a;
+    border-radius: 50%;
+}
+
+.preview-stats {
+    justify-content: flex-start;
+    gap: 65px;
+    margin-top: 19px;
+}
+
+.preview-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.preview-stat span {
+    color: #718096;
+    font-size: 10px;
+}
+
+.preview-stat strong {
+    color: #183b2c;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.preview-stat small {
+    color: #087f5b;
+    font-size: 9px;
+}
+
+/* MINI CHART */
+
+.preview-chart {
+    margin-top: 17px;
+    padding-top: 14px;
+    border-top: 1px solid #e5edf0;
+}
+
+.chart-heading {
+    margin-bottom: 12px;
+    color: #64748b;
+    font-size: 10px;
+}
+
+.chart-heading span:first-child {
+    font-weight: 700;
+    color: #183b2c;
+}
+
+.chart-bars {
+    height: 48px;
+    display: flex;
+    align-items: flex-end;
+    gap: 9px;
+}
+
+.chart-bars span {
+    flex: 1;
+    min-height: 5px;
+    background: linear-gradient(180deg, #2563eb 0%, #16845b 100%);
+    border-radius: 5px 5px 2px 2px;
+    opacity: .88;
+    transition: .25s ease;
+}
+
+.chart-bars span:hover {
+    opacity: 1;
+    transform: scaleY(1.08);
+    transform-origin: bottom;
+}
+
+/* FOOTER */
+
+.showcase-footer {
+    display: flex;
+    gap: 17px;
+    align-items: center;
+    margin-top: 25px;
+    color: #087f5b;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.footer-copy {
+    margin-left: auto;
+    color: #8292a5;
+    font-weight: 500;
+    letter-spacing: 0;
+}
+
+/* =====================================================
+   RIGHT VERIFICATION CARD
+===================================================== */
+
+.verification-card {
+    width: 100%;
+    max-width: 470px;
+    margin: 0 !important;
+    padding: 42px 36px;
+    background: linear-gradient(145deg, rgba(255,255,255,.97), rgba(241,247,255,.95));
+    border: 1px solid rgba(210, 228, 226, .9);
+    border-radius: 25px;
+    box-shadow:
+        0 25px 65px rgba(25, 65, 80, .11),
+        0 5px 15px rgba(22, 132, 91, .04);
+    text-align: center;
+}
+
+.verification-icon {
+    width: 67px;
+    height: 67px;
+    margin: 0 auto 17px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #087f5b, #1d4ed8);
+    color: white;
+    border-radius: 21px;
+    font-size: 29px;
+    box-shadow: 0 10px 24px rgba(22, 132, 91, .20);
+}
+
+.verification-card .brand {
+    margin-bottom: 8px;
+    color: #087f5b;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: .5px;
+}
+
+.verification-card h2 {
+    margin-bottom: 12px;
+    color: #123e2c;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -.7px;
+}
+
+.verification-card > p {
+    margin-bottom: 22px;
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+/* INPUTS */
+
+.verification-card .form-control {
+    min-height: 51px;
+    padding: 13px 15px;
+    background: #f5faf8;
+    border: 1px solid #dce9e4;
+    border-radius: 12px;
+    color: #183b2c;
+    font-size: 13px;
+    box-shadow: none;
+    transition: .2s ease;
+}
+
+.verification-card .form-control::placeholder {
+    color: #9aa9a1;
+}
+
+.verification-card .form-control:focus {
+    background: #ffffff;
+    border-color: #16845b;
+    box-shadow: 0 0 0 4px rgba(22, 132, 91, .10);
+}
+
+.verification-card .otp-input {
+    min-height: 61px;
+    background: linear-gradient(110deg, #f0faf5, #f0f5ff);
+    border: 1px solid #cbdedb;
+    color: #123e2c;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 12px;
+}
+
+.verification-card .otp-input:focus {
+    border-color: #1d4ed8;
+    box-shadow: 0 0 0 4px rgba(29, 78, 216, .09);
+}
+
+/* VERIFY BUTTON */
+
+.verify-btn {
+    width: 100%;
+    min-height: 51px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(110deg, #087f5b 0%, #16845b 48%, #1d4ed8 100%);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 750;
+    box-shadow: 0 9px 20px rgba(22, 132, 91, .18);
+    transition: .25s ease;
+}
+
+.verify-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 13px 25px rgba(29, 78, 216, .20);
+}
+
+.verify-btn:disabled {
+    opacity: .65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* MESSAGES */
+
+#verificationMessage {
+    margin-top: 15px;
+    font-size: 12px;
+    line-height: 1.6;
+    border-radius: 10px;
+}
+
+/* RESEND SECTION */
+
+.resend-section {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #e5edf0;
+}
+
+.resend-section p {
+    color: #718096;
+    font-size: 12px;
+}
+
+.resend-btn {
+    padding: 8px 13px;
+    background: linear-gradient(110deg, #e5f5ec, #e7efff);
+    border: 1px solid #d6e7e4;
+    border-radius: 9px;
+    color: #087f5b;
+    font-size: 12px;
+    font-weight: 750;
+    transition: .2s ease;
+}
+
+.resend-btn:hover {
+    background: linear-gradient(110deg, #d6f0e1, #dce7ff);
+    border-color: #a9d5c2;
+    color: #1d4ed8;
+}
+
+.resend-btn:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+/* LOGIN LINK */
+
+.verification-card a {
+    color: #087f5b;
+    font-weight: 700;
+}
+
+.verification-card a:hover {
+    color: #1d4ed8;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 1100px) {
+    body.auth-page.verify-page {
+        padding: 35px 4%;
+    }
+
+    .verification-layout {
+        grid-template-columns: minmax(0, 1fr) 420px;
+        gap: 4%;
+    }
+
+    .showcase-features {
+        gap: 7px;
+    }
+
+    .feature-item {
+        padding: 12px 9px;
+    }
+
+    .verification-card {
+        padding: 35px 27px;
+    }
+}
+
+@media (max-width: 850px) {
+    .verification-layout {
+        max-width: 500px;
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .product-showcase {
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .showcase-brand {
+        margin-bottom: 25px;
+    }
+
+    .showcase-content h1 {
+        font-size: 39px;
+    }
+
+    .verification-card {
+        margin: 0 auto !important;
+    }
+}
+
+@media (max-width: 576px) {
+    body.auth-page.verify-page {
+        padding: 20px 13px;
+    }
+
+    .showcase-content h1 {
+        font-size: 32px;
+        letter-spacing: -1.3px;
+    }
+
+    .showcase-description {
+        font-size: 13px;
+    }
+
+    .showcase-features {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-item {
+        min-height: auto;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .feature-icon {
+        flex-shrink: 0;
+        margin: 0;
+    }
+
+    .feature-item h5 {
+        font-size: 12px;
+    }
+
+    .feature-item p {
+        font-size: 10px;
+    }
+
+    .showcase-preview {
+        padding: 15px;
+    }
+
+    .preview-stats {
+        gap: 35px;
+    }
+
+    .showcase-footer {
+        flex-wrap: wrap;
+        gap: 11px;
+    }
+
+    .verification-card {
+        padding: 30px 20px;
+        border-radius: 20px;
+    }
+
+    .verification-card h2 {
+        font-size: 24px;
+    }
+
+    .verification-card .otp-input {
+        letter-spacing: 9px;
+    }
+}
+
+/* ==========================================
+   FORMORA - VERIFICATION CARD GREEN/BLUE THEME
+========================================== */
+
+body.auth-page.verify-page .verification-card {
+    background:
+        radial-gradient(
+            circle at 0% 0%,
+            rgba(22, 132, 91, 0.13),
+            transparent 45%
+        ),
+        radial-gradient(
+            circle at 100% 100%,
+            rgba(29, 78, 216, 0.13),
+            transparent 45%
+        ),
+        linear-gradient(
+            145deg,
+            #f0faf4 0%,
+            #eef5ff 55%,
+            #f7faff 100%
+        ) !important;
+    border: 1px solid rgba(22, 132, 91, 0.20) !important;
+    border-radius: 28px;
+    box-shadow: 0 20px 55px rgba(20, 65, 75, 0.12);
+    color: #173b32;
+}
+
+/* Verification icon */
+
+body.auth-page.verify-page .verification-icon {
+    background: linear-gradient(135deg, #16845b, #2563eb) !important;
+    color: #ffffff !important;
+    box-shadow: 0 8px 22px rgba(37, 99, 235, 0.18);
+}
+
+/* Formora brand */
+
+body.auth-page.verify-page .verification-card .brand {
+    color: #16845b !important;
+}
+
+/* Heading */
+
+body.auth-page.verify-page .verification-card h2 {
+    color: #105d40 !important;
+}
+
+/* Description */
+
+body.auth-page.verify-page .verification-card > p {
+    color: #526b7d !important;
+}
+
+/* Email and OTP fields */
+
+body.auth-page.verify-page .verification-card .form-control {
+    background: rgba(255, 255, 255, 0.82) !important;
+    border: 1px solid #cbdedb !important;
+    color: #173b32 !important;
+}
+
+body.auth-page.verify-page .verification-card .form-control:focus {
+    border-color: #16845b !important;
+    box-shadow: 0 0 0 4px rgba(22, 132, 91, 0.12) !important;
+}
+
+/* Verify button */
+
+body.auth-page.verify-page .verify-btn {
+    background: linear-gradient(110deg, #087f5b 0%, #16845b 45%, #2563eb 100%) !important;
+    color: #ffffff !important;
+    border: none !important;
+}
+
+/* Resend section */
+
+body.auth-page.verify-page .resend-section {
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid rgba(37, 99, 235, 0.10);
+    border-radius: 16px;
+    padding: 15px;
+}
+
+body.auth-page.verify-page .resend-btn,
+body.auth-page.verify-page .verification-card a {
+    color: #087f5b !important;
+}
+
+body.auth-page.verify-page .resend-btn:hover,
+body.auth-page.verify-page .verification-card a:hover {
+    color: #2563eb !important;
+}

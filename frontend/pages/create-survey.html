@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Survey | Formora</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/survey.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/create-survey.css">
+    <link rel="stylesheet" href="../css/questra.css">
+    <link rel="stylesheet" href="../css/questra-live-suggestions.css">
+</head>
+
+<body class="dashboard-body luxury-dashboard survey-builder-page">
+
+    <div class="dashboard-layout">
+
+        <aside class="dashboard-sidebar">
+
+            <a href="../index.html" class="dashboard-brand">
+                <span class="brand-icon">
+                    <i class="bi bi-ui-checks-grid"></i>
+                </span>
+                <span>Formora</span>
+            </a>
+
+            <div class="sidebar-section">
+
+                <p class="sidebar-label">WORKSPACE</p>
+
+                <a href="dashboard.html" class="sidebar-link">
+                    <i class="bi bi-grid"></i>
+                    <span>Overview</span>
+                </a>
+
+                <a href="my-surveys.html" class="sidebar-link">
+                    <i class="bi bi-file-earmark-text"></i>
+                    <span>My Surveys</span>
+                </a>
+
+                <a href="create-survey.html" class="sidebar-link active">
+                    <i class="bi bi-plus-square"></i>
+                    <span>Create Survey</span>
+                </a>
+
+                <a href="responses.html" class="sidebar-link">
+                    <i class="bi bi-chat-left-text"></i>
+                    <span>Responses</span>
+                </a>
+
+                <a href="analytics.html" class="sidebar-link">
+                    <i class="bi bi-bar-chart"></i>
+                    <span>Analytics</span>
+                </a>
+
+            </div>
+
+            <div class="sidebar-section">
+
+                <p class="sidebar-label">PREFERENCES</p>
+
+                <a href="profile.html" class="sidebar-link">
+                    <i class="bi bi-person"></i>
+                    <span>My Profile</span>
+                </a>
+
+                <a href="settings.html" class="sidebar-link">
+                    <i class="bi bi-gear"></i>
+                    <span>Settings</span>
+                </a>
+
+            </div>
+
+            <div class="sidebar-bottom">
+
+                <div class="sidebar-help">
+                    <div class="help-icon">
+                        <i class="bi bi-headset"></i>
+                    </div>
+
+                    <strong>Need help?</strong>
+                    <p>We're here to help you.</p>
+
+                    <a href="#">Contact Support <i class="bi bi-arrow-up-right"></i></a>
+                </div>
+
+                <button class="sidebar-link logout-button" id="logoutButton">
+                    <i class="bi bi-box-arrow-left"></i>
+                    <span>Log Out</span>
+                </button>
+
+            </div>
+
+        </aside>
+
+        <main class="dashboard-main survey-builder-main">
+
+            <header class="dashboard-topbar">
+
+                <div>
+                    <p class="topbar-subtitle">WORKSPACE / SURVEY BUILDER</p>
+                    <h1>Create New Survey</h1>
+                </div>
+
+                <div class="topbar-actions">
+
+                    <div class="topbar-user">
+                        <div class="user-avatar" id="userAvatar">U</div>
+
+                        <div class="user-info">
+                            <strong id="userName">Loading...</strong>
+                            <span>Workspace Member</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </header>
+
+            <section class="builder-intro">
+
+                <div>
+                    <span class="builder-label">
+                        <i class="bi bi-stars"></i>
+                        SURVEY CREATOR
+                    </span>
+
+                    <h2>Bring your questions to life.</h2>
+
+                    <p>
+                        Create meaningful surveys, collect responses,
+                        and turn feedback into valuable insights.
+                    </p>
+                </div>
+
+            </section>
+
+            <form id="surveyForm">
+
+                <section class="builder-card">
+
+                    <div class="builder-card-heading">
+
+                        <div class="builder-heading-icon">
+                            <i class="bi bi-file-earmark-text"></i>
+                        </div>
+
+                        <div>
+                            <h3>Survey Information</h3>
+                            <p>Start with a title and description for your survey.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="builder-form-group">
+
+                        <label for="surveyTitle">
+                            Survey Title <span>*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="surveyTitle"
+                            name="title"
+                            placeholder="e.g. Customer Satisfaction Survey"
+                            maxlength="150"
+                            required
+                        >
+
+                        <small>Choose a clear and meaningful title.</small>
+
+                    </div>
+
+                    <div class="builder-form-group">
+
+                        <label for="surveyDescription">
+                            Survey Description
+                        </label>
+
+                        <textarea
+                            id="surveyDescription"
+                            name="description"
+                            rows="4"
+                            maxlength="1000"
+                            placeholder="Tell participants what this survey is about..."
+                        ></textarea>
+
+                        <small>Briefly explain the purpose of your survey.</small>
+
+                    </div>
+
+                </section>
+
+                <section class="builder-card">
+
+                    <div class="builder-card-heading question-heading">
+
+                        <div class="builder-heading-icon">
+                            <i class="bi bi-ui-checks"></i>
+                        </div>
+
+                        <div>
+                            <h3>Survey Questions</h3>
+                            <p>Add questions to collect meaningful responses.</p>
+                        </div>
+
+                    </div>
+
+                    <div id="questionsContainer"></div>
+
+                    <button type="button" id="addQuestionButton" class="add-question-button">
+                        <i class="bi bi-plus-circle"></i>
+                        Add New Question
+                    </button>
+
+                    <p class="question-helper">
+                        You can add multiple questions and choose a different
+                        response type for each question.
+                    </p>
+
+                </section>
+
+                <section class="builder-card">
+
+                    <div class="builder-card-heading">
+
+                        <div class="builder-heading-icon">
+                            <i class="bi bi-sliders"></i>
+                        </div>
+
+                        <div>
+                            <h3>Survey Settings</h3>
+                            <p>Configure how your survey will be managed.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="builder-form-group">
+
+                        <label for="surveyStatus">Initial Status</label>
+
+                        <select id="surveyStatus" name="status">
+                            <option value="draft">Save as Draft</option>
+                            <option value="published">Publish Survey</option>
+                        </select>
+
+                        <small>
+                            Draft surveys remain private until you publish them.
+                        </small>
+
+                    </div>
+
+                </section>
+
+                <div id="surveyMessage" class="survey-message" role="alert"></div>
+
+                <div class="builder-actions">
+
+                    <a href="dashboard.html" class="builder-cancel-button">
+                        Cancel
+                    </a>
+
+                    <button type="submit" id="saveSurveyButton" class="builder-save-button">
+                        <i class="bi bi-check2-circle"></i>
+                        Save Survey
+                    </button>
+
+                </div>
+
+            </form>
+
+            <footer class="dashboard-footer">
+                <p>© <span id="currentYear"></span> Formora. All rights reserved.</p>
+                <span>Designed for better insights.</span>
+            </footer>
+
+        </main>
+
+        <div id="questra-container" class="questra-container">
+
+            <div id="questra-speech" class="questra-speech">
+                Hi! I'm QUESTRA. Let's build a smarter survey together.
+            </div>
+
+            <div id="questra-canvas" class="questra-canvas"></div>
+
+            <button
+                type="button"
+                id="questra-toggle"
+                class="questra-name"
+                aria-label="Open QUESTRA assistant"
+                aria-expanded="false"
+            >
+                <span class="questra-status"></span>
+                QUESTRA
+                <i class="bi bi-chat-dots-fill"></i>
+            </button>
+
+        </div>
+
+        <section id="questra-panel" class="questra-panel" aria-hidden="true">
+
+            <div class="questra-panel-header">
+
+                <div class="questra-panel-identity">
+
+                    <div class="questra-panel-icon">
+                        <i class="bi bi-stars"></i>
+                    </div>
+
+                    <div>
+                        <h3>QUESTRA</h3>
+                        <span>
+                            <span class="questra-status"></span>
+                            Your Intelligent Survey Companion
+                        </span>
+                    </div>
+
+                </div>
+
+                <button
+                    type="button"
+                    id="questra-close"
+                    class="questra-close"
+                    aria-label="Close QUESTRA"
+                >
+                    <i class="bi bi-x-lg"></i>
+                </button>
+
+            </div>
+
+            <div class="questra-panel-content">
+
+                <div id="questra-home">
+
+                    <div class="questra-welcome">
+
+                        <span class="questra-welcome-icon">
+                            <i class="bi bi-robot"></i>
+                        </span>
+
+                        <div>
+                            <h4>Hello! I'm QUESTRA.</h4>
+                            <p>
+                                I'm here to help you design better surveys,
+                                create meaningful questions, and save time.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="questra-divider"></div>
+
+                    <p class="questra-section-label">HOW CAN I HELP YOU?</p>
+
+                    <div class="questra-action-list">
+
+                        <button
+                            type="button"
+                            class="questra-action"
+                            data-questra-mode="suggest"
+                        >
+                            <span class="questra-action-icon green">
+                                <i class="bi bi-lightbulb"></i>
+                            </span>
+
+                            <span>
+                                <strong>Suggest Questions</strong>
+                                <small>Get intelligent question suggestions.</small>
+                            </span>
+
+                            <i class="bi bi-chevron-right"></i>
+                        </button>
+
+                        <button
+                            type="button"
+                            class="questra-action"
+                            data-questra-mode="generate"
+                        >
+                            <span class="questra-action-icon blue">
+                                <i class="bi bi-magic"></i>
+                            </span>
+
+                            <span>
+                                <strong>Generate a Survey</strong>
+                                <small>Create a complete survey from a topic.</small>
+                            </span>
+
+                            <i class="bi bi-chevron-right"></i>
+                        </button>
+
+                        <button
+                            type="button"
+                            class="questra-action"
+                            data-questra-mode="improve"
+                        >
+                            <span class="questra-action-icon purple">
+                                <i class="bi bi-chat-square-text"></i>
+                            </span>
+
+                            <span>
+                                <strong>Improve My Questions</strong>
+                                <small>Make your questions clearer and better.</small>
+                            </span>
+
+                            <i class="bi bi-chevron-right"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div id="questra-workspace" hidden>
+
+                    <button
+                        type="button"
+                        id="questra-back"
+                        class="questra-back-button"
+                    >
+                        <i class="bi bi-arrow-left"></i>
+                        Back to Assistant
+                    </button>
+
+                    <div class="questra-workspace-heading">
+
+                        <span id="questra-mode-icon">
+                            <i class="bi bi-lightbulb"></i>
+                        </span>
+
+                        <div>
+                            <h4 id="questra-mode-title">Suggest Questions</h4>
+                            <p id="questra-mode-description">
+                                Tell me about your survey.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="questra-input-group">
+
+                        <label id="questra-input-label" for="questra-input">
+                            Survey Topic
+                        </label>
+
+                        <textarea
+                            id="questra-input"
+                            rows="4"
+                            maxlength="1500"
+                            placeholder="Describe your survey topic..."
+                        ></textarea>
+
+                        <small id="questra-input-hint">
+                            Provide a little information so I can assist you better.
+                        </small>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        id="questra-continue"
+                        class="questra-continue-button"
+                    >
+                        Continue
+                        <i class="bi bi-arrow-right"></i>
+                    </button>
+
+                    <div
+                        id="questra-result"
+                        class="questra-result"
+                        aria-live="polite"
+                        hidden
+                    ></div>
+
+                </div>
+
+                <div class="questra-coming-soon">
+                    <i class="bi bi-stars"></i>
+                    Your intelligent survey assistant.
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+            }
+        }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/modules/api.js"></script>
+    <script src="../js/modules/survey-builder.js"></script>
+    <script type="module" src="../js/modules/questra-live-suggestions.js"></script>
+    <script type="module" src="../js/modules/questra.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1423 @@
+
+/* =====================================================
+   FORMORA — RESPONSES MANAGEMENT
+   Pure White / Emerald Green Professional Design
+===================================================== */
+
+.responses-page-body {
+    --response-green: #16845b;
+    --response-dark: #105d40;
+    --response-deep: #123e2c;
+    --response-mint: #e6f4e9;
+    --response-text: #244633;
+    --response-muted: #718879;
+    --response-border: #dcebe0;
+
+    background: #ffffff !important;
+    font-family: 'Inter', sans-serif;
+}
+
+.responses-page-body .dashboard-layout,
+.responses-page-body .dashboard-main {
+    background: #ffffff !important;
+}
+
+/* =====================================================
+   SIDEBAR — FORMORA STANDARD
+===================================================== */
+
+.responses-page-body .dashboard-sidebar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    bottom: 0 !important;
+
+    height: 100vh !important;
+    max-height: 100vh !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+
+    background: linear-gradient(
+        155deg,
+        #103e2e 0%,
+        #12563f 38%,
+        #124c50 72%,
+        #153c59 100%
+    ) !important;
+
+    border-right: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 8px 0 30px rgba(15, 55, 43, 0.16);
+
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+/* Hide Scrollbar */
+
+.responses-page-body .dashboard-sidebar::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+}
+
+/* Preserve Formora Logo and Icon */
+
+.responses-page-body .dashboard-sidebar .dashboard-brand {
+    flex-shrink: 0;
+}
+
+/* Navigation Menu */
+
+.responses-page-body .dashboard-sidebar .sidebar-menu {
+    flex: 0 0 auto !important;
+    overflow: visible !important;
+    padding: 10px 14px !important;
+}
+
+/* Section Labels */
+
+.responses-page-body .dashboard-sidebar .sidebar-label {
+    color: #c0dfd0 !important;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    opacity: 1 !important;
+}
+
+/* Navigation Links */
+
+.responses-page-body .dashboard-sidebar .sidebar-menu .sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    width: 100%;
+    min-height: 45px;
+
+    padding: 11px 14px !important;
+    margin: 0 0 5px !important;
+
+    box-sizing: border-box;
+    border-radius: 10px;
+
+    color: #f0f8f4 !important;
+    font-size: 13px;
+    font-weight: 600;
+
+    opacity: 1 !important;
+    text-decoration: none !important;
+
+    transition: all 0.2s ease;
+}
+
+/* Navigation Icons */
+
+.responses-page-body .dashboard-sidebar .sidebar-menu .sidebar-link i {
+    color: #c5ead8 !important;
+    font-size: 16px;
+    opacity: 1 !important;
+}
+
+/* Hover */
+
+.responses-page-body .dashboard-sidebar .sidebar-menu .sidebar-link:hover {
+    background: linear-gradient(
+        100deg,
+        rgba(38, 158, 111, 0.38),
+        rgba(57, 132, 184, 0.30)
+    ) !important;
+
+    color: #ffffff !important;
+}
+
+/* Active Link */
+
+.responses-page-body .dashboard-sidebar .sidebar-menu .sidebar-link.active {
+    background: linear-gradient(
+        105deg,
+        #21885e,
+        #277c91
+    ) !important;
+
+    color: #ffffff !important;
+    font-weight: 800;
+
+    box-shadow: inset 3px 0 0 #a8edc5;
+}
+
+.responses-page-body .dashboard-sidebar .sidebar-menu .sidebar-link.active i {
+    color: #ffffff !important;
+}
+
+/* Logout After All Navigation Options */
+
+.responses-page-body .dashboard-sidebar .sidebar-bottom {
+    position: static !important;
+    flex: 0 0 auto !important;
+
+    margin-top: 20px !important;
+    padding: 15px 16px 22px !important;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.responses-page-body .dashboard-sidebar .logout-button {
+    position: static !important;
+
+    width: 100%;
+    min-height: 46px;
+    margin: 0 !important;
+
+    color: #ffffff !important;
+    background: rgba(255, 255, 255, 0.11) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.23);
+    border-radius: 10px;
+
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+.responses-page-body .dashboard-sidebar .logout-button:hover {
+    background: rgba(220, 80, 80, 0.22) !important;
+    border-color: rgba(255, 160, 160, 0.45);
+}
+
+/* Main Content Alignment */
+
+.responses-page-body .dashboard-main {
+    margin-left: 270px;
+    width: calc(100% - 270px);
+    min-width: 0;
+}
+
+/* Mobile Sidebar */
+
+@media (max-width: 768px) {
+    .responses-page-body .dashboard-sidebar {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        bottom: auto !important;
+
+        height: auto !important;
+        max-height: none !important;
+        min-height: 100vh !important;
+
+        overflow: visible !important;
+    }
+
+    .responses-page-body .dashboard-main {
+        margin-left: 0 !important;
+        width: 100% !important;
+    }
+}
+
+/* =====================================================
+   TOPBAR
+===================================================== */
+
+.responses-page-body .dashboard-topbar {
+    min-height: 85px;
+    padding: 19px 34px;
+
+    background: #ffffff !important;
+    border-bottom: 1px solid #e0ece3;
+
+    backdrop-filter: blur(12px);
+}
+
+.responses-page-body .dashboard-topbar h1 {
+    margin: 5px 0 0;
+    color: var(--response-deep);
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: -0.6px;
+}
+
+.responses-page-body .topbar-subtitle {
+    color: #718f7b;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.responses-page-body .topbar-user {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.responses-page-body .user-avatar {
+    background: linear-gradient(135deg, #16845b, #277c91);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(22, 132, 91, 0.20);
+}
+
+.responses-page-body .user-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.responses-page-body .user-info strong {
+    color: #173c2b !important;
+    font-size: 13px;
+    font-weight: 800;
+    opacity: 1;
+    visibility: visible;
+}
+
+.responses-page-body .user-info span {
+    color: #718879 !important;
+    font-size: 10px;
+}
+
+/* =====================================================
+   PAGE CONTENT
+===================================================== */
+
+.responses-page-body .responses-page {
+    padding: 30px 34px 10px;
+    background: #ffffff;
+}
+
+.responses-page-body .responses-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 26px;
+}
+
+.responses-page-body .responses-heading h2 {
+    margin: 0 0 8px;
+    color: var(--response-deep);
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -0.9px;
+}
+
+.responses-page-body .responses-heading p {
+    max-width: 520px;
+    margin: 0;
+    color: var(--response-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* =====================================================
+   STATISTICS
+===================================================== */
+
+.responses-page-body .response-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 19px;
+    margin-bottom: 27px;
+}
+
+.responses-page-body .response-stat-card {
+    position: relative;
+    overflow: hidden;
+
+    min-height: 165px;
+    padding: 23px;
+
+    border: 1px solid #d4e9dc;
+    border-left: 4px solid #16845b;
+    border-radius: 16px;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff 0%,
+        #f1f9f4 100%
+    );
+
+    box-shadow: 0 7px 20px rgba(24, 86, 52, 0.055);
+    transition: 0.22s ease;
+}
+
+.responses-page-body .response-stat-card::after {
+    content: "";
+    position: absolute;
+
+    width: 115px;
+    height: 115px;
+
+    right: -43px;
+    bottom: -48px;
+
+    border-radius: 50%;
+    background: rgba(22, 132, 91, 0.09);
+}
+
+.responses-page-body .response-stat-card:hover {
+    transform: translateY(-4px);
+    border-color: #a9d5b6;
+
+    box-shadow: 0 12px 26px rgba(24, 86, 52, 0.10);
+}
+
+/* Different Green Accents */
+
+.responses-page-body .response-stat-card:nth-child(1) {
+    border-left-color: #16845b;
+}
+
+.responses-page-body .response-stat-card:nth-child(2) {
+    border-left-color: #218c83;
+}
+
+.responses-page-body .response-stat-card:nth-child(3) {
+    border-left-color: #277c91;
+}
+
+/* Statistic Icons */
+
+.responses-page-body .response-stat-icon {
+    width: 43px;
+    height: 43px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 19px;
+    border-radius: 13px;
+    font-size: 19px;
+}
+
+.responses-page-body .response-stat-card:nth-child(1) .response-stat-icon {
+    background: linear-gradient(135deg, #d9f0e1, #bce6ca) !important;
+    color: #16764d !important;
+}
+
+.responses-page-body .response-stat-card:nth-child(2) .response-stat-icon {
+    background: linear-gradient(135deg, #d5eee4, #b6dfce) !important;
+    color: #187b5b !important;
+}
+
+.responses-page-body .response-stat-card:nth-child(3) .response-stat-icon {
+    background: linear-gradient(135deg, #dceef1, #c2e4e6) !important;
+    color: #277d91 !important;
+}
+
+.responses-page-body .response-stat-card > span {
+    display: block;
+    color: #617c69;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.responses-page-body .response-stat-card h3 {
+    position: relative;
+    z-index: 1;
+
+    margin: 8px 0 0;
+
+    color: #16452f;
+    font-size: 31px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+/* =====================================================
+   RESPONSE TOOLBAR
+===================================================== */
+
+.responses-page-body .response-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 18px;
+    flex-wrap: wrap;
+
+    margin-bottom: 18px;
+    padding: 19px 22px;
+
+    border: 1px solid #cfe5d6;
+    border-radius: 15px;
+
+    background: linear-gradient(
+        110deg,
+        #e3f3e9 0%,
+        #f0f8f3 45%,
+        #ffffff 100%
+    );
+
+    box-shadow: 0 5px 16px rgba(24, 86, 52, 0.045);
+}
+
+.responses-page-body .response-toolbar h3 {
+    margin: 0;
+    color: #214b34;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.responses-page-body .response-controls {
+    display: flex;
+    gap: 11px;
+    flex-wrap: wrap;
+}
+
+.responses-page-body .response-controls select,
+.responses-page-body .response-controls input {
+    min-height: 43px;
+    padding: 0 14px;
+
+    border: 1px solid #d6e6da;
+    border-radius: 9px;
+
+    outline: none;
+    background: #ffffff;
+    color: #315943;
+
+    font-family: inherit;
+    font-size: 12px;
+
+    transition: 0.2s ease;
+}
+
+.responses-page-body .response-controls select {
+    min-width: 190px;
+}
+
+.responses-page-body .response-controls input {
+    min-width: 220px;
+}
+
+.responses-page-body .response-controls input::placeholder {
+    color: #91a99a;
+}
+
+.responses-page-body .response-controls select:focus,
+.responses-page-body .response-controls input:focus {
+    border-color: #43a975;
+    box-shadow: 0 0 0 4px rgba(22, 132, 91, 0.10);
+}
+
+/* =====================================================
+   RESPONSES TABLE
+===================================================== */
+
+.responses-page-body .responses-table-card {
+    overflow: hidden;
+    padding: 22px;
+
+    border: 1px solid #d5e8db;
+    border-radius: 16px;
+
+    background: #ffffff;
+
+    box-shadow: 0 7px 22px rgba(24, 86, 52, 0.05);
+}
+
+.responses-page-body .responses-table {
+    width: 100%;
+    min-width: 700px;
+
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+/* Table Header */
+
+.responses-page-body .responses-table thead th {
+    padding: 16px 15px;
+
+    border-bottom: 1px solid #176b49;
+
+    background: linear-gradient(
+        105deg,
+        #176b49,
+        #21836a
+    );
+
+    color: #ffffff;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+
+    text-align: left;
+    white-space: nowrap;
+}
+
+.responses-page-body .responses-table thead th:first-child {
+    border-radius: 9px 0 0 9px;
+}
+
+.responses-page-body .responses-table thead th:last-child {
+    border-radius: 0 9px 9px 0;
+}
+
+/* Table Body */
+
+.responses-page-body .responses-table tbody td {
+    padding: 17px 15px;
+
+    border-bottom: 1px solid #edf3ee;
+
+    color: #526c5b;
+    font-size: 12px;
+
+    vertical-align: middle;
+}
+
+.responses-page-body .responses-table tbody tr {
+    transition: 0.18s ease;
+}
+
+.responses-page-body .responses-table tbody tr:hover {
+    background: #f0f8f2;
+}
+
+.responses-page-body .responses-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+/* Respondent Avatar */
+
+.responses-page-body .respondent-avatar {
+    width: 35px;
+    height: 35px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-right: 9px;
+
+    border-radius: 11px;
+
+    background: linear-gradient(135deg, #d7efdf, #bde3c9);
+    color: #176b47;
+
+    font-size: 12px;
+    font-weight: 800;
+}
+
+/* View Button */
+
+.responses-page-body .response-view-btn {
+    padding: 8px 13px;
+
+    border: 1px solid #a9d8ba;
+    border-radius: 8px;
+
+    background: linear-gradient(
+        110deg,
+        #dff3e5,
+        #c9ead5
+    );
+
+    color: #176b47;
+
+    font-size: 11px;
+    font-weight: 800;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.responses-page-body .response-view-btn:hover {
+    border-color: #82c49a;
+    background: #c0e5cc;
+    color: #105d40;
+    transform: translateY(-1px);
+}
+
+/* =====================================================
+   EMPTY STATE
+===================================================== */
+
+.responses-page-body .response-empty {
+    padding: 65px 20px;
+    text-align: center;
+    color: #718879;
+}
+
+.responses-page-body .response-empty i {
+    width: 75px;
+    height: 75px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 18px;
+
+    border-radius: 23px;
+
+    background: linear-gradient(135deg, #e1f3e6, #c9e9d3);
+    color: #16845b;
+
+    font-size: 32px;
+}
+
+.responses-page-body .response-empty h4 {
+    margin-bottom: 9px;
+    color: #214b34;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.responses-page-body .response-empty p {
+    color: #718879;
+    font-size: 12px;
+}
+
+/* =====================================================
+   RESPONSE MESSAGE
+===================================================== */
+
+.responses-page-body #responseMessage {
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+.responses-page-body #responseMessage:empty {
+    display: none;
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.responses-page-body .dashboard-footer {
+    margin: 25px 34px 0;
+    padding: 20px 0;
+
+    border-top: 1px solid #dcebe0;
+
+    color: #718879;
+    font-size: 11px;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 1000px) {
+
+    .responses-page-body .responses-page {
+        padding-right: 23px;
+        padding-left: 23px;
+    }
+
+    .responses-page-body .response-stat-card {
+        padding: 19px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .responses-page-body .dashboard-topbar {
+        padding: 17px 20px;
+    }
+
+    .responses-page-body .responses-page {
+        padding: 23px 18px 10px;
+    }
+
+    .responses-page-body .responses-heading h2 {
+        font-size: 23px;
+    }
+
+    .responses-page-body .response-stats {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .responses-page-body .response-stat-card {
+        min-height: 135px;
+    }
+
+    .responses-page-body .response-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 17px;
+    }
+
+    .responses-page-body .response-controls {
+        width: 100%;
+    }
+
+    .responses-page-body .response-controls select,
+    .responses-page-body .response-controls input {
+        width: 100%;
+    }
+
+    .responses-page-body .responses-table-card {
+        padding: 12px;
+    }
+
+    .responses-page-body .dashboard-footer {
+        margin-right: 18px;
+        margin-left: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .responses-page-body .responses-page {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    .responses-page-body .responses-heading h2 {
+        font-size: 21px;
+    }
+
+    .responses-page-body .response-stat-card {
+        padding: 17px;
+    }
+
+    .responses-page-body .response-stat-card h3 {
+        font-size: 27px;
+    }
+
+    .responses-page-body .response-toolbar {
+        padding: 15px;
+    }
+
+    .responses-page-body .responses-table-card {
+        padding: 8px;
+    }
+
+    .responses-page-body .dashboard-footer {
+        margin-right: 12px;
+        margin-left: 12px;
+    }
+}
+/* Sidebar Navigation Text — Pure White */
+
+.responses-page-body .dashboard-sidebar .sidebar-link,
+.responses-page-body .dashboard-sidebar .sidebar-link span,
+.responses-page-body .dashboard-sidebar .sidebar-link i {
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+/* Section Headings */
+
+.responses-page-body .dashboard-sidebar .sidebar-label {
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+/* Active Page */
+
+.responses-page-body .dashboard-sidebar .sidebar-link.active,
+.responses-page-body .dashboard-sidebar .sidebar-link.active span,
+.responses-page-body .dashboard-sidebar .sidebar-link.active i {
+    color: #ffffff !important;
+}
+
+/* =====================================================
+   FORMORA RESPONSES — ANALYTICS DESIGN STANDARD
+   Main Background + Responses Heading
+   TOPBAR REMAINS WHITE
+   SIDEBAR REMAINS UNCHANGED
+===================================================== */
+
+
+/* 1. MAIN PAGE BACKGROUND */
+
+.responses-page-body {
+    background:
+        radial-gradient(
+            circle at 90% 8%,
+            #d9eaff 0,
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 5% 60%,
+            #d8f2e4 0,
+            transparent 28%
+        ),
+        #eaf1f8 !important;
+}
+
+.responses-page-body .dashboard-layout,
+.responses-page-body .dashboard-main,
+.responses-page-body .responses-page {
+    background: transparent !important;
+}
+
+
+/* 2. RESPONSES HEADING — ANALYTICS GRADIENT */
+
+.responses-page-body .responses-heading {
+    position: relative;
+    overflow: hidden;
+
+    padding: 25px 30px;
+    border-radius: 18px;
+
+    background: linear-gradient(
+        115deg,
+        #064e3b 0%,
+        #087f5b 48%,
+        #1d4ed8 100%
+    ) !important;
+
+    border: none !important;
+
+    box-shadow: 0 14px 32px rgba(20, 75, 125, 0.18);
+}
+
+
+/* Decorative circles */
+
+.responses-page-body .responses-heading::before {
+    content: "";
+    position: absolute;
+
+    width: 230px;
+    height: 230px;
+
+    right: 120px;
+    top: -140px;
+
+    border: 1px solid rgba(255,255,255,0.13);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 28px rgba(255,255,255,0.035),
+        0 0 0 58px rgba(255,255,255,0.025);
+
+    pointer-events: none;
+}
+
+.responses-page-body .responses-heading::after {
+    content: "";
+    position: absolute;
+
+    width: 180px;
+    height: 180px;
+
+    right: -65px;
+    bottom: -105px;
+
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 25px rgba(255,255,255,0.025),
+        0 0 0 50px rgba(255,255,255,0.02);
+
+    pointer-events: none;
+}
+
+
+/* Heading content above decorations */
+
+.responses-page-body .responses-heading > * {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* Heading title */
+
+.responses-page-body .responses-heading h2 {
+    color: #ffffff !important;
+}
+
+
+/* Heading description */
+
+.responses-page-body .responses-heading p {
+    color: #e0edff !important;
+}
+
+
+/* 3. TOPBAR — PRESERVE ORIGINAL WHITE DESIGN */
+
+.responses-page-body .dashboard-topbar {
+    background: #ffffff !important;
+    border-bottom: 1px solid #e0ece3 !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .responses-page-body .responses-heading {
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    .responses-page-body .responses-heading::before {
+        right: -100px;
+    }
+}
+
+/* =========================================
+   FORMORA — INDIVIDUAL RESPONSE DETAILS
+   Emerald + Royal Blue Design
+========================================= */
+
+.response-details-view {
+    width: 100%;
+    margin-top: 28px;
+}
+
+.response-details-view[hidden] {
+    display: none !important;
+}
+
+/* TOP HEADING */
+
+.response-details-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 28px;
+    padding: 27px 30px;
+    border-radius: 19px;
+    background: linear-gradient(
+        115deg,
+        #064e3b 0%,
+        #087f5b 48%,
+        #1d4ed8 100%
+    );
+    box-shadow: 0 12px 28px rgba(8, 80, 75, 0.15);
+}
+
+.response-details-topbar h2 {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 800;
+    margin: 7px 0;
+}
+
+.response-details-topbar p {
+    color: #e0f2fe;
+    margin: 0;
+    font-size: 13px;
+}
+
+.response-details-eyebrow {
+    color: #bcebd7;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+/* BACK BUTTON */
+
+.response-back-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 12px 19px;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 10px;
+    background: rgba(255,255,255,0.14);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: 0.25s ease;
+    cursor: pointer;
+}
+
+.response-back-btn:hover {
+    background: #ffffff;
+    color: #087f5b;
+    transform: translateY(-2px);
+}
+
+.response-details-bottom {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 24px;
+}
+
+.response-details-bottom .response-back-btn {
+    background: linear-gradient(110deg, #087f5b, #1d4ed8);
+    border: none;
+}
+
+/* SUMMARY CARD */
+
+.response-summary-card {
+    padding: 27px;
+    margin-bottom: 30px;
+    border: 1px solid #d9e9e4;
+    border-radius: 18px;
+    background:
+        radial-gradient(circle at 100% 0%, rgba(29,78,216,0.09), transparent 35%),
+        linear-gradient(135deg, #f0faf4, #edf4ff);
+    box-shadow: 0 8px 24px rgba(22, 80, 75, 0.06);
+}
+
+.response-summary-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.response-summary-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #087f5b, #2563eb);
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.response-summary-label {
+    display: block;
+    color: #087f5b;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    margin-bottom: 5px;
+}
+
+.response-summary-header h3 {
+    margin: 0;
+    color: #105d40;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.response-submitted-badge {
+    margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 13px;
+    border-radius: 30px;
+    background: #d9f3e5;
+    color: #087f5b;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* SUMMARY INFORMATION */
+
+.response-summary-info {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 27px;
+}
+
+.response-info-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid rgba(22,132,91,0.10);
+    border-radius: 13px;
+    background: rgba(255,255,255,0.78);
+}
+
+.response-info-item > i {
+    font-size: 21px;
+    color: #16845b;
+    flex-shrink: 0;
+}
+
+.response-info-item div {
+    min-width: 0;
+}
+
+.response-info-item span {
+    display: block;
+    margin-bottom: 5px;
+    color: #78908c;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.response-info-item strong {
+    display: block;
+    color: #244b40;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.response-submission-id {
+    margin-top: 19px;
+    padding-top: 15px;
+    border-top: 1px solid #dceae7;
+    color: #78908c;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+/* QUESTIONS HEADING */
+
+.response-answers-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 19px;
+}
+
+.response-answers-heading > div > span {
+    color: #087f5b;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.response-answers-heading h3 {
+    color: #173f34;
+    font-size: 22px;
+    font-weight: 800;
+    margin: 5px 0 0;
+}
+
+.response-question-count {
+    padding: 8px 13px;
+    border-radius: 9px;
+    background: #e7efff;
+    color: #2454ad;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* QUESTION CARDS */
+
+.response-questions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.response-question-card {
+    padding: 23px;
+    border: 1px solid #dfebe7;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 5px 18px rgba(25, 70, 65, 0.045);
+    transition: 0.25s ease;
+}
+
+.response-question-card:hover {
+    border-color: #b8dcd0;
+    box-shadow: 0 9px 24px rgba(22,132,91,0.08);
+}
+
+.response-question-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.response-question-number {
+    width: 39px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #dff4e9, #e2edff);
+    color: #087f5b;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.response-question-heading h3 {
+    color: #173f34;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.6;
+    margin: 2px 0 5px;
+}
+
+.response-question-type {
+    display: inline-block;
+    color: #527d91;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.response-answer-area {
+    margin-top: 19px;
+    margin-left: 53px;
+    padding: 17px;
+    border-radius: 12px;
+    background: linear-gradient(110deg, #f0f8f3, #f0f4ff);
+    border: 1px solid #e1ecea;
+}
+
+.response-answer-label {
+    display: block;
+    margin-bottom: 10px;
+    color: #16845b;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.response-answer-text {
+    color: #294f46;
+    font-size: 14px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+/* MULTIPLE ANSWERS */
+
+.response-answer-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.response-answer-chip {
+    padding: 8px 13px;
+    border-radius: 9px;
+    background: #e2edff;
+    color: #2454ad;
+    font-size: 12px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+/* RATING */
+
+.response-rating {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.rating-number {
+    color: #087f5b;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.rating-stars {
+    display: flex;
+    gap: 5px;
+    color: #cbd5e1;
+    font-size: 18px;
+}
+
+.rating-stars .active {
+    color: #e6a52d;
+}
+
+/* YES / NO */
+
+.response-yes-no {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 15px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.answer-yes {
+    color: #087f5b;
+    background: #dff4e9;
+}
+
+.answer-no {
+    color: #b54747;
+    background: #fce9e9;
+}
+
+/* EMPTY ANSWER */
+
+.response-no-answer {
+    color: #84949a;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .response-details-topbar {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 22px;
+    }
+
+    .response-summary-info {
+        grid-template-columns: 1fr;
+    }
+
+    .response-submitted-badge {
+        margin-left: 0;
+    }
+
+    .response-answer-area {
+        margin-left: 0;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .response-details-topbar h2 {
+        font-size: 21px;
+    }
+
+    .response-summary-card {
+        padding: 18px;
+    }
+
+    .response-summary-header h3 {
+        font-size: 17px;
+    }
+
+    .response-question-card {
+        padding: 16px;
+    }
+
+    .response-question-heading h3 {
+        font-size: 14px;
+    }
+
+    .response-answers-heading h3 {
+        font-size: 18px;
+    }
+
+    .response-back-btn {
+        width: 100%;
+    }
+
+    .response-details-bottom {
+        display: block;
+    }
+
+}

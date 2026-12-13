@@ -1,0 +1,1778 @@
+/* =========================================
+   FORMORA - SURVEY BUILDER
+========================================= */
+
+.survey-builder-main {
+    max-width: 1600px;
+}
+
+/* INTRO SECTION */
+
+.builder-intro {
+    background: linear-gradient(110deg, #5142c9, #7561e8 65%, #9278f5);
+    padding: 32px 36px;
+    border-radius: 18px;
+    color: white;
+    margin-bottom: 28px;
+    position: relative;
+    overflow: hidden;
+}
+
+.builder-intro::after {
+    content: "";
+    position: absolute;
+    width: 230px;
+    height: 230px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 50%;
+    right: 7%;
+    top: -140px;
+    box-shadow: 0 0 0 35px rgba(255,255,255,0.04),
+                0 0 0 70px rgba(255,255,255,0.03);
+}
+
+.builder-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    padding: 7px 11px;
+    border-radius: 30px;
+    background: rgba(255,255,255,0.14);
+    margin-bottom: 14px;
+}
+
+.builder-intro h2 {
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.builder-intro p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: rgba(255,255,255,0.8);
+    max-width: 540px;
+    margin: 0;
+}
+
+
+/* BUILDER CARDS */
+
+.builder-card {
+    background: #ffffff;
+    border: 1px solid #ebedf3;
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 18px rgba(37,42,80,0.025);
+}
+
+.builder-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 23px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #f0f1f5;
+}
+
+.builder-heading-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 13px;
+    background: #f0edff;
+    color: #715be8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+    flex-shrink: 0;
+}
+
+.builder-card-heading h3 {
+    color: #202641;
+    font-size: 15px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.builder-card-heading p {
+    color: #a0a4b5;
+    font-size: 11px;
+    margin: 0;
+}
+
+
+/* FORM ELEMENTS */
+
+.builder-form-group {
+    margin-bottom: 23px;
+}
+
+.builder-form-group:last-child {
+    margin-bottom: 0;
+}
+
+.builder-form-group label {
+    display: block;
+    color: #333950;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.builder-form-group label span {
+    color: #ed6372;
+}
+
+.builder-form-group input,
+.builder-form-group textarea,
+.builder-form-group select {
+    display: block;
+    width: 100%;
+    background: #fbfbfd;
+    border: 1px solid #e7e9f0;
+    border-radius: 10px;
+    padding: 13px 15px;
+    color: #252a43;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+.builder-form-group input::placeholder,
+.builder-form-group textarea::placeholder {
+    color: #b5b8c5;
+}
+
+.builder-form-group input:focus,
+.builder-form-group textarea:focus,
+.builder-form-group select:focus {
+    background: #ffffff;
+    border-color: #806bea;
+    box-shadow: 0 0 0 4px rgba(113,91,232,0.09);
+}
+
+.builder-form-group textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.builder-form-group small {
+    display: block;
+    color: #a4a7b6;
+    font-size: 10px;
+    margin-top: 8px;
+}
+
+
+/* QUESTIONS */
+
+.question-heading {
+    margin-bottom: 22px;
+}
+
+.question-card {
+    border: 1px solid #e9eaf1;
+    border-radius: 13px;
+    padding: 22px;
+    margin-bottom: 18px;
+    background: #fdfdff;
+    transition: border-color 0.25s ease;
+}
+
+.question-card:focus-within {
+    border-color: #a69af0;
+}
+
+.question-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.question-number {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #715be8;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.question-number span {
+    width: 27px;
+    height: 27px;
+    border-radius: 8px;
+    background: #eeeaff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.remove-question-button {
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 9px;
+    background: #fff0f0;
+    color: #e15b6b;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.remove-question-button:hover {
+    background: #ffe0e3;
+    transform: translateY(-2px);
+}
+
+.question-fields {
+    display: grid;
+    grid-template-columns: 1fr 220px;
+    gap: 18px;
+}
+
+.question-card .builder-form-group {
+    margin-bottom: 17px;
+}
+
+.question-options {
+    margin-top: 15px;
+    padding: 16px;
+    background: #f6f5ff;
+    border-radius: 10px;
+}
+
+.question-options label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #55516f;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.question-options input {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #e5e1fa;
+    border-radius: 8px;
+    background: white;
+    font-family: inherit;
+    font-size: 11px;
+    outline: none;
+}
+
+.question-options input:focus {
+    border-color: #806bea;
+    box-shadow: 0 0 0 3px rgba(113,91,232,0.08);
+}
+
+.question-required {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #777d91;
+    font-size: 11px;
+    font-weight: 600;
+    margin-top: 16px;
+}
+
+.question-required input {
+    accent-color: #715be8;
+    width: 15px;
+    height: 15px;
+}
+
+
+/* ADD QUESTION BUTTON */
+
+.add-question-button {
+    width: 100%;
+    padding: 16px;
+    border: 1.5px dashed #b7acef;
+    border-radius: 11px;
+    background: #faf9ff;
+    color: #715be8;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.add-question-button:hover {
+    background: #f1eeff;
+    border-color: #715be8;
+}
+
+.add-question-button i {
+    font-size: 17px;
+    margin-right: 7px;
+}
+
+.question-helper {
+    color: #a0a4b5;
+    font-size: 10px;
+    margin: 12px 0 0;
+    text-align: center;
+}
+
+
+/* FEEDBACK MESSAGE */
+
+.survey-message {
+    display: none;
+    padding: 13px 16px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.survey-message.success {
+    display: block;
+    background: #e9f8f0;
+    color: #23865e;
+}
+
+.survey-message.error {
+    display: block;
+    background: #fff0f0;
+    color: #cf4557;
+}
+
+
+/* ACTION BUTTONS */
+
+.builder-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 13px;
+    margin: 28px 0;
+}
+
+.builder-cancel-button {
+    padding: 13px 22px;
+    border: 1px solid #e5e7ee;
+    border-radius: 9px;
+    text-decoration: none;
+    color: #777d91;
+    font-size: 11px;
+    font-weight: 700;
+    transition: all 0.2s ease;
+}
+
+.builder-cancel-button:hover {
+    background: #f4f4f8;
+    color: #444b60;
+}
+
+.builder-save-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 13px 24px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(110deg, #6552dc, #806bea);
+    color: white;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(101,82,220,0.18);
+    transition: all 0.25s ease;
+}
+
+.builder-save-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(101,82,220,0.25);
+}
+
+.builder-save-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .question-fields {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .builder-intro {
+        padding: 25px 22px;
+    }
+
+    .builder-intro h2 {
+        font-size: 20px;
+    }
+
+    .builder-card {
+        padding: 19px;
+    }
+
+    .builder-card-heading {
+        gap: 10px;
+    }
+
+    .builder-card-heading h3 {
+        font-size: 13px;
+    }
+
+    .question-card {
+        padding: 15px;
+    }
+
+    .builder-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .builder-save-button,
+    .builder-cancel-button {
+        text-align: center;
+        justify-content: center;
+    }
+}
+/* =========================================
+   FORMORA — LUXURY MINIMAL MY SURVEYS
+========================================= */
+
+.surveys-page-body .surveys-page {
+    padding: 35px;
+    color: #f5f1e8;
+}
+
+/* PAGE HEADING */
+
+.surveys-page-body .surveys-heading h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: #f1e7d2;
+    margin: 0;
+}
+
+.surveys-page-body .surveys-heading p {
+    color: #99958c;
+    font-size: 14px;
+}
+
+.surveys-page-body .surveys-heading .btn-primary {
+    background: #c6a76a;
+    border: 1px solid #c6a76a;
+    color: #111;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-weight: 600;
+}
+
+.surveys-page-body .surveys-heading .btn-primary:hover {
+    background: #a8894d;
+    border-color: #a8894d;
+}
+
+/* SEARCH AND FILTER TOOLBAR */
+
+.surveys-page-body .survey-toolbar {
+    background: #151515;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.surveys-page-body .survey-search input,
+.surveys-page-body .survey-filter {
+    background: #101010;
+    border: 1px solid #343434;
+    color: #f5f1e8;
+    border-radius: 8px;
+    padding: 12px 15px;
+}
+
+.surveys-page-body .survey-search input {
+    padding-left: 42px;
+}
+
+.surveys-page-body .survey-search input::placeholder {
+    color: #777;
+}
+
+.surveys-page-body .survey-search i {
+    color: #c6a76a;
+}
+
+.surveys-page-body .survey-search input:focus,
+.surveys-page-body .survey-filter:focus {
+    border-color: #c6a76a;
+    box-shadow: 0 0 0 3px rgba(198, 167, 106, 0.12);
+    outline: none;
+}
+
+.surveys-page-body .survey-filter option {
+    background: #151515;
+    color: #f5f1e8;
+}
+
+/* SURVEY TABLE */
+
+.surveys-page-body .survey-list-card {
+    background: #151515;
+    border: 1px solid #292929;
+    border-radius: 12px;
+}
+
+.surveys-page-body .survey-table {
+    color: #e8e3d9;
+}
+
+.surveys-page-body .survey-table th {
+    background: #1c1c1c;
+    color: #c6a76a;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    padding: 18px 20px;
+    border-bottom: 1px solid #333;
+}
+
+.surveys-page-body .survey-table td {
+    color: #d5d0c7;
+    border-top: 1px solid #292929;
+    padding: 20px;
+}
+
+.surveys-page-body .survey-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.surveys-page-body .survey-table tbody tr:hover {
+    background: #1d1d1d;
+}
+
+.surveys-page-body .survey-title-cell {
+    color: #f1e7d2;
+}
+
+.surveys-page-body .survey-description-cell {
+    color: #89857d;
+}
+
+/* STATUS BADGES */
+
+.surveys-page-body .status-published {
+    background: rgba(45, 150, 95, 0.13);
+    color: #72c99b;
+    border: 1px solid rgba(45, 150, 95, 0.25);
+}
+
+.surveys-page-body .status-draft {
+    background: rgba(198, 167, 106, 0.12);
+    color: #d9bd83;
+    border: 1px solid rgba(198, 167, 106, 0.25);
+}
+
+.surveys-page-body .status-closed {
+    background: rgba(190, 75, 75, 0.12);
+    color: #e18b8b;
+    border: 1px solid rgba(190, 75, 75, 0.25);
+}
+
+/* ACTION BUTTONS */
+
+.surveys-page-body .survey-action-btn {
+    background: #202020;
+    border: 1px solid #383838;
+    color: #c6a76a;
+    border-radius: 7px;
+    transition: all 0.2s ease;
+}
+
+.surveys-page-body .survey-action-btn:hover {
+    background: #c6a76a;
+    border-color: #c6a76a;
+    color: #111;
+    transform: translateY(-2px);
+}
+
+/* EMPTY STATE */
+
+.surveys-page-body .empty-surveys {
+    color: #f1e7d2;
+}
+
+.surveys-page-body .empty-surveys i {
+    color: #c6a76a;
+}
+
+.surveys-page-body .empty-surveys h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+}
+
+.surveys-page-body .empty-surveys p {
+    color: #99958c;
+}
+
+/* LOADING STATE */
+
+.surveys-page-body .survey-table .spinner-border {
+    color: #c6a76a !important;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .surveys-page-body .surveys-page {
+        padding: 22px;
+    }
+
+    .surveys-page-body .surveys-heading h1 {
+        font-size: 34px;
+    }
+
+    .surveys-page-body .survey-toolbar {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .surveys-page-body .surveys-page {
+        padding: 16px;
+    }
+
+    .surveys-page-body .surveys-heading h1 {
+        font-size: 30px;
+    }
+
+    .surveys-page-body .surveys-heading .btn-primary {
+        width: 100%;
+    }
+}
+/* =========================================
+   FORMORA — LUXURY MINIMAL SURVEY BUILDER
+========================================= */
+
+.survey-builder-page .survey-builder-main {
+    background: #0d0d0d;
+}
+
+/* TOPBAR */
+
+.survey-builder-page .dashboard-topbar h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 34px;
+    color: #f1e7d2;
+    font-weight: 600;
+}
+
+.survey-builder-page .topbar-subtitle {
+    color: #c6a76a;
+    font-size: 10px;
+    letter-spacing: 1.8px;
+    margin-bottom: 5px;
+}
+
+/* INTRODUCTION */
+
+.survey-builder-page .builder-intro {
+    background: linear-gradient(120deg, #191714, #111111);
+    border: 1px solid #393126;
+    border-radius: 14px;
+    padding: 38px;
+    margin: 30px 35px;
+    position: relative;
+    overflow: hidden;
+}
+
+.survey-builder-page .builder-intro::after {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border: 1px solid rgba(198, 167, 106, 0.15);
+    border-radius: 50%;
+    right: -65px;
+    top: -95px;
+}
+
+.survey-builder-page .builder-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #c6a76a;
+    font-size: 11px;
+    letter-spacing: 1.8px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.survey-builder-page .builder-intro h2 {
+    font-family: 'Cormorant Garamond', serif;
+    color: #f1e7d2;
+    font-size: 42px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.survey-builder-page .builder-intro p {
+    color: #a7a197;
+    max-width: 600px;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* BUILDER CARDS */
+
+.survey-builder-page #surveyForm {
+    padding: 0 35px;
+}
+
+.survey-builder-page .builder-card {
+    background: #151515;
+    border: 1px solid #2b2b2b;
+    border-radius: 13px;
+    padding: 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.survey-builder-page .builder-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 22px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #303030;
+}
+
+.survey-builder-page .builder-heading-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(198, 167, 106, 0.12);
+    color: #c6a76a;
+    font-size: 20px;
+}
+
+.survey-builder-page .builder-card-heading h3 {
+    font-family: 'Cormorant Garamond', serif;
+    color: #f1e7d2;
+    font-size: 27px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.survey-builder-page .builder-card-heading p {
+    color: #99958c;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* FORM FIELDS */
+
+.survey-builder-page .builder-form-group {
+    margin-bottom: 23px;
+}
+
+.survey-builder-page .builder-form-group label,
+.survey-builder-page .question-options > label {
+    display: block;
+    color: #e8e0d2;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.survey-builder-page .builder-form-group label span {
+    color: #c6a76a;
+}
+
+.survey-builder-page .builder-form-group input,
+.survey-builder-page .builder-form-group textarea,
+.survey-builder-page .builder-form-group select,
+.survey-builder-page .question-options input {
+    width: 100%;
+    background: #101010;
+    border: 1px solid #383838;
+    border-radius: 8px;
+    padding: 13px 15px;
+    color: #f1e7d2;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.survey-builder-page .builder-form-group input::placeholder,
+.survey-builder-page .builder-form-group textarea::placeholder,
+.survey-builder-page .question-options input::placeholder {
+    color: #77736b;
+}
+
+.survey-builder-page .builder-form-group input:focus,
+.survey-builder-page .builder-form-group textarea:focus,
+.survey-builder-page .builder-form-group select:focus,
+.survey-builder-page .question-options input:focus {
+    border-color: #c6a76a;
+    box-shadow: 0 0 0 3px rgba(198, 167, 106, 0.10);
+}
+
+.survey-builder-page .builder-form-group select option {
+    background: #151515;
+    color: #f1e7d2;
+}
+
+.survey-builder-page .builder-form-group small,
+.survey-builder-page .question-options small {
+    display: block;
+    color: #89857d;
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+/* QUESTION CARDS */
+
+.survey-builder-page .question-card {
+    background: #101010;
+    border: 1px solid #36322a;
+    border-radius: 11px;
+    padding: 23px;
+    margin-bottom: 18px;
+    transition: border-color 0.2s;
+}
+
+.survey-builder-page .question-card:hover {
+    border-color: #766343;
+}
+
+.survey-builder-page .question-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.survey-builder-page .question-number {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #c6a76a;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.survey-builder-page .question-number span {
+    width: 30px;
+    height: 30px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(198, 167, 106, 0.13);
+    border: 1px solid rgba(198, 167, 106, 0.25);
+    border-radius: 8px;
+    color: #e2c58d;
+}
+
+.survey-builder-page .remove-question-button {
+    width: 36px;
+    height: 36px;
+    background: #201515;
+    border: 1px solid #493030;
+    border-radius: 8px;
+    color: #d78383;
+    transition: all 0.2s;
+}
+
+.survey-builder-page .remove-question-button:hover {
+    background: #9e3d3d;
+    border-color: #9e3d3d;
+    color: white;
+}
+
+.survey-builder-page .question-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.survey-builder-page .question-fields .builder-form-group {
+    margin-bottom: 18px;
+}
+
+.survey-builder-page .question-options {
+    margin-bottom: 20px;
+}
+
+.survey-builder-page .question-options[hidden] {
+    display: none !important;
+}
+
+/* REQUIRED QUESTION */
+
+.survey-builder-page .question-required {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #c4bcae;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.survey-builder-page .question-required input {
+    width: 16px;
+    height: 16px;
+    accent-color: #c6a76a;
+    cursor: pointer;
+}
+
+/* ADD QUESTION */
+
+.survey-builder-page .add-question-button {
+    width: 100%;
+    padding: 15px;
+    border: 1px dashed #806c48;
+    border-radius: 9px;
+    background: rgba(198, 167, 106, 0.05);
+    color: #d5b77e;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.survey-builder-page .add-question-button:hover {
+    background: rgba(198, 167, 106, 0.12);
+    border-color: #c6a76a;
+}
+
+.survey-builder-page .add-question-button i {
+    margin-right: 8px;
+    font-size: 16px;
+}
+
+.survey-builder-page .question-helper {
+    color: #858078;
+    font-size: 11px;
+    margin: 13px 0 0;
+}
+
+/* FEEDBACK MESSAGE */
+
+.survey-builder-page .survey-message {
+    margin: 0 0 20px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.survey-builder-page .survey-message:empty {
+    display: none;
+}
+
+.survey-builder-page .survey-message.success {
+    background: rgba(45, 150, 95, 0.12);
+    border: 1px solid rgba(45, 150, 95, 0.3);
+    color: #83d2a5;
+}
+
+.survey-builder-page .survey-message.error {
+    background: rgba(190, 75, 75, 0.12);
+    border: 1px solid rgba(190, 75, 75, 0.3);
+    color: #ed9999;
+}
+
+/* ACTION BUTTONS */
+
+.survey-builder-page .builder-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0 30px;
+}
+
+.survey-builder-page .builder-cancel-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 22px;
+    border: 1px solid #414141;
+    border-radius: 8px;
+    color: #c4bcae;
+    text-decoration: none;
+    font-size: 13px;
+    transition: all 0.2s;
+}
+
+.survey-builder-page .builder-cancel-button:hover {
+    background: #242424;
+    color: #f1e7d2;
+}
+
+.survey-builder-page .builder-save-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 12px 25px;
+    border: 1px solid #c6a76a;
+    border-radius: 8px;
+    background: #c6a76a;
+    color: #111;
+    font-size: 13px;
+    font-weight: 700;
+    transition: all 0.2s;
+}
+
+.survey-builder-page .builder-save-button:hover {
+    background: #a8894d;
+    border-color: #a8894d;
+    transform: translateY(-2px);
+}
+
+.survey-builder-page .builder-save-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* FOOTER */
+
+.survey-builder-page .dashboard-footer {
+    border-top: 1px solid #292929;
+    color: #858078;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .survey-builder-page .builder-intro {
+        margin: 22px;
+        padding: 28px;
+    }
+
+    .survey-builder-page #surveyForm {
+        padding: 0 22px;
+    }
+
+    .survey-builder-page .builder-intro h2 {
+        font-size: 34px;
+    }
+
+    .survey-builder-page .question-fields {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .survey-builder-page .builder-card {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 480px) {
+    .survey-builder-page .builder-intro {
+        margin: 16px;
+        padding: 23px;
+    }
+
+    .survey-builder-page #surveyForm {
+        padding: 0 16px;
+    }
+
+    .survey-builder-page .builder-intro h2 {
+        font-size: 29px;
+    }
+
+    .survey-builder-page .builder-card {
+        padding: 17px;
+    }
+
+    .survey-builder-page .builder-card-heading h3 {
+        font-size: 23px;
+    }
+
+    .survey-builder-page .question-card {
+        padding: 16px;
+    }
+
+    .survey-builder-page .builder-actions {
+        flex-direction: column-reverse;
+    }
+
+    .survey-builder-page .builder-cancel-button,
+    .survey-builder-page .builder-save-button {
+        width: 100%;
+    }
+}
+/* =========================================
+   FORMORA — LUXURY MINIMAL RESPONSES
+========================================= */
+
+.responses-page-body .responses-page {
+    padding: 30px 35px;
+    color: #f1e7d2;
+}
+
+/* PAGE HEADING */
+
+.responses-page-body .responses-heading {
+    margin-bottom: 28px;
+}
+
+.responses-page-body .responses-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #f1e7d2;
+}
+
+.responses-page-body .responses-heading p {
+    color: #99958c;
+    font-size: 13px;
+}
+
+/* STATISTICS */
+
+.responses-page-body .response-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.responses-page-body .response-stat-card {
+    background: #151515;
+    border: 1px solid #2d2d2d;
+    border-radius: 12px;
+    padding: 24px;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.responses-page-body .response-stat-card:hover {
+    border-color: #806c48;
+    transform: translateY(-3px);
+}
+
+.responses-page-body .response-stat-card span {
+    color: #a19a8e;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.responses-page-body .response-stat-card h3 {
+    color: #f1e7d2;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+.responses-page-body .response-stat-icon {
+    background: rgba(198, 167, 106, 0.12) !important;
+    color: #c6a76a !important;
+    border: 1px solid rgba(198, 167, 106, 0.18);
+    border-radius: 10px;
+}
+
+/* TOOLBAR */
+
+.responses-page-body .response-toolbar {
+    background: #151515;
+    border: 1px solid #2d2d2d;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.responses-page-body .response-toolbar h3 {
+    color: #f1e7d2;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.responses-page-body .response-controls select,
+.responses-page-body .response-controls input {
+    background: #101010;
+    color: #f1e7d2;
+    border: 1px solid #383838;
+    border-radius: 8px;
+    min-height: 43px;
+    padding: 0 14px;
+    font-size: 12px;
+    outline: none;
+}
+
+.responses-page-body .response-controls select:focus,
+.responses-page-body .response-controls input:focus {
+    border-color: #c6a76a;
+    box-shadow: 0 0 0 3px rgba(198, 167, 106, 0.10);
+}
+
+.responses-page-body .response-controls input::placeholder {
+    color: #77736b;
+}
+
+.responses-page-body .response-controls select option {
+    background: #151515;
+    color: #f1e7d2;
+}
+
+/* RESPONSE TABLE CARD */
+
+.responses-page-body .responses-table-card {
+    background: #151515;
+    border: 1px solid #2d2d2d;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.responses-page-body .responses-table {
+    color: #e8e0d2;
+}
+
+.responses-page-body .responses-table th {
+    background: #1d1d1d;
+    color: #c6a76a;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    padding: 17px 15px;
+    border-bottom: 1px solid #393939;
+}
+
+.responses-page-body .responses-table td {
+    color: #c8c1b5;
+    font-size: 12px;
+    padding: 17px 15px;
+    border-bottom: 1px solid #292929;
+}
+
+.responses-page-body .responses-table tbody tr {
+    transition: background 0.2s;
+}
+
+.responses-page-body .responses-table tbody tr:hover {
+    background: #1d1d1d;
+}
+
+/* RESPONDENT AVATAR */
+
+.responses-page-body .respondent-avatar {
+    background: rgba(198, 167, 106, 0.14);
+    color: #e2c58d;
+    border: 1px solid rgba(198, 167, 106, 0.22);
+    border-radius: 9px;
+    font-size: 12px;
+}
+
+/* VIEW BUTTON */
+
+.responses-page-body .response-view-btn {
+    background: rgba(198, 167, 106, 0.12);
+    border: 1px solid rgba(198, 167, 106, 0.25);
+    color: #d9bd83;
+    border-radius: 7px;
+    padding: 8px 13px;
+    transition: all 0.2s;
+}
+
+.responses-page-body .response-view-btn:hover {
+    background: #c6a76a;
+    border-color: #c6a76a;
+    color: #111;
+}
+
+/* EMPTY STATE */
+
+.responses-page-body .response-empty {
+    padding: 60px 20px;
+    color: #99958c;
+}
+
+.responses-page-body .response-empty i {
+    color: #c6a76a;
+    font-size: 45px;
+}
+
+.responses-page-body .response-empty h4 {
+    font-family: 'Cormorant Garamond', serif;
+    color: #f1e7d2;
+    font-size: 27px;
+    font-weight: 600;
+}
+
+.responses-page-body .response-empty p {
+    color: #99958c;
+    font-size: 12px;
+}
+
+/* ALERT MESSAGES */
+
+.responses-page-body #responseMessage .alert {
+    background: #201b13;
+    color: #e2c58d;
+    border: 1px solid #665538;
+}
+
+.responses-page-body #responseMessage .btn-close {
+    filter: invert(1);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .responses-page-body .responses-page {
+        padding: 22px;
+    }
+
+    .responses-page-body .response-stats {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .responses-page-body .responses-heading h2 {
+        font-size: 33px;
+    }
+
+    .responses-page-body .response-toolbar {
+        gap: 15px;
+    }
+
+    .responses-page-body .response-controls {
+        width: 100%;
+    }
+
+    .responses-page-body .response-controls select,
+    .responses-page-body .response-controls input {
+        width: 100%;
+    }
+
+    .responses-page-body .responses-table-card {
+        padding: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .responses-page-body .responses-page {
+        padding: 16px;
+    }
+
+    .responses-page-body .responses-heading h2 {
+        font-size: 29px;
+    }
+
+    .responses-page-body .response-stat-card {
+        padding: 19px;
+    }
+
+    .responses-page-body .response-stat-card h3 {
+        font-size: 33px;
+    }
+
+    .responses-page-body .response-toolbar {
+        padding: 16px;
+    }
+
+    .responses-page-body .responses-table-card {
+        padding: 8px;
+    }
+}
+
+/* =====================================================
+   FORMORA — EDIT SURVEY
+   Emerald Green + Royal Blue Design
+===================================================== */
+
+/* MAIN PAGE BACKGROUND */
+
+.dashboard-main {
+    background:
+        radial-gradient(circle at 90% 8%, #d9eaff 0, transparent 25%),
+        radial-gradient(circle at 5% 60%, #d8f2e4 0, transparent 28%),
+        #eaf1f8;
+}
+
+.surveys-page {
+    background: transparent;
+    padding: 28px 30px;
+}
+
+/* EDIT SURVEY HEADING */
+
+.surveys-page .surveys-heading {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 30px 34px;
+    margin-bottom: 28px;
+
+    background: linear-gradient(
+        115deg,
+        #064e3b 0%,
+        #087f5b 48%,
+        #1d4ed8 100%
+    );
+
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 20px;
+
+    box-shadow: 0 12px 28px rgba(6, 78, 59, 0.17);
+}
+
+.surveys-page .surveys-heading::before {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    right: 100px;
+    top: -165px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.surveys-page .surveys-heading::after {
+    content: "";
+    position: absolute;
+    width: 190px;
+    height: 190px;
+    right: -55px;
+    bottom: -125px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.surveys-page .surveys-heading h1 {
+    position: relative;
+    z-index: 1;
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.surveys-page .surveys-heading p {
+    position: relative;
+    z-index: 1;
+    color: #dceeea;
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+.surveys-page .surveys-heading .btn {
+    position: relative;
+    z-index: 2;
+    color: #064e3b;
+    background: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 10px;
+    font-weight: 700;
+    padding: 11px 18px;
+    transition: 0.25s ease;
+}
+
+.surveys-page .surveys-heading .btn:hover {
+    background: #dff4e9;
+    border-color: #dff4e9;
+    transform: translateY(-2px);
+}
+
+/* MAIN FORM CARD */
+
+.surveys-page .builder-card {
+    position: relative;
+    overflow: hidden;
+
+    padding: 34px;
+
+    background: linear-gradient(
+        145deg,
+        #f4fcf7 0%,
+        #edf6ff 52%,
+        #f0faf7 100%
+    );
+
+    border: 1px solid rgba(8, 127, 91, 0.17);
+    border-radius: 20px;
+
+    box-shadow:
+        0 12px 35px rgba(20, 76, 91, 0.09),
+        0 3px 10px rgba(29, 78, 216, 0.04);
+}
+
+/* FORM LABELS */
+
+.surveys-page .builder-card .form-label {
+    color: #164b3b;
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+/* INPUTS AND TEXTAREA */
+
+.surveys-page .builder-card .form-control,
+.surveys-page .builder-card .form-select {
+    min-height: 47px;
+    padding: 11px 14px;
+
+    color: #173b35;
+    background-color: rgba(255,255,255,0.85);
+
+    border: 1px solid #b8d9ce;
+    border-radius: 10px;
+
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+.surveys-page .builder-card textarea.form-control {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.surveys-page .builder-card .form-control::placeholder {
+    color: #91a8a4;
+}
+
+.surveys-page .builder-card .form-control:focus,
+.surveys-page .builder-card .form-select:focus {
+    color: #173b35;
+    background-color: #ffffff;
+    border-color: #087f5b;
+    box-shadow: 0 0 0 4px rgba(8, 127, 91, 0.11);
+}
+
+/* SECTION DIVIDERS */
+
+.surveys-page .builder-card hr {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        rgba(8,127,91,0.35),
+        rgba(29,78,216,0.25),
+        transparent
+    );
+    margin: 28px 0;
+    opacity: 1;
+}
+
+/* QUESTIONS HEADING */
+
+.surveys-page .builder-card h4 {
+    color: #064e3b;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.surveys-page .builder-card .text-muted {
+    color: #66817b !important;
+    font-size: 13px;
+}
+
+/* ADD QUESTION BUTTON */
+
+#addQuestionButton {
+    color: #ffffff;
+    background: linear-gradient(
+        110deg,
+        #087f5b,
+        #0d9488,
+        #1d4ed8
+    );
+    border: none;
+    border-radius: 10px;
+    padding: 10px 17px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 0 5px 14px rgba(8,127,91,0.16);
+    transition: 0.25s ease;
+}
+
+#addQuestionButton:hover {
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(29,78,216,0.19);
+}
+
+/* DYNAMIC QUESTION SECTIONS */
+
+#questionsContainer > * {
+    border-radius: 13px;
+}
+
+/* Common dynamically generated question cards */
+#questionsContainer .question-card,
+#questionsContainer .question-item,
+#questionsContainer .survey-question,
+#questionsContainer .builder-question {
+    padding: 22px;
+    margin-bottom: 17px;
+
+    background: linear-gradient(
+        120deg,
+        rgba(220,245,231,0.85),
+        rgba(224,237,255,0.82)
+    );
+
+    border: 1px solid rgba(8,127,91,0.15);
+    border-radius: 14px;
+}
+
+/* Inputs inside dynamic questions */
+
+#questionsContainer .form-control,
+#questionsContainer .form-select {
+    background-color: rgba(255,255,255,0.9);
+    border-color: #bddbd2;
+    border-radius: 9px;
+}
+
+#questionsContainer .form-control:focus,
+#questionsContainer .form-select:focus {
+    border-color: #087f5b;
+    box-shadow: 0 0 0 3px rgba(8,127,91,0.10);
+}
+
+/* BUTTONS INSIDE DYNAMIC QUESTIONS */
+
+#questionsContainer .btn {
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+#questionsContainer .btn:hover {
+    transform: translateY(-1px);
+}
+
+/* STATUS DROPDOWN */
+
+#surveyStatus {
+    max-width: 100%;
+}
+
+/* UPDATE BUTTON */
+
+#updateSurveyButton {
+    color: #ffffff;
+    background: linear-gradient(
+        110deg,
+        #087f5b,
+        #0d9488,
+        #1d4ed8
+    );
+    border: none;
+    border-radius: 10px;
+    padding: 12px 22px;
+    font-weight: 700;
+    box-shadow: 0 6px 16px rgba(8,127,91,0.18);
+    transition: 0.25s ease;
+}
+
+#updateSurveyButton:hover {
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 9px 20px rgba(29,78,216,0.20);
+}
+
+/* CANCEL BUTTON */
+
+.surveys-page .builder-card a.btn-outline-secondary {
+    color: #315b55;
+    background: rgba(255,255,255,0.65);
+    border: 1px solid #a9cfc0;
+    border-radius: 10px;
+    padding: 11px 22px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.surveys-page .builder-card a.btn-outline-secondary:hover {
+    color: #ffffff;
+    background: #315b55;
+    border-color: #315b55;
+}
+
+/* MESSAGE AREA */
+
+#surveyMessage {
+    border-radius: 9px;
+}
+
+/* FOOTER */
+
+.dashboard-main .dashboard-footer {
+    background: transparent;
+    color: #58747a;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .surveys-page {
+        padding: 20px 16px;
+    }
+
+    .surveys-page .surveys-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 25px 22px;
+    }
+
+    .surveys-page .builder-card {
+        padding: 24px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .surveys-page {
+        padding: 15px 12px;
+    }
+
+    .surveys-page .surveys-heading h1 {
+        font-size: 23px;
+    }
+
+    .surveys-page .builder-card {
+        padding: 20px 15px;
+    }
+
+    #addQuestionButton {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+
+    .surveys-page .builder-card h4 {
+        font-size: 19px;
+    }
+}

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Take Survey | Formora</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        :root {
+            --survey-green: #087f5b;
+            --survey-dark: #064e3b;
+            --survey-blue: #1d4ed8;
+            --survey-mint: #dff4e9;
+            --survey-sky: #e0edff;
+            --survey-text: #173b35;
+            --survey-muted: #647b83;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'Inter', sans-serif;
+            color: var(--survey-text);
+            background:
+                radial-gradient(circle at 8% 12%, #a7e8c9 0, transparent 32%),
+                radial-gradient(circle at 92% 18%, #a9caff 0, transparent 34%),
+                radial-gradient(circle at 50% 100%, #c8e9e8 0, transparent 38%),
+                linear-gradient(135deg, #e5f5ec 0%, #e5efff 55%, #d9f0ed 100%);
+        }
+
+        .survey-header {
+            padding: 18px 6%;
+            background: linear-gradient(
+                110deg,
+                #064e3b 0%,
+                #087f5b 48%,
+                #1d4ed8 100%
+            );
+            border-bottom: 1px solid rgba(255,255,255,0.18);
+            box-shadow: 0 5px 22px rgba(6, 78, 59, 0.18);
+        }
+
+        .survey-brand {
+            color: #ffffff;
+            font-size: 25px;
+            font-weight: 800;
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+
+        .survey-brand i {
+            color: #c5f5df;
+            margin-right: 7px;
+        }
+
+        .survey-header::after {
+            content: "SECURE SURVEY EXPERIENCE";
+            float: right;
+            margin-top: 7px;
+            color: #e0f2fe;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+        }
+
+        .survey-container {
+            max-width: 850px;
+            margin: 55px auto;
+            padding: 0 20px;
+        }
+
+        .survey-card {
+            overflow: hidden;
+            background: linear-gradient(
+                145deg,
+                #f4fcf7 0%,
+                #edf6ff 52%,
+                #f0faf7 100%
+            );
+            border: 1px solid rgba(8, 127, 91, 0.18);
+            border-radius: 22px;
+            box-shadow:
+                0 20px 55px rgba(20, 76, 91, 0.13),
+                0 5px 15px rgba(29, 78, 216, 0.06);
+        }
+
+        .survey-accent {
+            height: 10px;
+            background: linear-gradient(
+                115deg,
+                #064e3b 0%,
+                #087f5b 48%,
+                #1d4ed8 100%
+            );
+        }
+
+        .survey-content {
+            padding: 42px;
+        }
+
+        .survey-content h1 {
+            color: #064e3b;
+            font-size: 31px;
+            font-weight: 800;
+            letter-spacing: -0.8px;
+        }
+
+        .survey-description {
+            color: #58747a;
+            line-height: 1.8;
+        }
+
+        .survey-question {
+            margin-top: 25px;
+            padding: 23px;
+            background: linear-gradient(
+                120deg,
+                rgba(220, 245, 231, 0.75),
+                rgba(224, 237, 255, 0.72)
+            );
+            border: 1px solid rgba(8, 127, 91, 0.13);
+            border-radius: 15px;
+            transition: 0.25s ease;
+        }
+
+        .survey-question:hover {
+            border-color: rgba(29, 78, 216, 0.28);
+            box-shadow: 0 7px 20px rgba(29, 78, 216, 0.07);
+        }
+
+        .question-label {
+            color: #164b3b;
+            font-size: 16px;
+            font-weight: 700;
+            line-height: 1.6;
+        }
+
+        .required-mark {
+            color: #dc3545;
+            margin-left: 4px;
+        }
+
+        .survey-input {
+            width: 100%;
+            padding: 12px 15px;
+            color: #173b35;
+            background: rgba(255,255,255,0.85);
+            border: 1px solid #b8d9ce;
+            border-radius: 10px;
+            outline: none;
+            transition: 0.2s ease;
+        }
+
+        .survey-input:focus {
+            background: #ffffff;
+            border-color: #087f5b;
+            box-shadow: 0 0 0 4px rgba(8, 127, 91, 0.12);
+        }
+
+        .survey-option {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 10px 0;
+            padding: 11px 13px;
+            color: #315b55;
+            background: rgba(255,255,255,0.65);
+            border: 1px solid rgba(8, 127, 91, 0.10);
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.2s ease;
+        }
+
+        .survey-option:hover {
+            background: #e0f4e9;
+            border-color: #79c7a4;
+        }
+
+        .survey-option input {
+            accent-color: #087f5b;
+        }
+
+        .submit-survey {
+            display: inline-block;
+            padding: 13px 30px;
+            color: #ffffff;
+            font-weight: 700;
+            background: linear-gradient(
+                110deg,
+                #087f5b,
+                #0d9488,
+                #1d4ed8
+            );
+            border: none;
+            border-radius: 11px;
+            box-shadow: 0 7px 18px rgba(8, 127, 91, 0.22);
+            transition: 0.25s ease;
+        }
+
+        .submit-survey:hover {
+            color: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: 0 11px 24px rgba(29, 78, 216, 0.22);
+        }
+
+        .submission-success {
+            padding: 45px 20px 35px;
+            border-radius: 18px;
+            background:
+                radial-gradient(circle at 5% 5%, rgba(22, 132, 91, 0.10), transparent 38%),
+                radial-gradient(circle at 95% 95%, rgba(29, 78, 216, 0.12), transparent 40%),
+                linear-gradient(135deg, #f0faf4, #edf4ff);
+        }
+
+        .success-icon {
+            width: 88px;
+            height: 88px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 22px;
+            color: #ffffff;
+            font-size: 42px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #087f5b, #16845b 45%, #2563eb);
+            box-shadow: 0 12px 28px rgba(22, 132, 91, 0.22);
+        }
+
+        .success-label {
+            display: inline-block;
+            margin-bottom: 12px;
+            color: #087f5b;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .submission-success h2 {
+            color: #105d40;
+            font-size: 27px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+
+        .submission-success p {
+            max-width: 480px;
+            margin: 12px auto 25px;
+            color: #617783;
+            line-height: 1.8;
+        }
+
+        .success-return-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 13px 27px;
+            color: #ffffff !important;
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            background: linear-gradient(110deg, #064e3b, #087f5b 48%, #1d4ed8);
+            border: none;
+            border-radius: 11px;
+            box-shadow: 0 8px 20px rgba(8, 127, 91, 0.20);
+            transition: all 0.25s ease;
+        }
+
+        .success-return-btn:hover {
+            color: #ffffff !important;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px rgba(29, 78, 216, 0.24);
+        }
+
+        @media (max-width: 600px) {
+            .submission-success {
+                padding: 35px 12px 25px;
+            }
+
+            .submission-success h2 {
+                font-size: 23px;
+            }
+
+            .success-icon {
+                width: 75px;
+                height: 75px;
+                font-size: 35px;
+            }
+        }
+
+        .survey-footer {
+            margin-top: 25px;
+            color: #54716e;
+            text-align: center;
+            font-size: 13px;
+        }
+
+        .survey-footer strong {
+            color: #087f5b;
+        }
+
+        @media (max-width: 600px) {
+            .survey-header {
+                padding: 16px 5%;
+            }
+
+            .survey-header::after {
+                display: none;
+            }
+
+            .survey-container {
+                margin: 28px auto;
+                padding: 0 13px;
+            }
+
+            .survey-content {
+                padding: 24px 18px;
+            }
+
+            .survey-content h1 {
+                font-size: 25px;
+            }
+
+            .survey-question {
+                padding: 17px;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .survey-content {
+                padding: 20px 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="survey-header">
+        <a href="../index.html" class="survey-brand">
+            <i class="bi bi-ui-checks-grid"></i>
+            Formora
+        </a>
+
+        <span class="survey-header-label">
+            <i class="bi bi-shield-check"></i>
+            Secure Survey
+        </span>
+    </header>
+
+    <main class="survey-container">
+        <div class="survey-card">
+            <div class="survey-accent"></div>
+
+            <div class="survey-content" id="surveyContent">
+                <div class="text-center py-5">
+                    <div class="spinner-border"></div>
+                    <p class="mt-3 text-secondary">Loading survey...</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="survey-footer">
+            <i class="bi bi-check-circle-fill"></i>
+            Powered by <strong>Formora</strong>
+        </div>
+    </main>
+
+    <script src="../js/config.js"></script>
+    <script src="../js/modules/api.js"></script>
+    <script src="../js/modules/survey.js"></script>
+</body>
+
+</html>

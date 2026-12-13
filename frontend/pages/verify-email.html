@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Verify Email | Formora</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/auth.css">
+    <link rel="stylesheet" href="../css/verify-email.css">
+</head>
+
+<body class="auth-page verify-page">
+    <main class="verification-layout">
+        <section class="product-showcase">
+            <div class="showcase-brand">
+                <div class="showcase-logo">
+                    <i class="bi bi-bar-chart-line-fill"></i>
+                </div>
+                <span>Formora</span>
+                <span class="showcase-tag">SMART SURVEY PLATFORM</span>
+            </div>
+
+            <div class="showcase-content">
+                <div class="showcase-eyebrow">
+                    <span></span>
+                    SMARTER FEEDBACK. BETTER DECISIONS.
+                </div>
+
+                <h1>
+                    From Questions
+                    <span>to Meaningful</span>
+                    Insights.
+                </h1>
+
+                <p class="showcase-description">
+                    Create surveys, collect valuable feedback,
+                    and transform responses into meaningful
+                    insights with one intelligent platform.
+                </p>
+
+                <div class="showcase-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="bi bi-ui-checks-grid"></i>
+                        </div>
+                        <div>
+                            <h5>Survey Builder</h5>
+                            <p>Create and customize surveys easily.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="bi bi-people"></i>
+                        </div>
+                        <div>
+                            <h5>Response Collection</h5>
+                            <p>Share surveys and gather feedback.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="bi bi-graph-up-arrow"></i>
+                        </div>
+                        <div>
+                            <h5>Smart Analytics</h5>
+                            <p>Discover patterns through survey data.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="showcase-preview">
+                    <div class="preview-header">
+                        <div>
+                            <span class="preview-label">FORMORA ANALYTICS</span>
+                            <h6>Survey Performance</h6>
+                        </div>
+
+                        <div class="preview-status">
+                            <span></span>
+                            Live Insights
+                        </div>
+                    </div>
+
+                    <div class="preview-stats">
+                        <div class="preview-stat">
+                            <span>Total Responses</span>
+                            <strong>2,480</strong>
+                            <small>Across your surveys</small>
+                        </div>
+
+                        <div class="preview-stat">
+                            <span>Active Surveys</span>
+                            <strong>12</strong>
+                            <small>Currently published</small>
+                        </div>
+                    </div>
+
+                    <div class="preview-chart">
+                        <div class="chart-heading">
+                            <span>Response Activity</span>
+                            <span>Weekly Overview</span>
+                        </div>
+
+                        <div class="chart-bars">
+                            <span style="height: 35%"></span>
+                            <span style="height: 55%"></span>
+                            <span style="height: 43%"></span>
+                            <span style="height: 75%"></span>
+                            <span style="height: 58%"></span>
+                            <span style="height: 90%"></span>
+                            <span style="height: 70%"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="showcase-footer">
+                <span>CREATE.</span>
+                <span>COLLECT.</span>
+                <span>ANALYZE.</span>
+                <span class="footer-copy">© Formora</span>
+            </div>
+        </section>
+
+        <section class="verification-card">
+            <div class="verification-icon">
+                <i class="bi bi-envelope-check"></i>
+            </div>
+
+            <div class="brand">Formora</div>
+
+            <h2>Verify Your Email</h2>
+
+            <p>
+                We've sent a 6-digit verification code to your email address.
+                Enter the code below to activate your account.
+            </p>
+
+            <form id="verifyEmailForm">
+                <div class="mb-3 mt-4">
+                    <input
+                        type="email"
+                        id="verificationEmail"
+                        class="form-control"
+                        placeholder="Enter your registered email"
+                        required
+                    >
+                </div>
+
+                <div class="mb-3">
+                    <input
+                        type="text"
+                        id="verificationOTP"
+                        class="form-control otp-input"
+                        placeholder="000000"
+                        maxlength="6"
+                        inputmode="numeric"
+                        autocomplete="one-time-code"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="verify-btn" id="verifyEmailBtn">
+                    Verify Email
+                </button>
+            </form>
+
+            <div id="verificationMessage"></div>
+
+            <div class="resend-section">
+                <p class="mb-2">Didn't receive the code?</p>
+
+                <button type="button" class="resend-btn" id="resendOTPBtn">
+                    Resend Verification Code
+                </button>
+            </div>
+
+            <div class="mt-4">
+                <a href="login.html" class="text-decoration-none small">
+                    Back to Login
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/modules/verify-email.js"></script>
+</body>
+</html>

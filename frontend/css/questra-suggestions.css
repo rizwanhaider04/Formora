@@ -1,0 +1,1712 @@
+:root {
+    --questra-green: #087f5b;
+    --questra-dark-green: #064e3b;
+    --questra-light-green: #e4f5ed;
+    --questra-blue: #2563eb;
+    --questra-light-blue: #e8efff;
+    --questra-white: #ffffff;
+    --questra-text: #173c32;
+    --questra-muted: #71847d;
+}
+
+/* =========================================================
+   PAGE BACKGROUND
+========================================================= */
+
+.questra-page {
+    min-height: 100vh;
+    padding: 28px 5% 55px;
+    overflow-x: hidden;
+    color: var(--questra-text);
+
+    background:
+        radial-gradient(
+            ellipse at 5% 15%,
+            rgba(16, 163, 108, .23),
+            transparent 35%
+        ),
+        radial-gradient(
+            ellipse at 95% 5%,
+            rgba(37, 99, 235, .22),
+            transparent 35%
+        ),
+        radial-gradient(
+            ellipse at 75% 90%,
+            rgba(16, 163, 108, .16),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #e5f5ec,
+            #e7edff 55%,
+            #f1faf5
+        );
+}
+
+.questra-page *,
+.questra-page *::before,
+.questra-page *::after {
+    box-sizing: border-box;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.questra-page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    max-width: 1400px;
+    margin: 0 auto 42px;
+    padding: 17px 23px;
+
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 19px;
+
+    background: linear-gradient(
+        110deg,
+        rgba(6, 78, 59, .97),
+        rgba(8, 127, 91, .97) 52%,
+        rgba(37, 99, 235, .97)
+    );
+
+    box-shadow: 0 12px 30px rgba(6, 78, 59, .20);
+}
+
+.questra-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: .25s ease;
+}
+
+.questra-back-link:hover {
+    color: #d8fce9;
+    transform: translateX(-4px);
+}
+
+.questra-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.questra-brand-icon {
+    display: grid;
+    place-items: center;
+
+    width: 44px;
+    height: 44px;
+
+    border: 1px solid rgba(255,255,255,.35);
+    border-radius: 14px;
+
+    color: #ffffff;
+    font-size: 22px;
+
+    background: rgba(255,255,255,.16);
+    box-shadow: 0 5px 15px rgba(0,0,0,.12);
+}
+
+.questra-brand h2 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+}
+
+.questra-brand p {
+    margin: 3px 0 0;
+    color: rgba(255,255,255,.82);
+    font-size: 11px;
+}
+
+/* =========================================================
+   MAIN LAYOUT
+========================================================= */
+
+.questra-feature-layout {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1.45fr)
+        minmax(330px, .85fr);
+
+    align-items: stretch;
+    gap: 38px;
+
+    max-width: 1350px;
+    margin: auto;
+}
+
+.questra-feature-content {
+    min-width: 0;
+}
+
+/* =========================================================
+   FEATURE HEADING
+========================================================= */
+
+.questra-feature-heading {
+    position: relative;
+    margin-bottom: 27px;
+    padding: 30px;
+    overflow: hidden;
+
+    border: 1px solid rgba(255,255,255,.25);
+    border-left: 5px solid #34d399;
+    border-radius: 20px;
+
+    background:
+        radial-gradient(
+            circle at 95% 5%,
+            rgba(96,165,250,.35),
+            transparent 38%
+        ),
+        linear-gradient(
+            115deg,
+            #064e3b 0%,
+            #087f5b 48%,
+            #1d4ed8 100%
+        );
+
+    box-shadow: 0 15px 35px rgba(6,78,59,.22);
+}
+
+.questra-feature-heading::after {
+    content: "";
+    position: absolute;
+
+    width: 190px;
+    height: 190px;
+
+    top: -85px;
+    right: -55px;
+
+    border: 1px solid rgba(255,255,255,.16);
+    border-radius: 50%;
+
+    background: rgba(255,255,255,.07);
+}
+
+.questra-eyebrow {
+    position: relative;
+    z-index: 1;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--questra-green);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+}
+
+.questra-feature-heading .questra-eyebrow {
+    color: #a7f3d0;
+}
+
+.questra-feature-heading h1 {
+    position: relative;
+    z-index: 1;
+
+    margin: 13px 0;
+
+    color: #ffffff;
+    font-size: clamp(32px, 4vw, 47px);
+    font-weight: 850;
+    letter-spacing: -1.6px;
+}
+
+.questra-feature-heading p {
+    position: relative;
+    z-index: 1;
+
+    max-width: 620px;
+    margin-bottom: 0;
+
+    color: #e0f2fe;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+/* =========================================================
+   INPUT CARD
+========================================================= */
+
+.questra-work-card,
+.questra-result-card {
+    padding: 27px;
+
+    border: 1px solid rgba(255,255,255,.9);
+    border-radius: 21px;
+
+    background: rgba(255,255,255,.94);
+
+    box-shadow:
+        0 14px 38px rgba(22,70,54,.075),
+        0 3px 10px rgba(37,99,235,.045);
+}
+
+.questra-work-card {
+    border-top: 4px solid var(--questra-green);
+}
+
+.questra-work-card > label {
+    display: block;
+    margin-bottom: 12px;
+
+    color: var(--questra-dark-green);
+    font-size: 14px;
+    font-weight: 750;
+}
+
+#questra-topic {
+    display: block;
+    width: 100%;
+    min-height: 155px;
+
+    padding: 17px 18px;
+    resize: vertical;
+
+    border: 1px solid #d6e9df;
+    border-radius: 14px;
+    outline: none;
+
+    color: #23483a;
+
+    background: linear-gradient(
+        135deg,
+        #fbfffd,
+        #f1f5ff
+    );
+
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.8;
+
+    transition: .25s ease;
+}
+
+#questra-topic:focus {
+    border-color: var(--questra-green);
+
+    box-shadow:
+        0 0 0 3px rgba(8,127,91,.10),
+        0 5px 18px rgba(37,99,235,.06);
+
+    background: #ffffff;
+}
+
+#questra-topic::placeholder {
+    color: #9aada4;
+}
+
+/* =========================================================
+   INPUT FOOTER
+========================================================= */
+
+.questra-input-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    margin-top: 12px;
+
+    color: #84978f;
+    font-size: 11px;
+}
+
+/* =========================================================
+   MICROPHONE BUTTON
+========================================================= */
+
+.questra-icon-button {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+
+    width: 41px;
+    height: 41px;
+
+    border: 1px solid #cce7d9;
+    border-radius: 12px;
+
+    color: var(--questra-green);
+
+    background: linear-gradient(
+        135deg,
+        #e4f5ed,
+        #e8efff
+    );
+
+    font-size: 17px;
+    cursor: pointer;
+
+    transition: .25s ease;
+}
+
+.questra-icon-button:hover {
+    color: #ffffff;
+    border-color: transparent;
+
+    background: linear-gradient(
+        120deg,
+        var(--questra-green),
+        var(--questra-blue)
+    );
+
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   ACTION BUTTONS
+========================================================= */
+
+.questra-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 11px;
+
+    margin-top: 22px;
+}
+
+.questra-primary-button,
+.questra-secondary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    min-height: 46px;
+    padding: 0 20px;
+
+    border-radius: 12px;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 750;
+
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.questra-primary-button {
+    border: none;
+    color: #ffffff;
+
+    background: linear-gradient(
+        110deg,
+        #087f5b,
+        #0c956b 48%,
+        #2563eb
+    );
+
+    box-shadow: 0 7px 18px rgba(8,127,91,.22);
+}
+
+.questra-primary-button:hover {
+    color: #ffffff;
+    transform: translateY(-3px);
+
+    box-shadow: 0 11px 24px rgba(8,127,91,.28);
+}
+
+.questra-primary-button:disabled {
+    opacity: .6;
+    cursor: wait;
+    transform: none;
+}
+
+.questra-secondary-button {
+    border: 1px solid #d4e5e8;
+    color: var(--questra-green);
+
+    background: linear-gradient(
+        110deg,
+        #f0faf4,
+        #eef3ff
+    );
+}
+
+.questra-secondary-button:hover {
+    border-color: var(--questra-blue);
+    color: var(--questra-blue);
+    background: #ffffff;
+
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   RESULT CARD
+========================================================= */
+
+.questra-result-card {
+    position: relative;
+    min-height: 230px;
+    margin-top: 24px;
+
+    border-top: 4px solid var(--questra-blue);
+
+    background: linear-gradient(
+        145deg,
+        #ffffff,
+        #edf8f2 55%,
+        #edf2ff
+    );
+}
+
+.questra-result-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    padding-bottom: 17px;
+    border-bottom: 1px solid #e1ece8;
+}
+
+.questra-result-header h3 {
+    margin: 7px 0 0;
+
+    color: var(--questra-dark-green);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+#questra-result-status {
+    padding: 7px 12px;
+
+    border: 1px solid #d2e9dc;
+    border-radius: 30px;
+
+    color: var(--questra-green);
+
+    background: linear-gradient(
+        110deg,
+        #e4f7eb,
+        #e8efff
+    );
+
+    font-size: 10px;
+    font-weight: 750;
+}
+
+.questra-result {
+    padding-top: 20px;
+
+    color: #526b60;
+    font-size: 14px;
+    line-height: 1.9;
+
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.questra-empty-state {
+    display: grid;
+    place-items: center;
+
+    padding: 35px 10px;
+
+    color: #829c90;
+    text-align: center;
+}
+
+.questra-empty-state i {
+    margin-bottom: 12px;
+
+    color: var(--questra-blue);
+    font-size: 36px;
+}
+
+.questra-empty-state p {
+    margin: 0;
+}
+
+/* =========================================================
+   ROBOT AREA — REFERENCE DESIGN
+========================================================= */
+
+.questra-robot-area {
+    position: sticky;
+    top: 28px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+
+    padding: 25px 15px 27px;
+    overflow: visible;
+
+    border: 1px solid rgba(255,255,255,.65);
+    border-radius: 26px;
+
+    background:
+        radial-gradient(
+            circle at 15% 15%,
+            rgba(16,185,129,.30),
+            transparent 45%
+        ),
+        radial-gradient(
+            circle at 90% 75%,
+            rgba(37,99,235,.30),
+            transparent 45%
+        ),
+        linear-gradient(
+            140deg,
+            #d1fae5,
+            #c7d9ff
+        );
+
+    box-shadow: 0 18px 45px rgba(6,78,59,.15);
+}
+
+/* =========================================================
+   QUESTRA MODEL CONTAINER
+========================================================= */
+
+#questra-container,
+.questra-container {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+    max-width: 480px;
+    min-width: 0;
+
+    flex: 0 0 auto;
+
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+
+    cursor: grab;
+}
+
+#questra-container:active {
+    cursor: grabbing;
+}
+
+/* =========================================================
+   3D MODEL CANVAS
+   Desktop: 480px
+========================================================= */
+
+#questra-canvas,
+.questra-canvas {
+    display: block !important;
+
+    position: relative;
+
+    width: 100% !important;
+    max-width: 480px !important;
+
+    height: 480px !important;
+    min-height: 480px !important;
+
+    flex: 0 0 480px !important;
+
+    overflow: visible;
+    cursor: grab;
+}
+
+#questra-canvas:active {
+    cursor: grabbing;
+}
+
+#questra-canvas canvas {
+    display: block !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    max-width: 100%;
+}
+
+/* =========================================================
+   ROBOT SPEECH BUBBLE
+========================================================= */
+
+.questra-speech {
+    position: relative;
+    z-index: 2;
+
+    width: fit-content;
+    max-width: 300px;
+
+    padding: 14px 19px;
+
+    border: 1px solid rgba(255,255,255,.95);
+    border-radius: 16px 16px 16px 4px;
+
+    color: #315747;
+
+    background: linear-gradient(
+        110deg,
+        #ffffff,
+        #f0fbf5
+    );
+
+    box-shadow: 0 8px 25px rgba(29,80,48,.10);
+
+    font-size: 12px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* =========================================================
+   ROBOT CAPTION
+========================================================= */
+
+.questra-robot-caption {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    color: var(--questra-dark-green);
+    font-size: 15px;
+    font-weight: 850;
+}
+
+.questra-robot-caption small {
+    flex-basis: 100%;
+
+    color: #718b80;
+    font-size: 11px;
+    font-weight: 450;
+    text-align: center;
+}
+
+.questra-status {
+    width: 9px;
+    height: 9px;
+
+    border-radius: 50%;
+
+    background: #20b879;
+    box-shadow: 0 0 11px rgba(32,184,121,.65);
+}
+
+/* =========================================================
+   VOICE SETTINGS
+========================================================= */
+
+.questra-voice-settings {
+    width: 100%;
+    max-width: 310px;
+
+    margin-top: 22px;
+    padding: 12px 15px;
+
+    border: 1px solid rgba(8,127,91,.12);
+    border-radius: 12px;
+
+    color: #557268;
+
+    background: rgba(255,255,255,.75);
+
+    font-size: 12px;
+    text-align: center;
+}
+
+.questra-voice-settings label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    cursor: pointer;
+}
+
+.questra-voice-settings input {
+    width: 15px;
+    height: 15px;
+    margin: 0;
+
+    accent-color: var(--questra-green);
+    cursor: pointer;
+}
+
+/* =========================================================
+   DESKTOP ROBOT PANEL HEIGHT
+========================================================= */
+
+@media (min-width: 761px) {
+
+    .questra-feature-layout {
+        align-items: stretch;
+    }
+
+    .questra-robot-area {
+        position: sticky;
+        top: 20px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: stretch;
+
+        height: clamp(420px, calc(100svh - 130px), 760px);
+        min-height: 0;
+        max-height: calc(100svh - 40px);
+
+        overflow: hidden;
+    }
+
+    #questra-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        width: 100%;
+        max-width: 480px;
+        height: 100%;
+
+        min-height: 0;
+        flex: 1 1 auto;
+    }
+
+    #questra-speech {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+
+    #questra-canvas,
+    .questra-canvas {
+        display: block !important;
+
+        position: relative;
+
+        width: 100% !important;
+        max-width: 480px !important;
+
+        height: auto !important;
+        min-height: 220px !important;
+
+        flex: 1 1 auto !important;
+
+        overflow: hidden;
+    }
+
+    #questra-canvas canvas {
+        display: block;
+        width: 100% !important;
+        height: 100% !important;
+    }
+
+    .questra-robot-caption {
+        flex: 0 0 auto;
+        margin-top: 5px;
+    }
+
+    .questra-voice-settings {
+        flex: 0 0 auto;
+        width: 100%;
+        margin-top: 12px;
+        padding-bottom: 5px;
+    }
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) and (min-width: 761px) {
+
+    .questra-feature-layout {
+        grid-template-columns:
+            minmax(0, 1.25fr)
+            minmax(290px, .85fr);
+
+        gap: 22px;
+    }
+
+    .questra-robot-area {
+        padding: 22px 10px;
+    }
+}
+
+/* =========================================================
+   MOBILE AND SMALL TABLETS
+========================================================= */
+
+@media (max-width: 760px) {
+
+    .questra-page {
+        padding: 20px 18px 40px;
+    }
+
+    .questra-feature-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .questra-robot-area {
+        position: relative;
+        top: auto;
+
+        height: auto;
+        min-height: 0;
+        max-height: none;
+
+        padding: 20px 12px;
+        overflow: visible;
+    }
+
+    #questra-container {
+        max-width: 400px;
+        height: auto;
+        min-height: 0;
+    }
+
+    #questra-canvas,
+    .questra-canvas {
+        max-width: 400px !important;
+
+        height: 400px !important;
+        min-height: 400px !important;
+
+        flex: 0 0 400px !important;
+    }
+
+    .questra-feature-heading {
+        padding: 23px;
+    }
+
+    .questra-feature-heading h1 {
+        font-size: 36px;
+    }
+
+    .questra-voice-settings {
+        margin-top: 12px;
+    }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 576px) {
+
+    .questra-page {
+        padding: 14px 12px 30px;
+    }
+
+    .questra-page-header {
+        align-items: flex-start;
+        flex-direction: column-reverse;
+
+        margin-bottom: 24px;
+        padding: 16px;
+
+        border-radius: 16px;
+    }
+
+    .questra-brand-icon {
+        width: 43px;
+        height: 43px;
+    }
+
+    .questra-brand h2 {
+        font-size: 17px;
+    }
+
+    .questra-back-link {
+        font-size: 12px;
+    }
+
+    .questra-feature-heading {
+        padding: 20px 17px;
+        border-radius: 16px;
+    }
+
+    .questra-feature-heading h1 {
+        font-size: 31px;
+        letter-spacing: -1px;
+    }
+
+    .questra-feature-heading p {
+        font-size: 13px;
+    }
+
+    .questra-work-card,
+    .questra-result-card {
+        padding: 18px;
+        border-radius: 16px;
+    }
+
+    #questra-topic {
+        min-height: 140px;
+        padding: 14px;
+        font-size: 13px;
+    }
+
+    .questra-actions {
+        flex-direction: column;
+    }
+
+    .questra-actions button {
+        width: 100%;
+    }
+
+    .questra-result-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    #questra-container {
+        max-width: 340px;
+    }
+
+    #questra-canvas,
+    .questra-canvas {
+        max-width: 340px !important;
+
+        height: 340px !important;
+        min-height: 340px !important;
+
+        flex: 0 0 340px !important;
+    }
+
+    .questra-speech {
+        max-width: 260px;
+        font-size: 11px;
+    }
+
+    .questra-voice-settings {
+        font-size: 11px;
+    }
+}
+
+/* =========================================================
+   VERY SMALL SCREENS
+========================================================= */
+
+@media (max-width: 360px) {
+
+    .questra-page {
+        padding-left: 9px;
+        padding-right: 9px;
+    }
+
+    .questra-feature-heading h1 {
+        font-size: 27px;
+    }
+
+    #questra-container {
+        max-width: 290px;
+    }
+
+    #questra-canvas,
+    .questra-canvas {
+        max-width: 290px !important;
+
+        height: 300px !important;
+        min-height: 300px !important;
+
+        flex: 0 0 300px !important;
+    }
+
+    .questra-work-card,
+    .questra-result-card {
+        padding: 15px;
+    }
+}
+
+/* =========================================================
+   QUESTRA AI SUGGESTIONS — INDIVIDUAL QUESTION CARDS
+   Blue + Green + White Design
+========================================================= */
+
+.questra-result {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    padding-top: 22px;
+    white-space: normal;
+}
+
+/* Suggestions heading */
+.questra-suggestions-heading {
+    margin: 0 0 5px;
+    color: #064e3b;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+/* Individual question card */
+.questra-suggestion-card {
+    position: relative;
+    padding: 21px 22px;
+    overflow: hidden;
+
+    border: 1px solid #dcece5;
+    border-left: 5px solid #087f5b;
+    border-radius: 16px;
+
+    background: linear-gradient(
+        125deg,
+        #ffffff 0%,
+        #f4fbf7 55%,
+        #f1f5ff 100%
+    );
+
+    box-shadow:
+        0 7px 22px rgba(6, 78, 59, .055),
+        0 2px 7px rgba(37, 99, 235, .035);
+
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.questra-suggestion-card:hover {
+    transform: translateY(-3px);
+    box-shadow:
+        0 13px 28px rgba(6, 78, 59, .10),
+        0 5px 12px rgba(37, 99, 235, .07);
+}
+
+/* Question card top row */
+.questra-suggestion-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+/* Question number */
+.questra-suggestion-number {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+
+    width: 36px;
+    height: 36px;
+
+    border-radius: 11px;
+    color: #ffffff;
+
+    background: linear-gradient(
+        135deg,
+        #087f5b,
+        #2563eb
+    );
+
+    font-size: 13px;
+    font-weight: 800;
+
+    box-shadow: 0 5px 12px rgba(8, 127, 91, .18);
+}
+
+/* Question label */
+.questra-suggestion-label {
+    color: #087f5b;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+/* Question text */
+.questra-suggestion-question {
+    margin: 0;
+
+    color: #173c32;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.8;
+
+    overflow-wrap: anywhere;
+}
+
+/* Question options */
+.questra-suggestion-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+
+    margin-top: 16px;
+}
+
+.questra-suggestion-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+
+    min-width: 0;
+    padding: 10px 12px;
+
+    border: 1px solid #e0ece7;
+    border-radius: 10px;
+
+    color: #466458;
+    background: rgba(255, 255, 255, .85);
+
+    font-size: 12px;
+    line-height: 1.6;
+
+    overflow-wrap: anywhere;
+}
+
+.questra-suggestion-option::before {
+    content: "";
+    flex-shrink: 0;
+
+    width: 7px;
+    height: 7px;
+    margin-top: 6px;
+
+    border-radius: 50%;
+    background: #2563eb;
+}
+
+/* Question type badge */
+.questra-suggestion-type {
+    display: inline-flex;
+    align-items: center;
+
+    margin-top: 15px;
+    padding: 6px 11px;
+
+    border: 1px solid #d7e8ff;
+    border-radius: 30px;
+
+    color: #2563eb;
+    background: #edf3ff;
+
+    font-size: 10px;
+    font-weight: 750;
+}
+
+/* Card action footer */
+.questra-suggestion-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    margin-top: 16px;
+    padding-top: 12px;
+
+    border-top: 1px solid #e4eee9;
+
+    color: #82958d;
+    font-size: 10px;
+}
+
+/* Empty state */
+.questra-result .questra-empty-state {
+    min-height: 180px;
+    border: 1px dashed #c8e3d5;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, .65);
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .questra-suggestion-card {
+        padding: 17px 15px;
+    }
+
+    .questra-suggestion-question {
+        font-size: 14px;
+    }
+
+    .questra-suggestion-options {
+        grid-template-columns: 1fr;
+    }
+
+    .questra-suggestion-number {
+        width: 33px;
+        height: 33px;
+    }
+}
+
+/* =========================================================
+   QUESTRA SUGGESTED QUESTIONS
+   PROFESSIONAL BLUE + GREEN + WHITE DESIGN
+========================================================= */
+
+/* Main results container */
+.questra-result {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 22px;
+    white-space: normal;
+}
+
+/* Section heading */
+.questra-questions-heading {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    margin-bottom: 2px;
+    padding: 15px 19px;
+
+    border: 1px solid #d7eae0;
+    border-left: 5px solid #087f5b;
+    border-radius: 13px;
+
+    color: #064e3b;
+
+    background: linear-gradient(
+        110deg,
+        #e7f7ee,
+        #edf3ff
+    );
+
+    font-size: 15px;
+    font-weight: 850;
+    letter-spacing: .6px;
+}
+
+.questra-questions-heading::before {
+    content: "✦";
+    color: #2563eb;
+    font-size: 20px;
+}
+
+/* Individual question card */
+.questra-question-item {
+    position: relative;
+
+    padding: 22px;
+    overflow: hidden;
+
+    border: 1px solid #dcebe3;
+    border-left: 5px solid #087f5b;
+    border-radius: 17px;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff 0%,
+        #f7fcf9 58%,
+        #f2f6ff 100%
+    );
+
+    box-shadow:
+        0 7px 22px rgba(6, 78, 59, .065),
+        0 2px 8px rgba(37, 99, 235, .035);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
+}
+
+.questra-question-item:hover {
+    transform: translateY(-3px);
+
+    border-left-color: #2563eb;
+
+    box-shadow:
+        0 13px 30px rgba(6, 78, 59, .11),
+        0 5px 14px rgba(37, 99, 235, .07);
+}
+
+/* Question header */
+.questra-question-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-bottom: 18px;
+    padding-bottom: 15px;
+
+    border-bottom: 1px solid #e3eee8;
+}
+
+/* Question number badge */
+.questra-question-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 35px;
+    padding: 8px 14px;
+
+    border-radius: 10px;
+
+    color: #ffffff;
+
+    background: linear-gradient(
+        115deg,
+        #087f5b,
+        #2563eb
+    );
+
+    box-shadow: 0 5px 13px rgba(8, 127, 91, .18);
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .4px;
+}
+
+/* Question type selector */
+.questra-question-type {
+    min-height: 37px;
+    max-width: 190px;
+    padding: 7px 12px;
+
+    border: 1px solid #d4e5df;
+    border-radius: 9px;
+    outline: none;
+
+    color: #087f5b;
+    background: #f3faf6;
+
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 750;
+
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.questra-question-type:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, .10);
+}
+
+/* Question text */
+.questra-question-text {
+    margin: 0;
+
+    color: #173c32;
+
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.9;
+
+    overflow-wrap: anywhere;
+}
+
+/* Answer options container */
+.questra-question-options {
+    margin-top: 20px;
+    padding: 16px;
+
+    border: 1px solid #dcebe4;
+    border-radius: 13px;
+
+    background: linear-gradient(
+        135deg,
+        #f0faf4,
+        #f1f5ff
+    );
+}
+
+.questra-question-options > strong {
+    display: block;
+
+    margin-bottom: 13px;
+
+    color: #087f5b;
+
+    font-size: 11px;
+    font-weight: 850;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Each answer option */
+.questra-question-option {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 9px;
+    padding: 11px 13px;
+
+    border: 1px solid #e1ebe7;
+    border-radius: 9px;
+
+    color: #466458;
+    background: rgba(255, 255, 255, .95);
+
+    font-size: 12px;
+    font-weight: 550;
+    line-height: 1.6;
+
+    overflow-wrap: anywhere;
+
+    transition: .2s ease;
+}
+
+.questra-question-option::before {
+    content: "";
+
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #087f5b,
+        #2563eb
+    );
+}
+
+.questra-question-option:hover {
+    border-color: #9dcbb5;
+    transform: translateX(3px);
+}
+
+/* Rating information */
+.questra-rating-info {
+    margin: 16px 0 0;
+    padding: 11px 14px;
+
+    border: 1px solid #d9e6ff;
+    border-radius: 10px;
+
+    color: #2563eb;
+    background: #eff4ff;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Question editor */
+.questra-question-editor {
+    display: block;
+    width: 100%;
+
+    margin-bottom: 13px;
+    padding: 13px;
+
+    border: 1px solid #b9dccc;
+    border-radius: 10px;
+    outline: none;
+
+    color: #173c32;
+    background: #fbfffd;
+
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.questra-question-editor:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, .09);
+}
+
+/* Question action buttons */
+.questra-question-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin-top: 19px;
+    padding-top: 15px;
+
+    border-top: 1px solid #e5eee9;
+}
+
+/* Common action button */
+.questra-action-button,
+.questra-retry-options {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    min-height: 37px;
+    padding: 8px 14px;
+
+    border: 1px solid #d6e7df;
+    border-radius: 9px;
+
+    color: #087f5b;
+    background: #f0faf5;
+
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 750;
+
+    cursor: pointer;
+    transition: .22s ease;
+}
+
+.questra-action-button:hover,
+.questra-retry-options:hover {
+    transform: translateY(-2px);
+
+    border-color: #2563eb;
+    color: #2563eb;
+    background: #edf3ff;
+}
+
+/* Remove button */
+.questra-remove-button {
+    border-color: #f0d7d7;
+    color: #c24141;
+    background: #fff5f5;
+}
+
+.questra-remove-button:hover {
+    border-color: #dc5555;
+    color: #ffffff;
+    background: #dc5555;
+}
+
+/* Save button */
+.questra-save-button {
+    border-color: transparent;
+    color: #ffffff;
+    background: linear-gradient(110deg, #087f5b, #2563eb);
+}
+
+/* Cancel button */
+.questra-cancel-button {
+    color: #64748b;
+    background: #f1f5f9;
+}
+
+/* Collection action area */
+.questra-collection-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 11px;
+
+    margin-top: 7px;
+    padding: 17px;
+
+    border: 1px solid #dcebe3;
+    border-radius: 14px;
+
+    background: linear-gradient(
+        110deg,
+        #f1faf5,
+        #f0f4ff
+    );
+}
+
+/* Generate more button */
+.questra-generate-more {
+    border: none;
+    color: #ffffff;
+
+    background: linear-gradient(
+        110deg,
+        #087f5b,
+        #2563eb
+    );
+
+    box-shadow: 0 5px 13px rgba(8, 127, 91, .15);
+}
+
+.questra-generate-more:hover {
+    color: #ffffff;
+    background: linear-gradient(
+        110deg,
+        #064e3b,
+        #1d4ed8
+    );
+}
+
+/* Undo button */
+.questra-undo-remove {
+    border-color: #cbdcfb;
+    color: #2563eb;
+    background: #ffffff;
+}
+
+/* Loading and error messages */
+.questra-options-loading {
+    color: #2563eb;
+    font-size: 12px;
+}
+
+.questra-options-error {
+    color: #c24141;
+    font-size: 12px;
+}
+
+/* Empty message */
+.questra-empty-message {
+    padding: 30px 20px;
+
+    border: 1px dashed #bcdcc9;
+    border-radius: 13px;
+
+    color: #71847d;
+    background: rgba(255, 255, 255, .7);
+
+    font-size: 13px;
+    text-align: center;
+}
+
+/* Mobile responsive */
+@media (max-width: 576px) {
+
+    .questra-question-item {
+        padding: 17px 14px;
+        border-radius: 14px;
+    }
+
+    .questra-question-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .questra-question-type {
+        width: 100%;
+        max-width: none;
+    }
+
+    .questra-question-text {
+        font-size: 14px;
+    }
+
+    .questra-question-options {
+        padding: 12px;
+    }
+
+    .questra-question-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .questra-question-actions button {
+        width: 100%;
+    }
+
+    .questra-collection-actions {
+        flex-direction: column;
+    }
+
+    .questra-collection-actions button {
+        width: 100%;
+    }
+}

@@ -1,0 +1,773 @@
+/* =====================================================
+   FORMORA — QUESTRA VIRTUAL AGENT
+   Floating 3D Mascot Interface
+===================================================== */
+
+.questra-container {
+    position: fixed;
+    right: 28px;
+    bottom: 24px;
+    width: 150px;
+    height: 190px;
+    z-index: 900;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+
+    cursor: grab;
+    user-select: none;
+    -webkit-user-select: none;
+
+    transition: filter 0.3s ease;
+}
+
+.questra-container:active {
+    cursor: grabbing;
+}
+
+/* 3D Character Display Area */
+
+.questra-canvas {
+    position: relative;
+    width: 150px;
+    height: 155px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: visible;
+}
+
+.questra-canvas canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    outline: none;
+}
+
+/* QUESTRA Name Label */
+
+.questra-name {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    min-width: 112px;
+    padding: 9px 16px;
+
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-radius: 30px;
+
+    background: linear-gradient(
+        115deg,
+        #064e3b,
+        #087f5b 48%,
+        #1d4ed8
+    );
+
+    color: #ffffff;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+
+    box-shadow:
+        0 7px 20px rgba(10, 77, 70, 0.22),
+        0 2px 6px rgba(29, 78, 216, 0.12);
+}
+
+/* Online Status */
+
+.questra-status {
+    width: 8px;
+    height: 8px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+    background: #65e6a4;
+
+    box-shadow: 0 0 9px rgba(101, 230, 164, 0.9);
+}
+
+/* Soft Background Glow */
+
+.questra-container::before {
+    content: "";
+
+    position: absolute;
+    width: 120px;
+    height: 120px;
+
+    top: 15px;
+    left: 15px;
+
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        rgba(29, 78, 216, 0.12),
+        rgba(22, 132, 91, 0.07) 45%,
+        transparent 72%
+    );
+
+    filter: blur(12px);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Keyboard Focus */
+
+.questra-container:focus-visible {
+    outline: 3px solid rgba(29, 78, 216, 0.45);
+    outline-offset: 5px;
+    border-radius: 20px;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+    .questra-container {
+        right: 14px;
+        bottom: 16px;
+        width: 118px;
+        height: 155px;
+    }
+
+    .questra-canvas {
+        width: 118px;
+        height: 125px;
+    }
+
+    .questra-name {
+        min-width: 100px;
+        padding: 8px 12px;
+        font-size: 10px;
+    }
+}
+
+/* Reduced Motion Preference */
+
+@media (prefers-reduced-motion: reduce) {
+    .questra-container {
+        transition: none;
+    }
+}
+
+/* =====================================================
+   QUESTRA — INTERACTIVE ASSISTANT PANEL
+===================================================== */
+
+/* Speech Bubble */
+
+.questra-speech {
+    position: absolute;
+    right: 125px;
+    bottom: 145px;
+    width: 245px;
+    padding: 15px 18px;
+
+    background: rgba(255, 255, 255, 0.96);
+    border: 1px solid rgba(22, 132, 91, 0.15);
+    border-radius: 17px 17px 4px 17px;
+
+    color: #183b32;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.6;
+
+    box-shadow: 0 12px 35px rgba(15, 55, 70, 0.13);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+
+    transition: 0.25s ease;
+    pointer-events: none;
+}
+
+.questra-speech.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Mascot Name Button */
+
+.questra-name {
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+}
+
+.questra-name i {
+    font-size: 12px;
+    margin-left: 3px;
+}
+
+/* Assistant Panel */
+
+.questra-panel {
+    position: fixed;
+    right: 28px;
+    bottom: 225px;
+
+    width: 375px;
+    max-width: calc(100vw - 32px);
+    max-height: min(590px, calc(100vh - 260px));
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+
+    background: rgba(255, 255, 255, 0.97);
+    border: 1px solid rgba(22, 132, 91, 0.13);
+    border-radius: 22px;
+
+    box-shadow:
+        0 25px 70px rgba(13, 54, 65, 0.18),
+        0 5px 18px rgba(29, 78, 216, 0.08);
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px) scale(0.97);
+
+    transform-origin: bottom right;
+
+    transition:
+        opacity 0.25s ease,
+        transform 0.25s ease,
+        visibility 0.25s ease;
+
+    z-index: 1100;
+}
+
+.questra-panel.open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+}
+
+/* Panel Header */
+
+.questra-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 19px 20px;
+
+    background: linear-gradient(
+        115deg,
+        #064e3b 0%,
+        #087f5b 48%,
+        #1d4ed8 100%
+    );
+
+    color: #ffffff;
+}
+
+.questra-panel-identity {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.questra-panel-icon {
+    width: 43px;
+    height: 43px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 14px;
+
+    background: rgba(255, 255, 255, 0.17);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    font-size: 20px;
+}
+
+.questra-panel-identity h3 {
+    margin: 0 0 4px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 1.1px;
+}
+
+.questra-panel-identity > div:last-child > span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 10px;
+}
+
+.questra-panel-identity .questra-status {
+    width: 7px;
+    height: 7px;
+}
+
+.questra-close {
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.questra-close:hover {
+    background: rgba(255, 255, 255, 0.28);
+    transform: rotate(90deg);
+}
+
+/* Panel Content */
+
+.questra-panel-content {
+    padding: 21px;
+    overflow-y: auto;
+}
+
+.questra-welcome {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+}
+
+.questra-welcome-icon {
+    width: 39px;
+    height: 39px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, #e1f5e9, #e3edff);
+    color: #087f5b;
+
+    font-size: 19px;
+}
+
+.questra-welcome h4 {
+    margin: 1px 0 6px;
+    color: #173d32;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.questra-welcome p {
+    margin: 0;
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.questra-divider {
+    height: 1px;
+    margin: 19px 0;
+    background: #e8eef1;
+}
+
+.questra-section-label {
+    margin: 0 0 12px;
+    color: #64748b;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.1px;
+}
+
+/* Assistant Actions */
+
+.questra-action-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.questra-action {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px;
+
+    text-align: left;
+
+    background: #ffffff;
+    border: 1px solid #e8eef1;
+    border-radius: 13px;
+
+    transition: 0.2s ease;
+}
+
+.questra-action:disabled {
+    cursor: not-allowed;
+    opacity: 0.72;
+}
+
+.questra-action-icon {
+    width: 39px;
+    height: 39px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+    font-size: 17px;
+}
+
+.questra-action-icon.green {
+    background: #e3f5eb;
+    color: #16845b;
+}
+
+.questra-action-icon.blue {
+    background: #e7efff;
+    color: #2563eb;
+}
+
+.questra-action-icon.purple {
+    background: #f0eaff;
+    color: #8054d8;
+}
+
+.questra-action > span:nth-child(2) {
+    flex: 1;
+    min-width: 0;
+}
+
+.questra-action strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #193c34;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.questra-action small {
+    display: block;
+    color: #7b8995;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.questra-action > i:last-child {
+    color: #9aa8b3;
+    font-size: 12px;
+}
+
+/* Coming Soon Notice */
+
+.questra-coming-soon {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-top: 17px;
+    padding: 12px;
+
+    border-radius: 11px;
+
+    background: linear-gradient(110deg, #e9f6ef, #edf2ff);
+
+    color: #42685c;
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.questra-coming-soon i {
+    color: #16845b;
+    font-size: 15px;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+
+    .questra-panel {
+        right: 14px;
+        bottom: 185px;
+
+        width: 360px;
+        max-height: calc(100vh - 215px);
+    }
+
+    .questra-speech {
+        right: 100px;
+        bottom: 120px;
+        width: 205px;
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .questra-panel {
+        right: 10px;
+        width: calc(100vw - 20px);
+    }
+
+    .questra-panel-content {
+        padding: 16px;
+    }
+}
+
+/* =====================================================
+   QUESTRA — AI FEATURE WORKSPACE
+===================================================== */
+
+/* Back Button */
+
+.questra-back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 7px 0;
+    margin-bottom: 20px;
+
+    border: none;
+    background: transparent;
+
+    color: #16845b;
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.questra-back-button:hover {
+    color: #1d4ed8;
+    transform: translateX(-3px);
+}
+
+/* Workspace Heading */
+
+.questra-workspace-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    margin-bottom: 22px;
+}
+
+#questra-mode-icon {
+    width: 44px;
+    height: 44px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 13px;
+
+    background: linear-gradient(135deg, #e0f4e8, #e5edff);
+    color: #087f5b;
+
+    font-size: 20px;
+}
+
+.questra-workspace-heading h4 {
+    margin: 0 0 5px;
+
+    color: #173d32;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.questra-workspace-heading p {
+    margin: 0;
+
+    color: #748394;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+/* Input Area */
+
+.questra-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.questra-input-group label {
+    color: #29483e;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.questra-input-group textarea {
+    width: 100%;
+    min-height: 105px;
+
+    padding: 13px;
+
+    resize: vertical;
+
+    border: 1px solid #dce8e4;
+    border-radius: 12px;
+    outline: none;
+
+    background: #fbfdfc;
+    color: #193c34;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    line-height: 1.7;
+
+    transition: 0.2s ease;
+}
+
+.questra-input-group textarea::placeholder {
+    color: #a1adb8;
+}
+
+.questra-input-group textarea:focus {
+    border-color: #16845b;
+
+    background: #ffffff;
+
+    box-shadow: 0 0 0 3px rgba(22, 132, 91, 0.09);
+}
+
+.questra-input-group small {
+    color: #84919d;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+/* Continue Button */
+
+.questra-continue-button {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    margin-top: 18px;
+    padding: 13px 17px;
+
+    border: none;
+    border-radius: 11px;
+
+    background: linear-gradient(
+        110deg,
+        #064e3b,
+        #087f5b 48%,
+        #1d4ed8
+    );
+
+    color: #ffffff;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+
+    box-shadow: 0 6px 16px rgba(8, 127, 91, 0.17);
+
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.questra-continue-button:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 9px 20px rgba(8, 127, 91, 0.23);
+}
+
+.questra-continue-button:active {
+    transform: translateY(0);
+}
+
+/* Result Area */
+
+.questra-result {
+    margin-top: 17px;
+    padding: 14px;
+
+    border: 1px solid #dcece3;
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, #f3faf5, #f2f6ff);
+
+    color: #29483e;
+
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.questra-result[hidden],
+#questra-workspace[hidden] {
+    display: none !important;
+}
+
+/* Prevent unwanted overflow */
+
+.questra-panel-content {
+    min-width: 0;
+}
+
+.questra-workspace-heading,
+.questra-input-group {
+    min-width: 0;
+}
+
+/* Mobile */
+
+@media (max-width: 400px) {
+
+    .questra-workspace-heading h4 {
+        font-size: 14px;
+    }
+
+    .questra-input-group textarea {
+        font-size: 12px;
+    }
+
+    .questra-continue-button {
+        padding: 12px;
+    }
+}

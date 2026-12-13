@@ -1,0 +1,756 @@
+/* =====================================================
+   FORMORA — RESPONSIVE DESIGN
+   Desktop | Tablet | Mobile
+===================================================== */
+
+
+/* 1. LARGE SCREENS */
+
+@media (min-width: 1400px) {
+
+    .hero-section {
+        padding: 125px 0 135px;
+    }
+
+    .hero-content h1 {
+        font-size: 70px;
+    }
+
+    .container {
+        max-width: 1240px;
+    }
+
+}
+
+
+/* 2. LAPTOPS AND TABLETS */
+
+@media (max-width: 1199px) {
+
+    .hero-content h1 {
+        font-size: 55px;
+    }
+
+    .hero-visual {
+        padding: 20px 5px;
+    }
+
+    .floating-card-top {
+        right: -10px;
+    }
+
+    .floating-card-bottom {
+        left: -10px;
+    }
+
+    .preview-main {
+        padding: 20px 15px;
+    }
+
+}
+
+
+/* 3. TABLETS */
+
+@media (max-width: 991px) {
+
+    /* Navigation */
+
+    .main-navbar {
+        min-height: 75px;
+    }
+
+    .navbar-collapse {
+        padding: 20px 0;
+        background: white;
+    }
+
+    .navbar-nav {
+        gap: 5px;
+    }
+
+    .nav-link {
+        padding: 12px 5px !important;
+    }
+
+    .nav-actions {
+        margin-top: 15px;
+        padding-top: 18px;
+        border-top: 1px solid var(--border);
+        justify-content: flex-start;
+    }
+
+
+    /* Hero */
+
+    .hero-section {
+        padding: 80px 0 90px;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        max-width: 650px;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 57px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-trust {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        max-width: 620px;
+        margin: 65px auto 0;
+        padding: 20px;
+    }
+
+    .product-preview {
+        transform: none;
+    }
+
+    .product-preview:hover {
+        transform: translateY(-5px);
+    }
+
+
+    /* Features */
+
+    .features-section,
+    .workflow-section {
+        padding: 85px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 45px;
+    }
+
+
+    /* CTA */
+
+    .cta-section {
+        padding-bottom: 85px;
+    }
+
+
+    /* Footer */
+
+    .footer-top {
+        grid-template-columns: 1.5fr 1fr 1fr;
+        gap: 30px;
+    }
+
+}
+
+
+/* 4. SMALL TABLETS */
+
+@media (max-width: 767px) {
+
+    .hero-section {
+        padding: 65px 0 75px;
+    }
+
+    .hero-content h1 {
+        font-size: 47px;
+        letter-spacing: -2.5px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-visual {
+        margin-top: 55px;
+        padding: 15px;
+    }
+
+    .floating-card {
+        padding: 10px 12px;
+    }
+
+    .floating-card-top {
+        right: -5px;
+    }
+
+    .floating-card-bottom {
+        left: -5px;
+    }
+
+    .section-heading h2 {
+        font-size: 36px;
+    }
+
+    .feature-card {
+        padding: 27px 23px;
+    }
+
+    .workflow-card {
+        min-height: 215px;
+    }
+
+    .cta-box {
+        padding: 65px 25px;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+/* 5. MOBILE PHONES */
+
+@media (max-width: 575px) {
+
+    /* Global */
+
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+
+    /* Navigation */
+
+    .main-navbar {
+        min-height: 70px;
+    }
+
+    .brand-logo {
+        font-size: 23px;
+    }
+
+    .brand-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 17px;
+    }
+
+    .nav-actions {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+
+    /* Hero */
+
+    .hero-section {
+        padding: 55px 0 65px;
+    }
+
+    .hero-badge {
+        font-size: 8px;
+        padding: 8px 11px;
+        letter-spacing: 0.7px;
+    }
+
+    .hero-content h1 {
+        font-size: 39px;
+        letter-spacing: -2px;
+        line-height: 1.18;
+    }
+
+    .hero-description {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .hero-trust {
+        justify-content: center;
+    }
+
+
+    /* Product Preview */
+
+    .hero-visual {
+        margin-top: 45px;
+        padding: 8px 0;
+    }
+
+    .product-preview {
+        border-radius: 12px;
+    }
+
+    .preview-topbar {
+        height: 45px;
+        padding: 0 12px;
+    }
+
+    .preview-body {
+        min-height: auto;
+    }
+
+    .preview-sidebar {
+        width: 39px;
+        gap: 12px;
+    }
+
+    .sidebar-item {
+        width: 27px;
+        height: 27px;
+        font-size: 12px;
+    }
+
+    .preview-main {
+        padding: 15px 10px;
+    }
+
+    .preview-heading {
+        margin-bottom: 15px;
+    }
+
+    .preview-heading h3 {
+        font-size: 15px;
+    }
+
+    .preview-stats {
+        gap: 7px;
+    }
+
+    .preview-stat-card {
+        padding: 9px;
+    }
+
+    .preview-stat-card span {
+        font-size: 7px;
+    }
+
+    .preview-stat-card h3 {
+        font-size: 19px;
+    }
+
+    .preview-stat-card small {
+        font-size: 6px;
+    }
+
+    .preview-survey-card {
+        padding: 10px;
+    }
+
+    .survey-row {
+        gap: 6px;
+    }
+
+    .survey-row-icon {
+        width: 26px;
+        height: 26px;
+        font-size: 11px;
+    }
+
+    .survey-row-info strong {
+        font-size: 8px;
+    }
+
+    .survey-row-info small {
+        font-size: 7px;
+    }
+
+    .status-pill,
+    .draft-pill {
+        font-size: 6px;
+        padding: 4px;
+    }
+
+    .floating-card {
+        padding: 8px 10px;
+        gap: 7px;
+    }
+
+    .floating-icon {
+        width: 27px;
+        height: 27px;
+        font-size: 12px;
+    }
+
+    .floating-card strong {
+        font-size: 8px;
+    }
+
+    .floating-card small {
+        font-size: 7px;
+    }
+
+    .floating-card-top {
+        top: -12px;
+        right: -4px;
+    }
+
+    .floating-card-bottom {
+        bottom: -15px;
+        left: -4px;
+    }
+
+
+    /* Section Headings */
+
+    .features-section,
+    .workflow-section {
+        padding: 70px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-eyebrow {
+        font-size: 9px;
+        letter-spacing: 1.2px;
+    }
+
+    .section-heading h2 {
+        font-size: 31px;
+        letter-spacing: -1px;
+    }
+
+    .section-heading p {
+        font-size: 12px;
+    }
+
+
+    /* Feature Cards */
+
+    .feature-card {
+        padding: 25px 22px;
+    }
+
+    .feature-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 19px;
+        margin-bottom: 20px;
+    }
+
+    .feature-card h4 {
+        font-size: 15px;
+    }
+
+    .feature-card p {
+        font-size: 11px;
+    }
+
+
+    /* Workflow */
+
+    .workflow-card {
+        min-height: 205px;
+        padding: 27px 23px;
+    }
+
+    .workflow-card h4 {
+        font-size: 16px;
+    }
+
+    .workflow-card p {
+        font-size: 11px;
+    }
+
+
+    /* CTA */
+
+    .cta-section {
+        padding: 20px 0 65px;
+    }
+
+    .cta-box {
+        padding: 55px 20px;
+        border-radius: 19px;
+    }
+
+    .cta-content h2 {
+        font-size: 31px;
+    }
+
+    .cta-content p {
+        font-size: 12px;
+    }
+
+
+    /* Footer */
+
+    .main-footer {
+        padding: 50px 0 20px;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 20px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+}
+
+
+/* 6. EXTRA SMALL PHONES */
+
+@media (max-width: 360px) {
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-badge {
+        font-size: 7px;
+    }
+
+    .preview-main {
+        padding: 12px 7px;
+    }
+
+    .survey-row-info strong {
+        font-size: 7px;
+    }
+
+    .status-pill,
+    .draft-pill {
+        display: none;
+    }
+
+}
+/* =====================================================
+   FORMORA — LUXURY MINIMAL RESPONSIVE OVERRIDES
+===================================================== */
+
+
+/* TABLETS */
+
+@media (max-width: 991px) {
+
+    .navbar-collapse {
+        background: #11100e;
+        border: 1px solid rgba(198,167,106,.15);
+        padding: 20px;
+    }
+
+    .nav-link {
+        color: #c5bbaa;
+    }
+
+    .nav-actions {
+        border-top-color: rgba(198,167,106,.15);
+    }
+
+    .navbar-toggler {
+        color: #d7b879;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-content h1,
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons,
+    .hero-trust {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        max-width: 650px;
+        margin: 55px auto 0;
+    }
+
+}
+
+
+/* SMALL TABLETS */
+
+@media (max-width: 767px) {
+
+    .hero-section {
+        padding: 75px 0;
+    }
+
+    .hero-content h1 {
+        font-size: 55px;
+    }
+
+    .hero-visual {
+        padding: 15px 5px;
+    }
+
+    .floating-card-top {
+        right: -5px;
+    }
+
+    .floating-card-bottom {
+        left: -5px;
+    }
+
+    .features-section,
+    .workflow-section {
+        padding: 75px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 42px;
+    }
+
+    .cta-box {
+        padding: 60px 25px;
+    }
+
+}
+
+
+/* MOBILE PHONES */
+
+@media (max-width: 575px) {
+
+    .container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .main-navbar {
+        min-height: 70px;
+    }
+
+    .brand-logo {
+        font-size: 22px;
+    }
+
+    .hero-section {
+        padding: 65px 0;
+    }
+
+    .hero-content h1 {
+        font-size: 43px;
+        letter-spacing: -1px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .hero-visual {
+        margin-top: 45px;
+        padding: 8px 0;
+    }
+
+    .product-preview {
+        transform: none;
+    }
+
+    .preview-sidebar {
+        width: 35px;
+    }
+
+    .preview-main {
+        padding: 14px 9px;
+    }
+
+    .preview-stat-card {
+        padding: 9px;
+    }
+
+    .preview-stat-card h3 {
+        font-size: 18px;
+    }
+
+    .floating-card {
+        padding: 8px 10px;
+    }
+
+    .floating-card-top {
+        right: -3px;
+    }
+
+    .floating-card-bottom {
+        left: -3px;
+    }
+
+    .section-heading h2 {
+        font-size: 34px;
+    }
+
+    .feature-card,
+    .workflow-card {
+        padding: 25px 22px;
+    }
+
+    .cta-box {
+        padding: 50px 18px;
+    }
+
+    .cta-content h2 {
+        font-size: 36px;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 20px;
+    }
+
+}
+
+
+/* EXTRA SMALL PHONES */
+
+@media (max-width: 360px) {
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .preview-main {
+        padding: 10px 6px;
+    }
+
+    .floating-card {
+        display: none;
+    }
+
+}

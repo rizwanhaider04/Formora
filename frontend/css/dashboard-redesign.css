@@ -1,0 +1,293 @@
+/* =====================================================
+   FORMORA — BRIGHT WHITE DASHBOARD OVERRIDE
+   Clean Premium SaaS Theme
+===================================================== */
+
+/* MAIN BACKGROUNDS */
+
+html,
+body.luxury-dashboard,
+body.luxury-dashboard .dashboard-layout {
+    background: #f5f7fb !important;
+    color: #202b25 !important;
+}
+
+body.luxury-dashboard .dashboard-main {
+    background: #f5f7fb !important;
+    color: #202b25 !important;
+}
+
+/* WHITE SIDEBAR */
+
+body.luxury-dashboard .dashboard-sidebar {
+    background: #ffffff !important;
+    border-right: 1px solid #e9edf2 !important;
+    box-shadow: 3px 0 18px rgba(25, 40, 60, 0.025);
+}
+
+body.luxury-dashboard .dashboard-brand {
+    color: #182b22 !important;
+}
+
+body.luxury-dashboard .brand-icon {
+    background: #16845b !important;
+    color: #ffffff !important;
+}
+
+body.luxury-dashboard .sidebar-label {
+    color: #9aa5a0 !important;
+}
+
+body.luxury-dashboard .sidebar-link {
+    background: transparent !important;
+    color: #68766f !important;
+}
+
+body.luxury-dashboard .sidebar-link:hover {
+    background: #f0f7f3 !important;
+    color: #16845b !important;
+}
+
+body.luxury-dashboard .sidebar-link.active {
+    background: #e9f5ef !important;
+    color: #16845b !important;
+}
+
+body.luxury-dashboard .sidebar-link.active i {
+    color: #16845b !important;
+}
+
+/* SIDEBAR HELP */
+
+body.luxury-dashboard .sidebar-help {
+    background: #f8fbf9 !important;
+    border: 1px solid #e8eee9 !important;
+}
+
+body.luxury-dashboard .sidebar-help strong {
+    color: #263b30 !important;
+}
+
+body.luxury-dashboard .sidebar-help p {
+    color: #87958c !important;
+}
+
+body.luxury-dashboard .sidebar-help a {
+    color: #16845b !important;
+}
+
+/* TOPBAR */
+
+body.luxury-dashboard .dashboard-topbar {
+    background: transparent !important;
+}
+
+body.luxury-dashboard .dashboard-topbar h1 {
+    color: #1c3025 !important;
+}
+
+body.luxury-dashboard .topbar-subtitle {
+    color: #98a49d !important;
+}
+
+body.luxury-dashboard .icon-button {
+    background: #ffffff !important;
+    border: 1px solid #e8edf0 !important;
+    color: #64736a !important;
+}
+
+body.luxury-dashboard .user-info strong {
+    color: #25382d !important;
+}
+
+body.luxury-dashboard .user-info span {
+    color: #929e96 !important;
+}
+
+/* WELCOME BANNER — SOFT EMERALD */
+
+body.luxury-dashboard .dashboard-welcome {
+    background: linear-gradient(
+        115deg,
+        #e9f6ee 0%,
+        #e4f3e9 55%,
+        #f0f8f2 100%
+    ) !important;
+    border: 1px solid #d8ecdf !important;
+    box-shadow: 0 8px 25px rgba(30, 100, 60, 0.035);
+}
+
+body.luxury-dashboard .dashboard-welcome::after {
+    border-color: rgba(22, 132, 91, 0.10) !important;
+    box-shadow:
+        0 0 0 28px rgba(22, 132, 91, 0.035),
+        0 0 0 58px rgba(22, 132, 91, 0.025) !important;
+}
+
+body.luxury-dashboard .welcome-tag {
+    color: #16845b !important;
+}
+
+body.luxury-dashboard .dashboard-welcome h2 {
+    color: #183c2a !important;
+}
+
+body.luxury-dashboard .dashboard-welcome h2 span {
+    color: #16845b !important;
+}
+
+body.luxury-dashboard .dashboard-welcome p {
+    color: #61796b !important;
+}
+
+body.luxury-dashboard .dashboard-primary-button {
+    background: #16845b !important;
+    color: #ffffff !important;
+    border: 1px solid #16845b !important;
+}
+
+body.luxury-dashboard .dashboard-primary-button:hover {
+    background: #116d4a !important;
+    color: #ffffff !important;
+}
+
+/* STATISTIC CARDS */
+
+body.luxury-dashboard .stat-card {
+    background: #ffffff !important;
+    border: 1px solid #e8edf0 !important;
+    box-shadow: 0 4px 16px rgba(25, 45, 35, 0.035) !important;
+}
+
+body.luxury-dashboard .stat-card:hover {
+    background: #ffffff !important;
+    border-color: #cce4d4 !important;
+    box-shadow: 0 10px 25px rgba(25, 90, 55, 0.07) !important;
+}
+
+body.luxury-dashboard .stat-card-top > span {
+    color: #738078 !important;
+}
+
+body.luxury-dashboard .stat-card h3 {
+    color: #183c2a !important;
+}
+
+body.luxury-dashboard .stat-card p {
+    color: #96a29a !important;
+}
+
+body.luxury-dashboard .stat-icon {
+    background: #e9f5ef !important;
+    color: #16845b !important;
+}
+
+/* CONTENT CARDS */
+
+body.luxury-dashboard .dashboard-content-card {
+    background: #ffffff !important;
+    border: 1px solid #e8edf0 !important;
+    box-shadow: 0 4px 16px rgba(25, 45, 35, 0.03) !important;
+}
+
+body.luxury-dashboard .content-card-header {
+    background: #ffffff !important;
+}
+
+body.luxury-dashboard .content-card-header h3 {
+    color: #20372a !important;
+}
+
+body.luxury-dashboard .content-card-header p {
+    color: #8b9990 !important;
+}
+
+body.luxury-dashboard .view-all-link {
+    color: #16845b !important;
+}
+
+/* TABLE */
+
+body.luxury-dashboard .dashboard-content-card .table-responsive {
+    background: #ffffff !important;
+    border-top: 1px solid #edf1ee !important;
+}
+
+body.luxury-dashboard .dashboard-table {
+    background: #ffffff !important;
+    color: #53635a !important;
+}
+
+body.luxury-dashboard .dashboard-table thead th {
+    background: #f8faf9 !important;
+    color: #8c9991 !important;
+    border-color: #edf1ee !important;
+}
+
+body.luxury-dashboard .dashboard-table tbody tr,
+body.luxury-dashboard .dashboard-table tbody td {
+    background: #ffffff !important;
+    color: #64746a !important;
+    border-color: #edf1ee !important;
+}
+
+body.luxury-dashboard .dashboard-table tbody tr:hover td {
+    background: #f9fcfa !important;
+}
+
+body.luxury-dashboard .dashboard-table a {
+    color: #16845b !important;
+}
+
+/* BOTTOM CARDS */
+
+body.luxury-dashboard .quick-action-card,
+body.luxury-dashboard .dashboard-tip-card {
+    background: #ffffff !important;
+}
+
+body.luxury-dashboard .quick-action-card h3,
+body.luxury-dashboard .dashboard-tip-card h3 {
+    color: #20372a !important;
+}
+
+body.luxury-dashboard .quick-action-card p,
+body.luxury-dashboard .dashboard-tip-card p {
+    color: #819087 !important;
+}
+
+body.luxury-dashboard .quick-action-icon {
+    background: #e9f5ef !important;
+    color: #16845b !important;
+}
+
+body.luxury-dashboard .dashboard-tip-card {
+    background: linear-gradient(
+        135deg,
+        #f0f8f3,
+        #ffffff
+    ) !important;
+}
+
+body.luxury-dashboard .tip-heading {
+    color: #16845b !important;
+}
+
+/* FOOTER */
+
+body.luxury-dashboard .dashboard-footer {
+    color: #98a49c !important;
+    background: transparent !important;
+}
+
+/* MOBILE */
+
+@media (max-width: 760px) {
+    body.luxury-dashboard .dashboard-sidebar {
+        background: #ffffff !important;
+    }
+
+    body.luxury-dashboard .dashboard-main {
+        background: #f5f7fb !important;
+    }
+}

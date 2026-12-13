@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responses | Formora</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/survey.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/responses.css">
+</head>
+
+<body class="dashboard-body luxury-dashboard responses-page-body">
+
+    <div class="dashboard-layout">
+
+        <aside class="dashboard-sidebar">
+
+            <a href="../index.html" class="dashboard-brand">
+                <span class="brand-icon">
+                    <i class="bi bi-ui-checks-grid"></i>
+                </span>
+                Formora
+            </a>
+
+            <div class="sidebar-section">
+
+                <p class="sidebar-label">WORKSPACE</p>
+
+                <a href="dashboard.html" class="sidebar-link">
+                    <i class="bi bi-grid"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="my-surveys.html" class="sidebar-link">
+                    <i class="bi bi-clipboard-data"></i>
+                    <span>My Surveys</span>
+                </a>
+
+                <a href="create-survey.html" class="sidebar-link">
+                    <i class="bi bi-plus-circle"></i>
+                    <span>Create Survey</span>
+                </a>
+
+                <a href="responses.html" class="sidebar-link active">
+                    <i class="bi bi-chat-left-text"></i>
+                    <span>Responses</span>
+                </a>
+
+                <a href="analytics.html" class="sidebar-link">
+                    <i class="bi bi-bar-chart"></i>
+                    <span>Analytics</span>
+                </a>
+
+            </div>
+
+            <div class="sidebar-section">
+
+                <p class="sidebar-label">ACCOUNT</p>
+
+                <a href="profile.html" class="sidebar-link">
+                    <i class="bi bi-person"></i>
+                    <span>My Profile</span>
+                </a>
+
+                <a href="settings.html" class="sidebar-link">
+                    <i class="bi bi-gear"></i>
+                    <span>Settings</span>
+                </a>
+
+            </div>
+
+            <div class="sidebar-bottom">
+
+                <div class="sidebar-help">
+                    <div class="help-icon">
+                        <i class="bi bi-question-circle"></i>
+                    </div>
+
+                    <strong>Need Help?</strong>
+                    <p>Explore Formora support.</p>
+                    <a href="#">Visit Help Center</a>
+                </div>
+
+                <button class="sidebar-link logout-button" id="logoutButton">
+                    <i class="bi bi-box-arrow-left"></i>
+                    <span>Logout</span>
+                </button>
+
+            </div>
+
+        </aside>
+
+        <main class="dashboard-main">
+
+            <header class="dashboard-topbar">
+
+                <div>
+                    <div class="topbar-subtitle">FORMORA WORKSPACE</div>
+                    <h1>Responses</h1>
+                </div>
+
+                <div class="topbar-actions">
+
+                    <div class="topbar-user">
+                        <div class="user-avatar" id="userAvatar">
+                            U
+                        </div>
+
+                        <div class="user-info">
+                            <strong id="userName">User</strong>
+                            <span>Workspace Member</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </header>
+
+            <section class="responses-page">
+
+                <div class="responses-heading">
+                    <div>
+                        <h2>Survey Responses</h2>
+
+                        <p>
+                            Manage, review and explore responses
+                            submitted to your surveys.
+                        </p>
+                    </div>
+                </div>
+
+                <section id="responseDetailsView" class="response-details-view" hidden>
+
+                    <div class="response-details-topbar">
+                        <div>
+                            <span class="response-details-eyebrow">
+                                FORMORA WORKSPACE / RESPONSE DETAILS
+                            </span>
+
+                            <h2>Individual Response</h2>
+                            <p>Review the answers submitted by this respondent.</p>
+                        </div>
+
+                        <button type="button"
+                                class="response-back-btn"
+                                onclick="backToResponses()">
+                            <i class="bi bi-arrow-left"></i>
+                            Back to Responses
+                        </button>
+                    </div>
+
+                    <div id="responseDetailsContent"></div>
+
+                    <div class="response-details-bottom">
+                        <button type="button"
+                                class="response-back-btn"
+                                onclick="backToResponses()">
+                            <i class="bi bi-arrow-left"></i>
+                            Back to Responses
+                        </button>
+                    </div>
+
+                </section>
+
+                <div class="response-stats">
+
+                    <div class="response-stat-card">
+                        <div class="response-stat-icon" style="background:#eeeaff;color:#715be8;">
+                            <i class="bi bi-chat-square-text"></i>
+                        </div>
+
+                        <span>Total Responses</span>
+                        <h3 id="totalResponses">0</h3>
+                    </div>
+
+                    <div class="response-stat-card">
+                        <div class="response-stat-icon" style="background:#e8f8f0;color:#32a878;">
+                            <i class="bi bi-clipboard-check"></i>
+                        </div>
+
+                        <span>Surveys With Responses</span>
+                        <h3 id="surveysWithResponses">0</h3>
+                    </div>
+
+                    <div class="response-stat-card">
+                        <div class="response-stat-icon" style="background:#eaf3ff;color:#5196e8;">
+                            <i class="bi bi-graph-up-arrow"></i>
+                        </div>
+
+                        <span>Latest Submissions</span>
+                        <h3 id="latestResponses">0</h3>
+                    </div>
+
+                </div>
+
+                <div class="response-toolbar">
+
+                    <h3>All Submissions</h3>
+
+                    <div class="response-controls">
+
+                        <select id="surveySelect">
+                            <option value="all">All Surveys</option>
+                        </select>
+
+                        <input
+                            type="text"
+                            id="responseSearch"
+                            placeholder="Search responses..."
+                        >
+
+                    </div>
+
+                </div>
+
+                <div class="responses-table-card">
+
+                    <div class="table-responsive">
+
+                        <table class="responses-table">
+
+                            <thead>
+                                <tr>
+                                    <th>RESPONDENT</th>
+                                    <th>SURVEY</th>
+                                    <th>SUBMITTED DATE</th>
+                                    <th>SUBMISSION ID</th>
+                                    <th>ACTION</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="responsesTableBody">
+                                <tr>
+                                    <td colspan="5" class="text-center py-5">
+                                        Loading responses...
+                                    </td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    <div id="responseMessage"></div>
+
+                </div>
+
+            </section>
+
+            <footer class="dashboard-footer">
+
+                <p>
+                    © <span id="currentYear"></span> Formora.
+                    All rights reserved.
+                </p>
+
+                <p>Built for better insights.</p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/modules/api.js"></script>
+    <script src="../js/modules/responses.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1417 @@
+/* =====================================================
+   FORMORA — PREMIUM PROFILE PAGE
+   Exhibition Theme: Emerald + Light Blue + White
+===================================================== */
+
+/* =====================================================
+   1. GLOBAL PAGE DESIGN
+===================================================== */
+
+.profile-page-body {
+    font-family: 'Inter', sans-serif !important;
+
+    background:
+        radial-gradient(circle at top right, #dcecff 0%, transparent 35%),
+        radial-gradient(circle at bottom left, #d9f0e3 0%, transparent 38%),
+        #edf4f8 !important;
+
+    color: #243b53;
+}
+
+.profile-page-body .dashboard-layout,
+.profile-page-body .dashboard-main {
+    background: transparent !important;
+}
+
+/* =====================================================
+   2. SIDEBAR — EMERALD + BLUE GRADIENT
+===================================================== */
+
+.profile-page-body .dashboard-sidebar {
+    background: linear-gradient(
+        160deg,
+        #d2ebdc 0%,
+        #dcefe8 38%,
+        #dceafa 72%,
+        #cfe5ef 100%
+    ) !important;
+
+    border-right: 1px solid #c3dce0;
+    box-shadow: 5px 0 25px rgba(31, 71, 110, 0.09);
+}
+
+/* SIDEBAR BRAND */
+
+.profile-page-body .sidebar-brand {
+    border-bottom: 1px solid rgba(18, 62, 44, 0.12);
+}
+
+.profile-page-body .sidebar-brand a {
+    color: #123e2c !important;
+    font-weight: 850;
+}
+
+.profile-page-body .sidebar-brand .brand-icon {
+    background: linear-gradient(
+        135deg,
+        #16845b,
+        #2878c8
+    ) !important;
+
+    color: #ffffff !important;
+    border-radius: 11px;
+}
+
+/* SIDEBAR SECTION LABELS */
+
+.profile-page-body .sidebar-label {
+    color: #557568 !important;
+    font-size: 10px;
+    font-weight: 850;
+    letter-spacing: 1.2px;
+}
+
+/* SIDEBAR NAVIGATION */
+
+.profile-page-body .sidebar-menu .sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 12px 15px;
+    margin: 5px 10px;
+
+    color: #344f61 !important;
+    background: transparent !important;
+
+    border: 1px solid transparent;
+    border-radius: 11px;
+
+    font-size: 13px;
+    font-weight: 650;
+
+    transition: all 0.25s ease;
+}
+
+/* NAVIGATION ICONS */
+
+.profile-page-body .sidebar-menu .sidebar-link i {
+    color: #2878a9;
+    font-size: 18px;
+    transition: all 0.25s ease;
+}
+
+/* HOVER EFFECT */
+
+.profile-page-body .sidebar-menu .sidebar-link:hover {
+    background: linear-gradient(
+        100deg,
+        #c8e8d5,
+        #d0e5f8
+    ) !important;
+
+    color: #105d40 !important;
+    border-color: rgba(22, 132, 91, 0.15);
+
+    transform: translateX(3px);
+}
+
+.profile-page-body .sidebar-menu .sidebar-link:hover i {
+    color: #087f5b !important;
+}
+
+/* ACTIVE PAGE */
+
+.profile-page-body .sidebar-menu .sidebar-link.active {
+    background: linear-gradient(
+        105deg,
+        #bce4ca,
+        #c8e1f6
+    ) !important;
+
+    color: #105d40 !important;
+
+    border: 1px solid #a9d9c0;
+    border-left: 4px solid #16845b;
+
+    font-weight: 800;
+
+    box-shadow: 0 4px 12px rgba(22, 132, 91, 0.09);
+}
+
+.profile-page-body .sidebar-menu .sidebar-link.active i {
+    color: #087f5b !important;
+}
+
+/* SIDEBAR BOTTOM */
+
+.profile-page-body .sidebar-bottom {
+    border-top: 1px solid rgba(18, 62, 44, 0.12);
+    padding-top: 15px;
+}
+
+/* LOGOUT BUTTON */
+
+.profile-page-body .sidebar-bottom .logout-button {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    width: calc(100% - 20px);
+    margin: 5px 10px;
+    padding: 12px 15px;
+
+    background: rgba(255, 255, 255, 0.55) !important;
+    color: #a83e48 !important;
+
+    border: 1px solid #edcfd2;
+    border-radius: 11px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.profile-page-body .sidebar-bottom .logout-button i {
+    color: #c04452 !important;
+    font-size: 18px;
+}
+
+.profile-page-body .sidebar-bottom .logout-button:hover {
+    background: #fde6e8 !important;
+    border-color: #eab9be;
+    color: #a52d38 !important;
+    transform: translateX(3px);
+}
+
+/* =====================================================
+   3. TOPBAR
+===================================================== */
+
+.profile-page-body .dashboard-topbar {
+    background: linear-gradient(
+        110deg,
+        #ffffff,
+        #e9f3fc
+    ) !important;
+
+    border: 1px solid #d6e5ef;
+    border-radius: 14px;
+
+    box-shadow: 0 5px 20px rgba(31, 71, 110, 0.07);
+    color: #173e2c !important;
+}
+
+/* TOPBAR LABEL */
+
+.profile-page-body .topbar-label {
+    color: #557568 !important;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* USER CONTAINER */
+
+.profile-page-body .dashboard-topbar .topbar-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 8px 16px;
+
+    background: linear-gradient(
+        110deg,
+        #e3effb,
+        #e2f2e8
+    );
+
+    border: 1px solid #d0e2e5;
+    border-radius: 12px;
+}
+
+/* USER NAME */
+
+.profile-page-body .dashboard-topbar #userName {
+    color: #123e2c !important;
+    font-size: 16px !important;
+    font-weight: 800 !important;
+
+    opacity: 1 !important;
+    visibility: visible !important;
+    text-shadow: none !important;
+}
+
+/* USER AVATAR */
+
+.profile-page-body .dashboard-topbar #userAvatar {
+    background: linear-gradient(
+        135deg,
+        #16845b,
+        #2878c8
+    ) !important;
+
+    color: #ffffff !important;
+    border: 2px solid #ffffff;
+    font-weight: 800;
+}
+
+/* =====================================================
+   4. MAIN PROFILE PAGE
+===================================================== */
+
+.profile-page-body .profile-page {
+    padding: 34px 38px;
+    background: transparent !important;
+}
+
+.profile-page-body .profile-heading {
+    margin-bottom: 28px;
+}
+
+.profile-page-body .profile-heading h1 {
+    font-size: 30px;
+    font-weight: 850;
+    color: #123e2c;
+    letter-spacing: -0.8px;
+}
+
+.profile-page-body .profile-heading p {
+    color: #617d8c;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* =====================================================
+   5. PROFILE LAYOUT
+===================================================== */
+
+.profile-page-body .profile-layout {
+    display: grid;
+    grid-template-columns: 340px minmax(0, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+
+/* =====================================================
+   6. PROFILE CARDS
+===================================================== */
+
+.profile-page-body .profile-card,
+.profile-page-body .profile-form-card {
+    position: relative;
+    overflow: hidden;
+
+    background: #ffffff !important;
+
+    border: 1px solid #d8e7e8;
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(31, 71, 110, 0.07);
+}
+
+/* PROFILE SUMMARY CARD */
+
+.profile-page-body .profile-card {
+    padding: 34px 25px;
+    text-align: center;
+}
+
+/* CARD TOP ACCENT */
+
+.profile-page-body .profile-card::before {
+    content: "";
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 115px;
+
+    background: linear-gradient(
+        110deg,
+        #16845b,
+        #20a477,
+        #2878c8
+    );
+}
+
+/* =====================================================
+   7. PROFILE IMAGE
+===================================================== */
+
+.profile-page-body .profile-picture-wrapper {
+    position: relative;
+    z-index: 1;
+
+    width: 125px;
+    height: 125px;
+
+    margin: 20px auto 18px;
+
+    border-radius: 50%;
+    background: #ffffff;
+    padding: 5px;
+
+    box-shadow: 0 5px 18px rgba(18, 62, 44, 0.15);
+}
+
+.profile-page-body .profile-picture {
+    width: 115px;
+    height: 115px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    background: #e5f3e9;
+    border: 3px solid #ffffff;
+}
+
+.profile-page-body .picture-edit-button {
+    position: absolute;
+
+    right: 0;
+    bottom: 5px;
+
+    width: 37px;
+    height: 37px;
+
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+
+    background: #16845b;
+    color: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.profile-page-body .picture-edit-button:hover {
+    background: #2878c8;
+    transform: scale(1.08);
+}
+
+.profile-page-body .picture-edit-button i {
+    font-size: 15px;
+}
+
+/* =====================================================
+   8. PROFILE IDENTITY
+===================================================== */
+
+.profile-page-body .profile-card h3 {
+    font-size: 21px;
+    font-weight: 850;
+
+    color: #123e2c;
+    margin-bottom: 8px;
+
+    overflow-wrap: anywhere;
+}
+
+.profile-page-body .profile-email {
+    color: #668293;
+    font-size: 13px;
+    font-weight: 500;
+
+    overflow-wrap: anywhere;
+}
+
+.profile-page-body .profile-role {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-top: 13px;
+    padding: 8px 16px;
+
+    border-radius: 30px;
+
+    background: linear-gradient(
+        100deg,
+        #e2f3e8,
+        #e5effb
+    );
+
+    border: 1px solid #c8e1dc;
+    color: #126342;
+
+    font-size: 11px;
+    font-weight: 850;
+    letter-spacing: 0.5px;
+}
+
+/* =====================================================
+   9. PROFILE DETAILS
+===================================================== */
+
+.profile-page-body .profile-divider {
+    border-top: 1px solid #e0eaf0;
+    margin: 27px 0;
+}
+
+.profile-page-body .profile-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 12px;
+    margin-bottom: 19px;
+
+    font-size: 13px;
+}
+
+.profile-page-body .profile-info:last-child {
+    margin-bottom: 0;
+}
+
+.profile-page-body .profile-info span:first-child {
+    color: #718797;
+    font-weight: 600;
+}
+
+.profile-page-body .profile-info span:last-child {
+    color: #173e2c;
+    font-weight: 800;
+    text-align: right;
+}
+
+/* =====================================================
+   10. PERSONAL INFORMATION CARD
+===================================================== */
+
+.profile-page-body .profile-form-card {
+    padding: 34px;
+}
+
+.profile-page-body .profile-section-heading {
+    margin-bottom: 27px;
+}
+
+.profile-page-body .profile-section-heading h3 {
+    font-size: 20px;
+    font-weight: 850;
+
+    color: #123e2c;
+    margin-bottom: 8px;
+}
+
+.profile-page-body .profile-section-heading p {
+    font-size: 13px;
+    line-height: 1.6;
+
+    color: #718797;
+    margin: 0;
+}
+
+/* =====================================================
+   11. FORM FIELDS
+===================================================== */
+
+.profile-page-body .profile-form-group {
+    margin-bottom: 24px;
+}
+
+.profile-page-body .profile-form-group label {
+    display: block;
+
+    font-size: 13px;
+    font-weight: 750;
+
+    color: #244c37;
+    margin-bottom: 10px;
+}
+
+.profile-page-body .profile-form-group input {
+    width: 100%;
+    padding: 14px 16px;
+
+    border: 1px solid #d5e4ec;
+    border-radius: 11px;
+
+    outline: none;
+
+    background: #f4f8fc;
+    color: #173e2c;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 550;
+
+    transition: 0.2s ease;
+}
+
+.profile-page-body .profile-form-group input:focus {
+    background: #ffffff;
+    border-color: #2878c8;
+
+    box-shadow: 0 0 0 4px rgba(40, 120, 200, 0.11);
+}
+
+.profile-page-body .profile-form-group input:disabled {
+    background: #edf3f5;
+    color: #607a80;
+    border-color: #dce7eb;
+    cursor: not-allowed;
+}
+
+.profile-page-body .profile-form-group input::placeholder {
+    color: #9baeb0;
+    font-weight: 400;
+}
+
+.profile-page-body .profile-hint {
+    color: #81949d;
+    font-size: 12px;
+
+    margin-top: 9px;
+    line-height: 1.5;
+}
+
+/* =====================================================
+   12. SAVE BUTTON
+===================================================== */
+
+.profile-page-body .profile-save-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+
+    background: linear-gradient(
+        110deg,
+        #16845b,
+        #2878c8
+    );
+
+    color: #ffffff;
+
+    padding: 13px 25px;
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: 750;
+
+    box-shadow: 0 5px 13px rgba(22, 132, 91, 0.17);
+    transition: 0.2s ease;
+}
+
+.profile-page-body .profile-save-button:hover {
+    background: linear-gradient(
+        110deg,
+        #105d40,
+        #205fa5
+    );
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 7px 17px rgba(22, 132, 91, 0.22);
+}
+
+/* =====================================================
+   13. SECURITY BUTTON
+===================================================== */
+
+.profile-page-body .profile-form-card .btn-outline-secondary {
+    padding: 11px 17px;
+
+    border: 1px solid #b8d8d9;
+    border-radius: 9px;
+
+    color: #126342;
+    background: #edf6f4;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: 0.2s ease;
+}
+
+.profile-page-body .profile-form-card .btn-outline-secondary:hover {
+    background: #16845b;
+    color: #ffffff;
+    border-color: #16845b;
+}
+
+/* =====================================================
+   14. ALERT MESSAGE
+===================================================== */
+
+.profile-page-body .profile-message {
+    margin-bottom: 22px;
+}
+
+/* =====================================================
+   15. FOOTER
+===================================================== */
+
+.profile-page-body .dashboard-footer {
+    color: #718797;
+    border-top: 1px solid #dce8ed;
+}
+
+/* =====================================================
+   16. RESPONSIVE DESIGN
+===================================================== */
+
+@media (max-width: 1100px) {
+
+    .profile-page-body .profile-layout {
+        grid-template-columns: 290px minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .profile-page-body .profile-form-card {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 992px) {
+
+    .profile-page-body .profile-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-page-body .profile-card {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .profile-page-body .profile-page {
+        padding: 20px 15px;
+    }
+
+    .profile-page-body .profile-heading h1 {
+        font-size: 25px;
+    }
+
+    .profile-page-body .profile-form-card {
+        padding: 23px 18px;
+    }
+
+    .profile-page-body .profile-card {
+        padding: 25px 18px;
+    }
+
+    .profile-page-body .profile-info {
+        font-size: 12px;
+    }
+
+    .profile-page-body .profile-save-button {
+        width: 100%;
+    }
+
+    .profile-page-body .dashboard-topbar .topbar-user {
+        padding: 7px 10px;
+        gap: 8px;
+    }
+
+    .profile-page-body .dashboard-topbar #userName {
+        font-size: 13px !important;
+    }
+}
+
+/* =====================================================
+   FORMORA PROFILE — DARK GREEN + BLUE SIDEBAR
+===================================================== */
+
+/* MAIN PAGE BACKGROUND */
+
+.profile-page-body {
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            rgba(22, 132, 91, 0.13),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 90% 85%,
+            rgba(54, 126, 190, 0.13),
+            transparent 35%
+        ),
+        linear-gradient(135deg, #edf6f0, #eaf2fa) !important;
+}
+
+/* DARK SIDEBAR */
+
+.profile-page-body .dashboard-sidebar {
+    background: linear-gradient(
+        155deg,
+        #103e2e 0%,
+        #12563f 38%,
+        #124c50 72%,
+        #153c59 100%
+    ) !important;
+
+    border-right: 1px solid rgba(255,255,255,0.12);
+    box-shadow: 8px 0 30px rgba(15, 55, 43, 0.16);
+}
+
+/* SIDEBAR BRAND */
+
+.profile-page-body .sidebar-brand {
+    color: #ffffff !important;
+}
+
+.profile-page-body .sidebar-brand .brand-icon {
+    background: linear-gradient(135deg, #27a875, #398fba) !important;
+    color: #ffffff !important;
+}
+
+/* SIDEBAR SECTION LABELS */
+
+.profile-page-body .sidebar-label {
+    color: #a9d4c2 !important;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+/* SIDEBAR LINKS */
+
+.profile-page-body .sidebar-menu .sidebar-link {
+    color: #d7e9e2 !important;
+    border-radius: 10px;
+    transition: all 0.25s ease;
+}
+
+/* SIDEBAR ICONS */
+
+.profile-page-body .sidebar-menu .sidebar-link i {
+    color: #a9d9c7 !important;
+}
+
+/* SIDEBAR HOVER */
+
+.profile-page-body .sidebar-menu .sidebar-link:hover {
+    background: linear-gradient(
+        100deg,
+        rgba(38, 158, 111, 0.35),
+        rgba(57, 132, 184, 0.25)
+    ) !important;
+
+    color: #ffffff !important;
+    transform: translateX(3px);
+}
+
+/* ACTIVE PAGE */
+
+.profile-page-body .sidebar-menu .sidebar-link.active {
+    background: linear-gradient(
+        105deg,
+        #21885e,
+        #277c91
+    ) !important;
+
+    color: #ffffff !important;
+    font-weight: 700;
+    box-shadow: 0 5px 16px rgba(0,0,0,0.15);
+}
+
+.profile-page-body .sidebar-menu .sidebar-link.active i {
+    color: #ffffff !important;
+}
+
+/* LOGOUT BUTTON */
+
+.profile-page-body .sidebar-bottom .logout-button {
+    color: #ffdada !important;
+    border-top: 1px solid rgba(255,255,255,0.13);
+}
+
+.profile-page-body .sidebar-bottom .logout-button:hover {
+    background: rgba(220, 65, 65, 0.18) !important;
+    color: #ffffff !important;
+}
+
+/* PROFILE PAGE TOPBAR */
+
+.profile-page-body .dashboard-topbar {
+    background: rgba(255,255,255,0.78);
+    border: 1px solid rgba(22,132,91,0.12);
+    border-radius: 16px;
+    padding: 16px 22px;
+    box-shadow: 0 5px 20px rgba(25, 75, 55, 0.06);
+}
+
+/* TOPBAR LABEL */
+
+.profile-page-body .topbar-label {
+    color: #176b4b !important;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    font-size: 13px;
+}
+
+/* USER NAME */
+
+.profile-page-body .topbar-user #userName {
+    color: #164d37 !important;
+    font-weight: 800;
+}
+
+/* PROFILE CONTENT HEADINGS */
+
+.profile-page-body .dashboard-main h1 {
+    color: #124c35;
+    font-weight: 800;
+}
+
+.profile-page-body .dashboard-main h2 {
+    color: #175d43;
+    font-weight: 750;
+}
+
+/* GREEN ACCENT FOR PROFILE CONTENT */
+
+.profile-page-body .profile-card {
+    border-top: 4px solid #21885e;
+    box-shadow: 0 12px 35px rgba(20, 85, 57, 0.09);
+}
+
+/* PROFILE FORM FOCUS */
+
+.profile-page-body .form-control:focus {
+    border-color: #26966a;
+    box-shadow: 0 0 0 3px rgba(38, 150, 106, 0.13);
+}
+
+/* FORMORA SIDEBAR BRAND — VISIBILITY FIX */
+
+.profile-page-body .sidebar-brand {
+    color: #ffffff !important;
+    font-weight: 800 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.profile-page-body .sidebar-brand span,
+.profile-page-body .sidebar-brand a {
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+.profile-page-body .sidebar-brand .brand-icon {
+    color: #ffffff !important;
+    background: linear-gradient(135deg, #27a875, #398fba) !important;
+}
+
+/* =====================================================
+   FORMORA PROFILE — FINAL SIDEBAR STANDARD
+   Match Settings Page
+===================================================== */
+
+/* Fixed sidebar: page scrolls, sidebar stays in place */
+
+.profile-page-body .dashboard-layout {
+    align-items: flex-start;
+}
+
+.profile-page-body .dashboard-sidebar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    bottom: 0 !important;
+
+    height: 100vh !important;
+    min-height: 100vh !important;
+
+    overflow: hidden !important;
+    display: flex !important;
+    flex-direction: column !important;
+
+    box-sizing: border-box;
+    z-index: 1000;
+
+    background: linear-gradient(
+        155deg,
+        #103e2e 0%,
+        #12563f 38%,
+        #124c50 72%,
+        #153c59 100%
+    ) !important;
+
+    border-right: 1px solid rgba(255,255,255,0.12);
+    box-shadow: 8px 0 30px rgba(15,55,43,0.16);
+}
+
+/* Brand position */
+
+.profile-page-body .dashboard-sidebar .sidebar-brand {
+    flex-shrink: 0;
+    padding: 25px 22px 22px !important;
+    margin: 0 !important;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.profile-page-body .dashboard-sidebar .sidebar-brand a {
+    color: #ffffff !important;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+/* Navigation */
+
+.profile-page-body .dashboard-sidebar .sidebar-menu {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 10px 14px !important;
+}
+
+.profile-page-body .dashboard-sidebar .sidebar-label {
+    color: #a9d4c2 !important;
+    margin: 18px 10px 10px !important;
+}
+
+.profile-page-body .dashboard-sidebar .sidebar-menu .sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    width: 100%;
+    min-height: 45px;
+    padding: 11px 14px !important;
+    margin: 0 0 5px !important;
+
+    box-sizing: border-box;
+    color: #d7e9e2 !important;
+    border-radius: 10px;
+}
+
+/* Icons */
+
+.profile-page-body .dashboard-sidebar .sidebar-link i {
+    color: #a9d9c7 !important;
+}
+
+/* Hover */
+
+.profile-page-body .dashboard-sidebar .sidebar-link:hover {
+    background: linear-gradient(
+        100deg,
+        rgba(38,158,111,0.35),
+        rgba(57,132,184,0.25)
+    ) !important;
+
+    color: #ffffff !important;
+    transform: translateX(3px);
+}
+
+/* Active page */
+
+.profile-page-body .dashboard-sidebar .sidebar-link.active {
+    background: linear-gradient(
+        105deg,
+        #21885e,
+        #277c91
+    ) !important;
+
+    color: #ffffff !important;
+    font-weight: 700;
+    box-shadow: 0 5px 16px rgba(0,0,0,0.15);
+}
+
+.profile-page-body .dashboard-sidebar .sidebar-link.active i {
+    color: #ffffff !important;
+}
+
+/* Bottom logout area */
+
+.profile-page-body .dashboard-sidebar .sidebar-bottom {
+    flex-shrink: 0;
+    margin-top: auto !important;
+    padding: 15px 16px 22px !important;
+    border-top: 1px solid rgba(255,255,255,0.13);
+}
+
+.profile-page-body .dashboard-sidebar .logout-button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 15px !important;
+
+    color: #ffffff !important;
+    background: rgba(255,255,255,0.10) !important;
+    border: 1px solid rgba(255,255,255,0.20);
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.profile-page-body .dashboard-sidebar .logout-button i {
+    color: #ffdada !important;
+}
+
+/* Main content offset: preserve sidebar space */
+
+.profile-page-body .dashboard-main {
+    margin-left: 270px;
+    width: calc(100% - 270px);
+    min-width: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .profile-page-body .dashboard-sidebar {
+        position: relative !important;
+        height: auto !important;
+        min-height: 100vh !important;
+    }
+
+    .profile-page-body .dashboard-main {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+
+/* =========================================
+   PROFILE SIDEBAR — SCROLLING & SCROLLBAR
+========================================= */
+
+.dashboard-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+
+    height: 100vh;
+    max-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    /* Hide scrollbar but keep scrolling enabled */
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.dashboard-sidebar::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+}
+
+/* Navigation should use its natural height */
+
+.dashboard-sidebar .sidebar-menu {
+    flex: 0 0 auto;
+    overflow: visible;
+}
+
+/* Logout must appear after navigation options */
+
+.dashboard-sidebar .sidebar-bottom {
+    position: static;
+    flex-shrink: 0;
+    margin-top: 20px;
+}
+
+/* Do not pin Logout to the bottom */
+
+.dashboard-sidebar .logout-button {
+    position: static;
+}
+
+/* Keep main content beside the sidebar */
+
+.dashboard-main {
+    margin-left: 270px;
+    width: calc(100% - 270px);
+    min-width: 0;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .dashboard-sidebar {
+        position: relative;
+        top: auto;
+        left: auto;
+        bottom: auto;
+        height: auto;
+        max-height: none;
+        overflow: visible;
+    }
+
+    .dashboard-main {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+
+/* =====================================================
+   FORMORA PROFILE — FINAL SIDEBAR SCROLL BEHAVIOUR
+===================================================== */
+
+/* Fixed sidebar with its own scrolling */
+
+.profile-page-body .dashboard-sidebar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    bottom: 0 !important;
+
+    height: 100vh !important;
+    max-height: 100vh !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+
+    /* Hide scrollbar without disabling scrolling */
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+
+    background: linear-gradient(
+        155deg,
+        #103e2e 0%,
+        #12563f 38%,
+        #124c50 72%,
+        #153c59 100%
+    ) !important;
+
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+/* Hide scrollbar in Chrome, Edge and Safari */
+
+.profile-page-body .dashboard-sidebar::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+}
+
+/* Brand stays at the beginning */
+
+.profile-page-body .dashboard-sidebar .sidebar-brand {
+    flex-shrink: 0;
+    padding: 25px 22px 22px !important;
+    margin: 0 !important;
+}
+
+/* Navigation uses natural height */
+
+.profile-page-body .dashboard-sidebar .sidebar-menu {
+    flex: 0 0 auto !important;
+    overflow: visible !important;
+    padding: 10px 14px !important;
+}
+
+/* Navigation links */
+
+.profile-page-body .dashboard-sidebar .sidebar-menu .sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    width: 100%;
+    min-height: 45px;
+    padding: 11px 14px !important;
+    margin: 0 0 5px !important;
+
+    box-sizing: border-box;
+}
+
+/* Logout comes AFTER all navigation options */
+
+.profile-page-body .dashboard-sidebar .sidebar-bottom {
+    position: static !important;
+
+    flex: 0 0 auto !important;
+    margin-top: 20px !important;
+
+    padding: 15px 16px 22px !important;
+
+    border-top: 1px solid rgba(255,255,255,0.13);
+}
+
+/* Logout button is not fixed */
+
+.profile-page-body .dashboard-sidebar .logout-button {
+    position: static !important;
+    width: 100%;
+    min-height: 46px;
+    margin: 0 !important;
+}
+
+/* Main page remains independently scrollable */
+
+.profile-page-body .dashboard-main {
+    margin-left: 270px;
+    width: calc(100% - 270px);
+    min-width: 0;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+    .profile-page-body .dashboard-sidebar {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        bottom: auto !important;
+
+        height: auto !important;
+        max-height: none !important;
+        min-height: 100vh !important;
+
+        overflow: visible !important;
+    }
+
+    .profile-page-body .dashboard-main {
+        margin-left: 0 !important;
+        width: 100% !important;
+    }
+}
+
+/* =====================================================
+   FORMORA PROFILE — ANALYTICS DESIGN STANDARD
+   Main Background + Profile Heading
+   Preserve Sidebar, Cards and Functionality
+===================================================== */
+
+/* 1. MAIN PAGE BACKGROUND */
+
+.profile-page-body {
+    background:
+        radial-gradient(
+            circle at 90% 8%,
+            #d9eaff 0,
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 5% 60%,
+            #d8f2e4 0,
+            transparent 28%
+        ),
+        #eaf1f8 !important;
+}
+
+.profile-page-body .dashboard-layout,
+.profile-page-body .dashboard-main,
+.profile-page-body .profile-page {
+    background: transparent !important;
+}
+
+/* 2. PROFILE HEADING — ANALYTICS GRADIENT */
+
+.profile-page-body .profile-heading {
+    position: relative;
+    overflow: hidden;
+
+    padding: 25px 30px;
+    margin-bottom: 28px;
+
+    background: linear-gradient(
+        115deg,
+        #064e3b 0%,
+        #087f5b 48%,
+        #1d4ed8 100%
+    ) !important;
+
+    border: none !important;
+    border-radius: 18px;
+
+    box-shadow: 0 14px 32px rgba(20, 75, 125, 0.18);
+}
+
+/* Decorative circles */
+
+.profile-page-body .profile-heading::before {
+    content: "";
+    position: absolute;
+
+    width: 230px;
+    height: 230px;
+
+    right: 120px;
+    top: -140px;
+
+    border: 1px solid rgba(255,255,255,0.13);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 28px rgba(255,255,255,0.035),
+        0 0 0 58px rgba(255,255,255,0.025);
+
+    pointer-events: none;
+}
+
+.profile-page-body .profile-heading::after {
+    content: "";
+    position: absolute;
+
+    width: 180px;
+    height: 180px;
+
+    right: -65px;
+    bottom: -105px;
+
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 25px rgba(255,255,255,0.025),
+        0 0 0 50px rgba(255,255,255,0.02);
+
+    pointer-events: none;
+}
+
+/* Keep heading content above decorations */
+
+.profile-page-body .profile-heading > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* Heading title */
+
+.profile-page-body .profile-heading h1 {
+    color: #ffffff !important;
+    margin-bottom: 8px;
+}
+
+/* Heading description */
+
+.profile-page-body .profile-heading p {
+    color: #e0edff !important;
+    margin-top: 0;
+}
+
+/* Responsive adjustment */
+
+@media (max-width: 576px) {
+
+    .profile-page-body .profile-heading {
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    .profile-page-body .profile-heading::before {
+        right: -100px;
+    }
+
+    .profile-page-body .profile-heading h1 {
+        font-size: 24px;
+    }
+}
