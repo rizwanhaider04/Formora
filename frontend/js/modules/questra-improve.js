@@ -118,7 +118,7 @@ document.addEventListener("DOMContentLoaded", () => {
         try {
 
             const response = await fetch(
-                "http://localhost:5000/api/questra/improve",
+                "https://formora-backend-f231b.containers.snapdeploy.app/api/questra/improve",
                 {
                     method: "POST",
                     headers: {

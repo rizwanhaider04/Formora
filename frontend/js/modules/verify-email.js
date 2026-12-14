@@ -2,7 +2,7 @@
    FORMORA — EMAIL VERIFICATION MODULE
 ===================================================== */
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://formora-backend-f231b.containers.snapdeploy.app/api";
 
 const verificationForm = document.getElementById("verifyEmailForm");
 const emailInput = document.getElementById("verificationEmail");

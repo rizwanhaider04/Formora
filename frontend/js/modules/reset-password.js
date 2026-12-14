@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://formora-backend-f231b.containers.snapdeploy.app/api";
 
 const resetPasswordForm = document.getElementById("resetPasswordForm");
 const resetPasswordMessage = document.getElementById("resetPasswordMessage");
