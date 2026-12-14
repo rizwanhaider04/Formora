@@ -1815,7 +1815,8 @@ if (handled) return;
 
         try {
             const response = await fetch(
-                `https://formora-backend-f231b.containers.snapdeploy.app/api/questra/${endpoint}`,
+                const response = await fetch(
+    `${window.APP_CONFIG.API_BASE_URL}/questra/${endpoint}`,
                 {
                     method: "POST",
 
