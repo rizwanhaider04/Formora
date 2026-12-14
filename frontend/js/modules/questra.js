@@ -1814,7 +1814,7 @@ if (handled) return;
         }
 
         try {
-            const response = await fetch(
+           
                 const response = await fetch(
     `${window.APP_CONFIG.API_BASE_URL}/questra/${endpoint}`,
                 {
