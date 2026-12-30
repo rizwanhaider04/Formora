@@ -1,0 +1,141 @@
+/*
+ * Formora — Mobile off-canvas navigation
+ * UI-only enhancement: keeps existing navigation links and page functionality intact.
+ */
+
+.formora-mobile-menu-toggle,
+.formora-mobile-sidebar-backdrop {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .formora-mobile-menu-toggle {
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        z-index: 1202;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        border: 1px solid rgba(16, 62, 46, 0.16);
+        border-radius: 12px;
+        background: #ffffff;
+        color: #124c3b;
+        box-shadow: 0 5px 18px rgba(16, 40, 30, 0.16);
+        font-size: 21px;
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .formora-mobile-menu-toggle:focus-visible {
+        outline: 3px solid rgba(28, 153, 112, 0.35);
+        outline-offset: 3px;
+    }
+
+    .formora-mobile-sidebar-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 1198;
+        display: block;
+        background: rgba(10, 24, 20, 0.48);
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition: opacity 220ms ease, visibility 220ms ease;
+    }
+
+    /* Support both sidebar variants used across Formora pages. */
+    .luxury-dashboard .dashboard-layout > .dashboard-sidebar,
+    .luxury-dashboard .dashboard-layout > .sidebar {
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        bottom: 0 !important;
+        width: min(285px, 84vw) !important;
+        height: 100dvh !important;
+        min-height: 0 !important;
+        max-height: 100dvh !important;
+        margin: 0 !important;
+        z-index: 1200 !important;
+        display: flex !important;
+        flex-direction: column !important;
+        overflow-x: hidden !important;
+        overflow-y: auto !important;
+        transform: translateX(-105%) !important;
+        transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+        visibility: visible !important;
+        box-shadow: 12px 0 32px rgba(0, 0, 0, 0.18);
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .luxury-dashboard.formora-sidebar-open .dashboard-layout > .dashboard-sidebar,
+    .luxury-dashboard.formora-sidebar-open .dashboard-layout > .sidebar {
+        transform: translateX(0) !important;
+    }
+
+    .luxury-dashboard.formora-sidebar-open .formora-mobile-sidebar-backdrop {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+    }
+
+    /* Restore full-width content instead of reserving a permanent sidebar column. */
+    .luxury-dashboard .dashboard-layout > .dashboard-main,
+    .luxury-dashboard .dashboard-layout > .main-content {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        margin-left: 0 !important;
+        flex: 1 1 100% !important;
+    }
+
+    /* Keep the existing full navigation visible inside the slide-out panel. */
+    .luxury-dashboard .dashboard-layout > .dashboard-sidebar .sidebar-label,
+    .luxury-dashboard .dashboard-layout > .dashboard-sidebar .sidebar-section-title,
+    .luxury-dashboard .dashboard-layout > .dashboard-sidebar .sidebar-link span,
+    .luxury-dashboard .dashboard-layout > .sidebar .sidebar-section-title,
+    .luxury-dashboard .dashboard-layout > .sidebar .sidebar-link span,
+    .luxury-dashboard .dashboard-layout > .sidebar .brand-logo {
+        display: initial !important;
+    }
+
+    .luxury-dashboard .dashboard-layout > .dashboard-sidebar .sidebar-link,
+    .luxury-dashboard .dashboard-layout > .sidebar .sidebar-link {
+        justify-content: flex-start !important;
+        padding-left: 14px !important;
+        padding-right: 14px !important;
+    }
+
+    .luxury-dashboard .dashboard-layout > .dashboard-sidebar .sidebar-brand,
+    .luxury-dashboard .dashboard-layout > .dashboard-sidebar .dashboard-brand {
+        justify-content: flex-start !important;
+        padding-left: 22px !important;
+        padding-right: 22px !important;
+    }
+
+    .luxury-dashboard .dashboard-layout > .dashboard-sidebar .sidebar-bottom {
+        padding-left: 14px !important;
+        padding-right: 14px !important;
+    }
+
+    /* Make room for the floating menu button without changing desktop layout. */
+    .luxury-dashboard .dashboard-topbar {
+        padding-left: 66px !important;
+    }
+
+    .luxury-dashboard.formora-sidebar-open {
+        overflow: hidden;
+        touch-action: pan-y;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .formora-mobile-sidebar-backdrop,
+    .luxury-dashboard .dashboard-layout > .dashboard-sidebar,
+    .luxury-dashboard .dashboard-layout > .sidebar {
+        transition-duration: 0.01ms !important;
+    }
+}
