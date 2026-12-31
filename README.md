@@ -1,52 +1,56 @@
-# Formora — Online Survey System
+Formora — AI-Powered Online Survey Management System
 
-**Formora** is a full-stack online survey management platform designed to simplify the process of creating, sharing, conducting, and analyzing surveys. It provides an intuitive interface for survey creators and participants, along with AI-powered assistance to enhance the survey creation experience.
+Formora is a full-stack online survey management platform designed to simplify the creation, sharing, management, and analysis of online surveys. It provides an intuitive experience for survey creators and participants, enhanced with AI-powered assistance.
 
-## Project Overview
+Project Overview
 
-Formora enables users to create and manage surveys, collect responses, and analyze survey results through a centralized platform. It also integrates AI-powered assistance to help users generate and improve survey questions.
+Formora enables users to create and manage surveys, collect responses, and analyze survey results through a centralized platform. By combining modern web technologies with AI-powered tools, Formora makes survey creation and management more efficient.
 
-## Key Features
+Key Features
 
-- **User Authentication:** Secure user registration and login using JWT authentication.
-- **Email Verification:** OTP-based email verification.
-- **Password Management:** Forgot password, password reset, and password change functionality.
-- **Survey Creation:** Create, edit, preview, and publish surveys.
-- **Multiple Question Types:** Text, multiple-choice, checkbox, dropdown, rating, and yes/no questions.
-- **Survey Participation:** Share surveys and collect responses from participants.
-- **Response Management:** Manage and review submitted survey responses.
-- **Analytics Dashboard:** View survey response statistics and analytics.
-- **QUESTRA AI Assistant:** AI-powered survey and question generation and improvement.
-- **WISE Voice Assistant:** Voice-based interaction and assistance.
+- User Authentication: Secure user registration and login using JWT authentication.
+- Email Verification: OTP-based email verification.
+- Password Management: Forgot password, password reset, and password change functionality.
+- Survey Creation: Create, edit, preview, and publish surveys.
+- Multiple Question Types: Text, multiple-choice, checkbox, dropdown, rating, and yes/no questions.
+- Survey Participation: Share surveys and collect responses from participants.
+- Response Management: View and manage submitted survey responses.
+- Analytics Dashboard: Monitor survey response statistics and results.
+- QUESTRA AI Assistant: Generate surveys, create survey questions, and improve existing questions using AI.
+- WISE Voice Assistant: Voice-based AI interaction and assistance.
 
-## Technology Stack
+Technology Stack
 
-### Frontend
+Frontend
+
 - HTML5
 - CSS3
-- JavaScript (Vanilla JavaScript)
+- Vanilla JavaScript
 - Bootstrap 5
 
-### Backend
+Backend
+
 - Node.js
 - Express.js
 - RESTful APIs
 
-### Database
+Database
+
 - MongoDB Atlas
 
-### Authentication & Services
+Authentication & Services
+
 - JSON Web Token (JWT)
 - Nodemailer
 - Google Gemini API
 
-### Deployment
-- Vercel (Frontend)
-- SnapDeploy (Backend)
+Deployment
 
-## Project Structure
+- Vercel — Frontend
+- SnapDeploy — Backend
 
-```text
+Project Structure
+
 Formora/
 ├── frontend/
 ├── backend/
@@ -54,63 +58,39 @@ Formora/
 ├── .gitattributes
 ├── .gitignore
 └── README.md
-```
 
-## Live Demo
+Live Demo
 
 Explore the deployed application:
 
-**Frontend:** https://formora-frontend.vercel.app/
+- Frontend: https://formora-frontend.vercel.app/
+- Backend: https://formora-backend-f231b.containers.snapdeploy.app
 
-**Backend:** https://formora-backend-f231b.containers.snapdeploy.app
+Important: Backend Wake-up Instructions
 
-*Note: The backend may take some time to respond after a period of inactivity due to the hosting provider's free-tier sleep policy.*
+The backend is hosted on a free-tier hosting service and may enter sleep mode after a period of inactivity.
 
-## Installation and Setup
+Before using the application:
 
-To run Formora locally, follow these steps:
+1. Open the "Backend Wake-up Link" (https://formora-backend-f231b.containers.snapdeploy.app).
+2. Wait until the backend wakes up and displays its API running message.
+3. Once the backend is active, open the "Formora Frontend" (https://formora-frontend.vercel.app/).
 
-### 1. Clone the Repository
+The initial response may take some time due to free-tier hosting limitations.
 
-```bash
-git clone https://github.com/rizwanhaider04/Formora.git
-cd Formora
-```
+Security
 
-### 2. Backend Setup
+- Sensitive credentials and API keys are stored in environment variables.
+- Private credentials and ".env" files should never be committed to version control.
+- JWT authentication is used for protected application functionality.
+- Database credentials and third-party API keys must remain private.
 
-```bash
-cd backend
-npm install
-```
+Project Status
 
-Create a `.env` file in the backend directory and configure the required environment variables:
+Developed and Deployed
 
-```env
-MONGODB_URI=your_mongodb_connection_string
-JWT_SECRET=your_jwt_secret
-FRONTEND_URL=http://localhost:5500
-EMAIL_USER=your_email_address
-EMAIL_APP_PASSWORD=your_email_app_password
-GEMINI_API_KEY=your_gemini_api_key
-```
-
-Start the backend server using the command configured in your `package.json`.
-
-### 3. Frontend Setup
-
-Configure the frontend API base URL to point to your local backend, then open the frontend using a local development server.
-
-## Security
-
-- Sensitive credentials and API keys should be stored in environment variables.
-- Never commit `.env` files or private credentials to version control.
-- Authentication is handled using JSON Web Tokens.
-
-## Project Status
-
-**Status:** Developed and Deployed
+Formora demonstrates practical implementation of full-stack web development, REST API integration, database management, authentication, and AI-powered application features.
 
 ---
 
-**Formora — Create. Share. Analyze.**
+Formora — Create. Share. Analyze.
